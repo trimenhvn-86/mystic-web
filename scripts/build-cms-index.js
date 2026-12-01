@@ -45,7 +45,15 @@ function readDir(dir, kind, required) {
   return items;
 }
 
-const articles = readDir(ARTICLES_DIR, 'articles', ['title', 'htmlContent', 'hub'])
+// Hẹn giờ đăng: bài có publishedAt (ngày theo giờ Việt Nam) sau hôm nay thì chưa đưa lên web.
+// Mỗi ngày một cron gọi Deploy Hook để build lại, bài đến ngày tự xuất hiện. Đặt SHOW_SCHEDULED=1 để xem trước toàn bộ.
+const todayVN = new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10);
+const isDue = (a) => process.env.SHOW_SCHEDULED === '1' || !a.publishedAt || String(a.publishedAt).slice(0, 10) <= todayVN;
+const allArticles = readDir(ARTICLES_DIR, 'articles', ['title', 'htmlContent', 'hub']);
+const scheduled = allArticles.filter((a) => !isDue(a)).map((a) => String(a.publishedAt).slice(0, 10)).sort();
+
+const articles = allArticles
+  .filter(isDue)
   .map((a) => ({
     title: a.title,
     slug: a.slug,
@@ -89,5 +97,5 @@ if (errors.length) {
 }
 warnings.forEach((w) => console.warn('⚠ ' + w));
 
-fs.writeFileSync(OUT, JSON.stringify({ articles, terms }, null, 0));
-console.log(`✔ Đã gom nội dung: ${articles.length} bài cẩm nang, ${terms.length} thuật ngữ`);
+fs.writeFileSync(OUT, JSON.stringify({ articles, terms, scheduled }, null, 0));
+console.log(`✔ Đã gom nội dung: ${articles.length} bài cẩm nang, ${terms.length} thuật ngữ` + (scheduled.length ? ` (còn ${scheduled.length} bài hẹn đăng, bài gần nhất ${scheduled[0]})` : ''));

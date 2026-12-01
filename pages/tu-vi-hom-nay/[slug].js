@@ -5,6 +5,7 @@ import { Sun } from 'lucide-react';
 import Header from '../../components/Header';
 import Breadcrumb from '../../components/Breadcrumb';
 import Footer from '../../components/Footer';
+import SidebarTools from '../../components/SidebarTools';
 import AdSlot from '../../components/AdSlot';
 import TuViDayDashboard from '../../components/TuViDayDashboard';
 import { buildDayDashboard } from '../../lib/tuViDashboard';
@@ -17,6 +18,7 @@ import FaqSection from '../../components/FaqSection';
 import HubContentPreview from '../../components/HubContentPreview';
 import MysticLoader from '../../components/MysticLoader';
 import { getVietnamNow } from '../../lib/vnDate';
+import { isOutsideDayRange } from '../../lib/indexWindow';
 import { FAQ_TU_VI_NGAY } from '../../content/faq-data';
 
 const DATE_RE = /^ngay-(\d{1,2})-thang-(\d{1,2})-nam-(\d{4})$/;
@@ -26,6 +28,12 @@ function slugOf(dd, mm, yyyy) { return `ngay-${pad(dd)}-thang-${pad(mm)}-nam-${y
 
 export async function getStaticPaths() {
   const paths = Object.keys(SLUG_TO_CHI).map((slug) => ({ params: { slug } }));
+  // Dựng sẵn trang theo ngày: hôm qua đến 7 ngày tới (để Google có trang trước khi người dùng tìm đúng ngày đó)
+  const vn = getVietnamNow();
+  for (let i = -1; i <= 7; i++) {
+    const d = new Date(vn.getFullYear(), vn.getMonth(), vn.getDate() + i);
+    paths.push({ params: { slug: slugOf(d.getDate(), d.getMonth() + 1, d.getFullYear()) } });
+  }
   return { paths, fallback: 'blocking' };
 }
 
@@ -47,11 +55,12 @@ export async function getStaticProps({ params }) {
         type: 'ngay',
         dashboard,
         dateStr: `${dd}/${mm}/${yyyy}`,
+        noindex: isOutsideDayRange(dd, mm, yyyy),
         prevSlug: slugOf(pd, pm, py),
         nextSlug: slugOf(nd, nm, ny),
         ...preview
       },
-      revalidate: 2592000
+      revalidate: 86400
     };
   }
 
@@ -87,16 +96,25 @@ export default function TuViHomNaySlug(props) {
   }, [props.type, props.chi]);
 
   if (props.type === 'ngay') {
+    const { dd, mm, yyyy } = props.dashboard;
+    const t = `Tử Vi 12 Con Giáp Ngày ${dd} Tháng ${mm} Năm ${yyyy} (${props.dateStr}) — TriMenh`;
+    const d = `Tử vi ngày ${props.dateStr} (${dd} tháng ${mm} năm ${yyyy}) của 12 con giáp: tổng quan, chỉ số vận trình, giờ may mắn, màu sắc, tuổi hợp. Cập nhật theo lịch âm.`;
     return (
       <>
         <Head>
-          <title>{`Tử Vi Hôm Nay Ngày ${props.dashboard.dd} Tháng ${props.dashboard.mm} Năm ${props.dashboard.yyyy} (${props.dateStr}) — TriMenh`}</title>
-          <meta name="description" content={`Tử vi hôm nay ${props.dateStr}: tổng quan, chỉ số vận trình, giờ may mắn, màu sắc, tuổi hợp và vận trình đủ 12 con giáp.`} />
+          <title>{t}</title>
+          <meta name="description" content={d} />
+          <meta property="og:title" content={t} />
+          <meta property="og:description" content={d} />
+          {props.noindex && <meta name="robots" content="noindex, follow" />}
         </Head>
         <Header />
-        <main className="max-w-3xl mx-auto px-5 py-8 sm:py-12">
+        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <TuViDayDashboard {...props} />
         </main>
+        <SidebarTools seed="tu-vi-hom-nay-slug" />
+      </div>
         <Footer />
       </>
     );
@@ -126,13 +144,11 @@ export default function TuViHomNaySlug(props) {
         <meta property="og:description" content={`Tử vi tuổi ${data.conGiap} hôm nay ${dateStr}: công danh, tài lộc, tình duyên, màu may mắn.`} />
       </Head>
       <Header />
-      <main className="max-w-xl mx-auto px-5 py-8 sm:py-12">
-        <div className="w-14 h-14 rounded-full bg-ink-soft border border-gold/30 flex items-center justify-center mx-auto mb-4">
-          <Sun size={26} className="text-gold" />
-        </div>
+      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tử Vi', href: '/tu-vi' }, { label: 'Tử vi hôm nay', href: '/tu-vi-hom-nay' }]} current={`Tuổi ${data.conGiap}`} />
-        <h1 className="font-display text-2xl sm:text-3xl text-parchment mb-1 text-center">Tuổi {data.conGiap}</h1>
-        <p className="text-moon/70 text-sm text-center mb-8">{dateStr} — Mệnh {data.hanh}</p>
+        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tuổi {data.conGiap}</h1>
+        <p className="text-moon/70 text-sm mb-8">{dateStr} — Mệnh {data.hanh}</p>
         <div className="mystic-card p-6 space-y-4">
           <div>
             <p className="text-gold-soft font-semibold mb-1">Công danh</p>
@@ -162,6 +178,8 @@ export default function TuViHomNaySlug(props) {
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
       </main>
+        <SidebarTools seed="tu-vi-hom-nay-slug-b1" />
+      </div>
       <Footer />
     </>
   );

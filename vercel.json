@@ -3,6 +3,22 @@
     {
       "path": "/api/cron/bai-viet-thang",
       "schedule": "0 19 27 * *"
+    },
+    {
+      "path": "/api/cron/gui-email-thang",
+      "schedule": "0 1 25 * *"
+    },
+    {
+      "path": "/api/cron/gui-email-thang?kieu=nua-thang",
+      "schedule": "0 1 13 * *"
+    },
+    {
+      "path": "/api/cron/dang-bai-hang-ngay",
+      "schedule": "10 17 * * *"
+    },
+    {
+      "path": "/api/cron/nhac-ngay-tot",
+      "schedule": "0 2 26 * *"
     }
   ]
 }

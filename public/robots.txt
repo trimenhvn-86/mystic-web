@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
 Disallow: /tim-kiem
+Disallow: /api/
+Disallow: /admin
+Disallow: /dang-ky/
+Disallow: /tai-khoan
+Disallow: /dang-nhap
+Disallow: /dang-ky-tai-khoan
+Disallow: /dat-lai-mat-khau
 
-Sitemap: https://www.trimenh.com/sitemap.xml
+Sitemap: https://trimenh.com/sitemap.xml

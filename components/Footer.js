@@ -1,6 +1,8 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Facebook, Youtube } from 'lucide-react';
 import { HUBS } from '../content/hubs';
+import EmailStrip from './EmailStrip';
 import TikTokIcon from './TikTokIcon';
 
 const SOCIALS = [
@@ -9,15 +11,16 @@ const SOCIALS = [
   { href: '#', label: 'TikTok', icon: TikTokIcon }
 ];
 
-export default function Footer() {
+export default function Footer({ withEmail = false }) {
   return (
-    <footer className="mt-16">
+    <footer className={`mt-16 bg-ink-soft border-t-4 border-parchment`}>
       <div className="max-w-6xl mx-auto px-5 py-10">
         {/* Brand + social */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
           <div>
-            <p className="text-gold-soft font-display text-lg">TriMenh</p>
-            <p className="text-moon/70 text-sm">Khám phá vận mệnh, kiến tạo tương lai.</p>
+            <Link href="/" aria-label="TriMenh, về trang chủ" className="inline-flex w-14 h-14 rounded-md bg-parchment items-center justify-center">
+              <Image src="/brand/trimenh-logo.png" alt="TriMenh" width={44} height={44} className="w-11 h-11" />
+            </Link>
           </div>
           <div className="flex gap-3">
             {SOCIALS.map((s) => {
@@ -29,7 +32,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="w-9 h-9 rounded-full bg-ink-soft border border-ink-line flex items-center justify-center text-moon hover:text-gold hover:border-gold/40 transition-colors"
+                  className="w-9 h-9 rounded-full bg-ink border border-ink-line flex items-center justify-center text-moon hover:text-lich hover:border-lich transition-colors"
                 >
                   <Icon size={16} />
                 </a>
@@ -38,48 +41,56 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* 2 cot tren mobile, 4 cot tren desktop */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
+        {/* Cột 1 và 2: công cụ. Cột 3: nội dung. Cột 4: chính sách. */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-8 text-sm">
           <div>
-            <p className="text-parchment font-medium mb-3">Công cụ</p>
+            <p className="text-parchment font-semibold mb-3">Công cụ</p>
             <div className="flex flex-col gap-2">
-              {HUBS.map((h) => (
-                <Link key={h.slug} href={`/${h.slug}`} className="text-moon/80 hover:text-gold-soft transition-colors">{h.name}</Link>
+              {HUBS.slice(0, Math.ceil(HUBS.length / 2)).map((h) => (
+                <Link key={h.slug} href={`/${h.slug}`} className="text-moon hover:text-lich transition-colors">{h.name}</Link>
               ))}
             </div>
           </div>
           <div>
-            <p className="text-parchment font-medium mb-3">Nội dung</p>
+            <p className="text-parchment font-semibold mb-3" aria-hidden="true">&nbsp;</p>
             <div className="flex flex-col gap-2">
-              <Link href="/tu-dien" className="text-moon/80 hover:text-gold-soft transition-colors">Từ điển huyền học</Link>
-              <Link href="/cam-nang" className="text-moon/80 hover:text-gold-soft transition-colors">Cẩm nang</Link>
-              <Link href="/gioi-thieu" className="text-moon/80 hover:text-gold-soft transition-colors">Giới thiệu</Link>
-              <Link href="/ban-bien-soan" className="text-moon/80 hover:text-gold-soft transition-colors">Ban biên soạn</Link>
-              <Link href="/phuong-phap-tinh" className="text-moon/80 hover:text-gold-soft transition-colors">Phương pháp tính</Link>
-              <Link href="/lien-he" className="text-moon/80 hover:text-gold-soft transition-colors">Liên hệ</Link>
+              {HUBS.slice(Math.ceil(HUBS.length / 2)).map((h) => (
+                <Link key={h.slug} href={`/${h.slug}`} className="text-moon hover:text-lich transition-colors">{h.name}</Link>
+              ))}
             </div>
           </div>
-          <div className="hidden md:block">
-            <p className="text-parchment font-medium mb-3">Khác</p>
+          <div>
+            <p className="text-parchment font-semibold mb-3">Nội dung</p>
             <div className="flex flex-col gap-2">
-              <Link href="/chinh-sach-bao-mat" className="text-moon/80 hover:text-gold-soft transition-colors">Chính sách bảo mật</Link>
-              <Link href="/dieu-khoan-su-dung" className="text-moon/80 hover:text-gold-soft transition-colors">Điều khoản sử dụng</Link>
+              <Link href="/tu-dien" className="text-moon hover:text-lich transition-colors">Từ điển huyền học</Link>
+              <Link href="/cam-nang" className="text-moon hover:text-lich transition-colors">Cẩm nang</Link>
+              <Link href="/ban-bien-soan" className="text-moon hover:text-lich transition-colors">Ban biên soạn</Link>
+              <Link href="/phuong-phap-tinh" className="text-moon hover:text-lich transition-colors">Phương pháp tính</Link>
             </div>
           </div>
-          <div className="hidden md:block">
-            <p className="text-parchment font-medium mb-3">Theo dõi TriMenh</p>
-            <p className="text-moon/70">Cập nhật ngày tốt, vận trình mỗi ngày qua Fanpage, YouTube, TikTok.</p>
+          <div>
+            <p className="text-parchment font-semibold mb-3">Thông tin</p>
+            <div className="flex flex-col gap-2">
+              <Link href="/gioi-thieu" className="text-moon hover:text-lich transition-colors">Giới thiệu</Link>
+              <Link href="/goi" className="text-moon hover:text-lich transition-colors">Các gói</Link>
+              <Link href="/dai-ly" className="text-moon hover:text-lich transition-colors">Đại lý</Link>
+              <Link href="/lien-he" className="text-moon hover:text-lich transition-colors">Liên hệ</Link>
+              <Link href="/chinh-sach-bao-mat" className="text-moon hover:text-lich transition-colors">Chính sách bảo mật</Link>
+              <Link href="/dieu-khoan-su-dung" className="text-moon hover:text-lich transition-colors">Điều khoản sử dụng</Link>
+            </div>
           </div>
         </div>
+        {withEmail && (
+          <div className="mt-8 pt-6 border-t border-ink-line flex flex-col md:flex-row md:items-center gap-3 md:gap-6">
+            <p className="text-parchment font-semibold text-sm md:whitespace-nowrap">Nhận lịch ngày tốt tháng tới</p>
+            <div className="w-full md:max-w-md"><EmailStrip /></div>
+          </div>
+        )}
       </div>
 
-      <div className="border-t border-ink-line">
-        <div className="max-w-6xl mx-auto px-5 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-moon/60">
+      <div className="border-t border-ink-line bg-ink">
+        <div className="max-w-6xl mx-auto px-5 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-moon">
           <p>&copy; {new Date().getFullYear()} TriMenh.com. Nội dung chỉ mang tính tham khảo, chiêm nghiệm — không khuyến khích mê tín hay phụ thuộc vào dự đoán.</p>
-          <div className="flex gap-4 flex-shrink-0">
-            <Link href="/chinh-sach-bao-mat" className="hover:text-gold-soft transition-colors">Chính sách bảo mật</Link>
-            <Link href="/dieu-khoan-su-dung" className="hover:text-gold-soft transition-colors">Điều khoản sử dụng</Link>
-          </div>
         </div>
       </div>
     </footer>

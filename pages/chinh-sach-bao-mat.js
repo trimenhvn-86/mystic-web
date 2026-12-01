@@ -2,6 +2,7 @@ import Head from 'next/head';
 import Header from '../components/Header';
 import Breadcrumb from '../components/Breadcrumb';
 import Footer from '../components/Footer';
+import SidebarTools from '../components/SidebarTools';
 
 export default function ChinhSachBaoMat() {
   return (
@@ -14,10 +15,11 @@ export default function ChinhSachBaoMat() {
         <meta name="robots" content="noindex, follow" />
       </Head>
       <Header />
-      <main className="max-w-3xl mx-auto px-5 py-8 sm:py-14">
+      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <main className="min-w-0 max-w-3xl">
         <Breadcrumb trail={[]} current="Chính sách bảo mật" />
-        <h1 className="font-display text-2xl sm:text-3xl text-parchment mb-2 text-center">Chính Sách Bảo Mật</h1>
-        <p className="text-moon/70 text-sm text-center mb-8">Cập nhật lần cuối: tháng 8/2026</p>
+        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Chính Sách Bảo Mật</h1>
+        <p className="text-moon/70 text-sm mb-8">Cập nhật lần cuối: tháng 12/2026</p>
 
         <div className="mystic-card p-6 sm:p-8 space-y-6 leading-relaxed text-parchment/90 text-[15px]">
           <p>
@@ -28,7 +30,7 @@ export default function ChinhSachBaoMat() {
 
           <div>
             <h2 className="font-display text-lg text-gold-soft mb-3">1. Thông tin chúng tôi thu thập</h2>
-            <p className="mb-3">TriMenh.com <strong>không yêu cầu đăng ký tài khoản</strong> để sử dụng các công cụ tra cứu. Chúng tôi thu thập một số thông tin sau:</p>
+            <p className="mb-3">Bạn <strong>không cần tài khoản</strong> để dùng các công cụ tra cứu miễn phí. Chúng tôi thu thập một số thông tin sau:</p>
             <ul className="list-disc pl-5 space-y-2">
               <li>
                 <strong>Dữ liệu bạn tự nhập vào công cụ</strong> (ngày sinh, họ tên, giới tính...) để tính toán kết quả
@@ -37,6 +39,17 @@ export default function ChinhSachBaoMat() {
                 trường hợp bạn tự chọn lưu (VD: một số kết quả rút bài Tarot có thể lưu tạm trong bộ nhớ trình duyệt
                 của chính bạn — sessionStorage — để tiện xem lại, dữ liệu này chỉ nằm trên máy bạn và tự xóa khi đóng
                 trình duyệt).
+              </li>
+              <li>
+                <strong>Thông tin tài khoản (chỉ khi bạn tạo tài khoản):</strong> họ tên, email, mật khẩu (lưu dưới dạng
+                băm một chiều, chúng tôi không đọc được), các hồ sơ bạn chọn lưu (tên, ngày và giờ sinh, giới tính), lịch sử
+                đơn hàng, gói đang dùng và số lượt đã dùng. Nếu bạn lưu hồ sơ của người khác, hãy có sự đồng ý của họ.
+                Đại lý và cộng tác viên có thêm mã giới thiệu và số liệu hoa hồng; đại lý chỉ thấy email đã che một phần
+                của khách được giới thiệu.
+              </li>
+              <li>
+                <strong>Email nhận tin:</strong> nếu bạn đăng ký nhận lịch ngày tốt, chúng tôi lưu email và trạng thái xác
+                nhận để gửi thư. Mỗi thư có liên kết hủy nhận một chạm.
               </li>
               <li>
                 <strong>Thông tin khi bạn liên hệ</strong> qua form Liên hệ (họ tên, email, nội dung tin nhắn) — dùng để
@@ -94,8 +107,8 @@ export default function ChinhSachBaoMat() {
           <div>
             <h2 className="font-display text-lg text-gold-soft mb-3">6. Quyền của bạn</h2>
             <p>
-              Vì TriMenh.com không lưu trữ dữ liệu cá nhân gắn với tài khoản, phần lớn thông tin bạn nhập vào công cụ
-              không được lưu lại sau khi rời trang. Nếu bạn từng gửi thông tin qua form Liên hệ và muốn yêu cầu xóa, vui
+              Với công cụ tra cứu miễn phí, thông tin bạn nhập không được lưu lại sau khi rời trang. Với tài khoản, bạn
+              có thể tự xóa từng hồ sơ trong trang Tài khoản, và có thể yêu cầu xóa toàn bộ tài khoản cùng dữ liệu liên quan. Nếu bạn từng gửi thông tin qua form Liên hệ và muốn yêu cầu xóa, vui
               lòng liên hệ theo thông tin ở mục 8 bên dưới.
             </p>
           </div>
@@ -124,6 +137,8 @@ export default function ChinhSachBaoMat() {
           </div>
         </div>
       </main>
+        <SidebarTools seed="bao-mat" />
+      </div>
       <Footer />
     </>
   );

@@ -113,7 +113,7 @@ export default function DoiLichResult({
         <h1 className="font-display font-bold leading-tight text-parchment mb-4">{title}</h1>
         <p className="text-moon max-w-2xl mb-8 leading-relaxed">{summary}</p>
 
-        <div className="grid lg:grid-cols-[1fr_240px] gap-8">
+        <div className="grid lg:grid-cols-[1fr_280px] gap-8">
           <div className="space-y-6 min-w-0">
             <div className="grid md:grid-cols-[1fr_340px] gap-6 items-start">
               {/* Card thông tin chi tiết */}

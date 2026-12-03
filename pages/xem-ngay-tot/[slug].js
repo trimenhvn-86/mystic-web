@@ -183,7 +183,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
           <Link href={`/doi-lich-am-duong/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-lich underline">đổi lịch âm dương</Link>.
         </p>
 
-        <div className="grid lg:grid-cols-[1fr_240px] gap-8">
+        <div className="grid lg:grid-cols-[1fr_280px] gap-8">
           <div className="space-y-6 min-w-0">
             <div className="grid md:grid-cols-[340px_minmax(0,1fr)] gap-6 items-start">
               <div className="max-w-[340px] w-full mx-auto md:mx-0">

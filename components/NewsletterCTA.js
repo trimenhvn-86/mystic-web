@@ -42,7 +42,7 @@ export default function NewsletterCTA({ title, text, button = 'Nhận lịch mi�
             <Check size={16} /> Gần xong rồi. Mở email chúng tôi vừa gửi và bấm xác nhận (xem cả thư rác).
           </p>
         ) : (
-          <form onSubmit={submit} className="mt-4 flex flex-col sm:flex-row gap-2">
+          <form onSubmit={submit} className={`mt-4 flex flex-col gap-2 ${compact ? '' : 'sm:flex-row'}`}>
             <label className="sr-only" htmlFor={`email-${source}`}>Địa chỉ email</label>
             <input
               id={`email-${source}`}

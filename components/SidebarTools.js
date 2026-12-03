@@ -1,45 +1,63 @@
 import Link from 'next/link';
-import { Sparkles, Hash, Users, Layers, ArrowRight } from 'lucide-react';
+import { Check } from 'lucide-react';
 import PromoBanner from './PromoBanner';
+import { HUBS } from '../content/hubs';
+import { PLANS } from '../lib/plans';
 
-const ITEMS = [
-  { href: '/xem-ngay-tot', label: 'Xem ngày tốt', icon: Sparkles },
-  { href: '/than-so-hoc', label: 'Thần số học', icon: Hash },
-  { href: '/con-so-may-man', label: 'Con số may mắn', icon: Layers },
-  { href: '/tu-vi-hom-nay', label: 'Tử vi hôm nay', icon: Users }
+const money = (n) => `${n.toLocaleString('vi-VN')}đ`;
+const PLAN_ROWS = [
+  { id: 'free', note: 'Tra cứu cơ bản', perks: ['Lịch âm, ngày tốt, giờ hoàng đạo', '1 hồ sơ, 2 báo cáo PDF mỗi tháng'] },
+  { id: 'plus', note: 'Cho cá nhân', perks: ['3 hồ sơ, 20 báo cáo PDF mỗi tháng', 'Chọn ngày theo tuổi tới 180 ngày', 'Thần số học chi tiết, Trí Mệnh luận giải'] },
+  { id: 'giadinh', note: 'Cho cả nhà', perks: ['6 hồ sơ, 60 báo cáo PDF mỗi tháng', 'Mọi tính năng gói Plus', 'Email nhắc ngày hợp theo từng người'] }
 ];
 
 /**
- * Cột phải dùng chung: CTA email, công cụ phổ biến, (tùy chọn) tra theo năm sinh, banner.
- * Hiện ở màn hình rộng; trên điện thoại các CTA đã nằm trong bài.
+ * Cột phải dùng chung (màn hình rộng): 1) mọi công cụ theo chuyên mục, 2) các gói tài khoản và quyền lợi, 3) ô nhận email.
  */
-export default function SidebarTools({ year, seed = 'sidebar', showEmail = true }) {
+export default function SidebarTools({ seed = 'sidebar', showEmail = true }) {
   return (
-    <aside className="hidden lg:block sticky top-20 space-y-5" aria-label="Công cụ và đăng ký">
-      {showEmail && <PromoBanner placement="sidebar" seed={seed} compact />}
-      <div className="mystic-card p-5">
-        <p className="font-display font-bold text-parchment mb-2">Công cụ phổ biến</p>
-        <div className="flex flex-col divide-y divide-ink-line">
-          {ITEMS.map((item) => {
-            const Icon = item.icon;
+    <aside className="hidden lg:block space-y-5" aria-label="Công cụ, gói tài khoản và đăng ký">
+      <nav className="mystic-card p-5" aria-label="Tất cả công cụ">
+        <p className="font-display font-bold text-parchment mb-2">Tất cả công cụ</p>
+        <div className="divide-y divide-ink-line">
+          {HUBS.map((h) => (
+            <details key={h.slug} className="group py-1">
+              <summary className="flex items-center justify-between cursor-pointer list-none py-2 text-[15px] font-semibold text-parchment">
+                {h.name}
+                <span aria-hidden="true" className="text-moon transition-transform group-open:rotate-180">⌄</span>
+              </summary>
+              <ul className="pb-2">
+                {h.tools.filter((t) => t.active).map((t) => (
+                  <li key={t.href}><Link href={t.href} className="block py-1.5 pl-1 text-sm text-moon hover:text-lich">{t.label}</Link></li>
+                ))}
+              </ul>
+            </details>
+          ))}
+        </div>
+      </nav>
+
+      <section className="mystic-card p-5" aria-labelledby="sb-goi">
+        <h2 id="sb-goi" className="font-display font-bold text-parchment mb-3" style={{ fontSize: '1.125rem' }}>Gói tài khoản</h2>
+        <div className="space-y-4">
+          {PLAN_ROWS.map((r) => {
+            const p = PLANS[r.id];
             return (
-              <Link key={item.href} href={item.href} className="flex items-center gap-2.5 py-2.5 text-sm text-parchment hover:text-lich transition-colors">
-                <Icon size={16} className="text-lich" aria-hidden="true" />
-                {item.label}
-              </Link>
+              <div key={r.id}>
+                <p className="flex items-baseline justify-between gap-2">
+                  <span className="font-semibold text-parchment">{p.name} <span className="text-xs font-normal text-moon">{r.note}</span></span>
+                  <span className="text-sm font-semibold text-lich">{p.price ? `${money(p.price)}/năm` : 'Miễn phí'}</span>
+                </p>
+                <ul className="mt-1.5 space-y-1">
+                  {r.perks.map((x) => <li key={x} className="flex gap-1.5 text-[13px] text-moon leading-snug"><Check size={14} className="text-lich flex-shrink-0 mt-0.5" aria-hidden="true" />{x}</li>)}
+                </ul>
+              </div>
             );
           })}
         </div>
-      </div>
-      {year && (
-        <div className="mystic-card p-5">
-          <p className="font-display font-bold text-parchment mb-2">Bạn sinh năm {year}?</p>
-          <div className="flex flex-col divide-y divide-ink-line">
-            <Link href={`/${year}-menh-gi`} className="py-2.5 text-sm text-parchment hover:text-lich transition-colors flex items-center justify-between">Xem mệnh <ArrowRight size={14} aria-hidden="true" /></Link>
-            <Link href={`/${year}-hop-tuoi-nao`} className="py-2.5 text-sm text-parchment hover:text-lich transition-colors flex items-center justify-between">Xem tuổi hợp <ArrowRight size={14} aria-hidden="true" /></Link>
-          </div>
-        </div>
-      )}
+        <Link href="/goi" className="btn-line w-full mt-4 text-sm">So sánh các gói</Link>
+      </section>
+
+      {showEmail && <PromoBanner placement="sidebar" seed={seed} compact />}
     </aside>
   );
 }

@@ -9,7 +9,7 @@ import { getPromos } from '../content/promos';
  * - Chưa bật quảng cáo: hiện banner giới thiệu dịch vụ miễn phí của TriMenh (cấu hình ở content/promos.js).
  * Lưu ý chính sách AdSense: không tự làm mới quảng cáo khi người dùng đổi tab trong trang.
  */
-export default function AdSlot({ label = 'Quảng cáo', className = '', slim = false }) {
+export default function AdSlot({ label = 'Quảng cáo', className = '', slim = false, kind }) {
   if (process.env.NEXT_PUBLIC_ADS_ENABLED !== 'true') {
     // Bản mỏng cho chỗ lặp nhiều lần trong một trang (mỗi tab kết quả): một dòng, không có ô nhập.
     if (slim) {
@@ -27,7 +27,7 @@ export default function AdSlot({ label = 'Quảng cáo', className = '', slim = 
     }
     return (
       <div className={className}>
-        <PromoBanner placement="inline" seed={label} />
+        <PromoBanner placement="inline" seed={label} kind={kind} />
       </div>
     );
   }

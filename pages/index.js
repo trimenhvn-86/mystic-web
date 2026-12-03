@@ -4,7 +4,6 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import HeroLookup from '../components/HeroLookup';
 import HubIcon from '../components/art/HubIcon';
-import HeroArt from '../components/art/HeroArt';
 import LinkGroup from '../components/LinkGroup';
 import { coverFor } from '../lib/cover';
 import FaqSection from '../components/FaqSection';
@@ -104,15 +103,15 @@ export default function Home({ today, todayIso, dailyCard, dailyCardUpright, nap
       <Header />
       <main>
         {/* 2. Hero và tra cứu */}
-        <section className="bg-white border-b border-ink-line">
-          <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 md:py-14 grid grid-cols-1 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] gap-8 md:gap-12 items-center">
+        <section className="hero-nen border-b border-ink-line">
+          <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 md:py-16 md:min-h-[560px] grid grid-cols-1 md:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-8 items-center">
             <div className="min-w-0">
-              <h1 className="font-display font-bold text-parchment mb-3" style={{ textWrap: 'balance' }}>Hiểu mình hơn, chọn ngày an tâm</h1>
-              <p className="text-lg text-moon mb-6 max-w-xl">Tra cứu lịch, bản mệnh và các góc nhìn tham khảo cho cuộc sống.</p>
+              <h1 className="font-display font-bold mb-3 text-[#0E4D39]" style={{ textWrap: 'balance' }}>Hiểu mình hơn, chọn ngày an tâm</h1>
+              <p className="text-lg text-[#3F5A4E] mb-6 max-w-xl">Tra cứu lịch, bản mệnh và các góc nhìn tham khảo cho cuộc sống.</p>
               <HeroLookup todayIso={todayIso} defaultYear={today.yyyy - 30} />
             </div>
-            <div className="hidden md:block" aria-hidden="true"><HeroArt /></div>
           </div>
+          <div className="hero-nen-mobile lg:hidden" role="img" aria-label="Vòng lịch với mặt trời, mặt trăng và năm hành" />
         </section>
 
         {/* 3. Hôm nay của bạn */}

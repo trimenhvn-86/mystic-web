@@ -1,62 +1,27 @@
 import Link from 'next/link';
-import { Sparkles, CircleDot, HelpCircle } from 'lucide-react';
+import { Sparkles, CircleDot, HelpCircle, Layers } from 'lucide-react';
 
-const GROUPS = [
-  {
-    title: 'Hàng ngày',
-    items: [{ href: '/tarot-hom-nay', label: 'Tarot hôm nay' }]
-  },
-  {
-    title: 'Rút bài',
-    items: [
-      { href: '/rut-la-tarot', label: 'Rút 1 lá' },
-      { href: '/trai-bai-3-la', label: 'Trải bài 3 lá' },
-      { href: '/tarot-yes-no', label: 'Yes / No' }
-    ]
-  },
-  {
-    title: 'Tra cứu',
-    items: [{ href: '/tarot/bo-bai', label: 'Bộ bài 78 lá' }]
-  }
+const CHOICES = [
+  { href: '/tarot-hom-nay', label: 'Hôm nay', note: 'Một lá cho ngày của bạn', Icon: Sparkles },
+  { href: '/rut-la-tarot', label: 'Một lá', note: 'Cho một câu hỏi cụ thể', Icon: CircleDot },
+  { href: '/trai-bai-3-la', label: 'Ba lá', note: 'Quá khứ, hiện tại, hướng tới', Icon: Layers },
+  { href: '/tarot-yes-no', label: 'Yes / No', note: 'Câu trả lời nghiêng về hướng nào', Icon: HelpCircle }
 ];
 
-export function TarotHeroCTA() {
-  return (
-    <div className="mb-10">
-      <p className="text-moon text-center mb-4">Chọn cách trải bài phù hợp với câu hỏi của bạn:</p>
-      <div className="grid sm:grid-cols-3 gap-3">
-        <Link href="/tarot-hom-nay" className="flex flex-col items-center gap-2 mystic-card p-5 hover:border-lich transition-colors">
-          <Sparkles size={22} className="text-gold" />
-          <span className="text-parchment text-sm font-medium">Tarot hôm nay</span>
-        </Link>
-        <Link href="/rut-la-tarot" className="flex flex-col items-center gap-2 mystic-card p-5 hover:border-lich transition-colors">
-          <CircleDot size={22} className="text-gold" />
-          <span className="text-parchment text-sm font-medium">Rút 1 lá</span>
-        </Link>
-        <Link href="/tarot-yes-no" className="flex flex-col items-center gap-2 mystic-card p-5 hover:border-lich transition-colors">
-          <HelpCircle size={22} className="text-gold" />
-          <span className="text-parchment text-sm font-medium">Yes / No</span>
-        </Link>
-      </div>
-    </div>
-  );
-}
-
+/** Một nhóm duy nhất cho các cách rút bài; bộ bài 78 lá là liên kết phụ. */
 export default function TarotToolGroups() {
   return (
-    <div className="space-y-8">
-      {GROUPS.map((group) => (
-        <div key={group.title}>
-          <p className="text-xs text-moon mb-3">{group.title}</p>
-          <div className="grid sm:grid-cols-2 gap-3">
-            {group.items.map((tool) => (
-              <Link key={tool.href} href={tool.href} className="mystic-card px-4 py-3.5 flex items-center justify-between hover:border-lich transition-colors">
-                <span className="text-parchment">{tool.label}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      ))}
+    <div>
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {CHOICES.map(({ href, label, note, Icon }) => (
+          <Link key={href} href={href} className="mystic-card p-4 sm:p-5 hover:border-lich transition-colors flex flex-col gap-2">
+            <span className="w-10 h-10 rounded-full bg-ink-soft flex items-center justify-center"><Icon size={20} className="text-lich" aria-hidden="true" /></span>
+            <span className="font-semibold text-parchment">{label}</span>
+            <span className="text-sm text-moon">{note}</span>
+          </Link>
+        ))}
+      </div>
+      <p className="mt-4 text-sm"><Link href="/tarot/bo-bai" className="text-lich underline">Xem bộ bài 78 lá và ý nghĩa từng lá</Link></p>
     </div>
   );
 }

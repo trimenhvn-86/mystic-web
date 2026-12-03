@@ -14,7 +14,7 @@ function buildSlug(basePath, dd, mm, yyyy) { return `${basePath}/ngay-${pad(dd)}
 /**
  * Lịch tháng. showQuality: tô Hoàng đạo / Hắc đạo.
  * Ba trạng thái tách rõ, không chỉ bằng màu: Hoàng đạo = nền xanh nhạt + chấm đặc;
- * Hắc đạo = nền xám + chấm rỗng; hôm nay = viền mực dày; ngày đang xem = nền đỏ.
+ * Hắc đạo = nền xám + chấm rỗng; hôm nay = viền xanh; ngày đang xem = nền xanh nhạt.
  */
 export default function MiniCalendar({ dd, mm, yyyy, basePath = '/doi-lich-am-duong', showQuality = false }) {
   const router = useRouter();
@@ -77,7 +77,8 @@ export default function MiniCalendar({ dd, mm, yyyy, basePath = '/doi-lich-am-du
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-3 text-xs text-parchment">
           <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-jade inline-block" /> Hoàng đạo</span>
           <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full border-2 border-moon inline-block" /> Hắc đạo</span>
-          <span className="flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded border-2 border-parchment inline-block" /> Hôm nay</span>
+          <span className="flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded border-2 border-[#168653] inline-block" /> Hôm nay</span>
+          <span className="flex items-center gap-1.5"><span className="w-3.5 h-3.5 rounded bg-[#CFEFDB] border border-[#168653] inline-block" /> Đang chọn</span>
         </div>
       )}
 
@@ -92,21 +93,21 @@ export default function MiniCalendar({ dd, mm, yyyy, basePath = '/doi-lich-am-du
           const isToday = todayKey === `${yyyy}-${mm}-${d}`;
           let tone = 'bg-white border border-ink-line text-parchment hover:border-parchment';
           if (showQuality && good === true) tone = 'bg-[#E4F1EB] border border-[#B6D8C9] text-parchment hover:border-jade';
-          if (showQuality && good === false) tone = 'bg-[#ECEAE2] border border-ink-line text-parchment hover:border-moon';
-          if (selected) tone = 'bg-lich border border-lich text-white';
+          if (showQuality && good === false) tone = 'bg-[#F1F3F2] border border-ink-line text-parchment hover:border-moon';
+          if (selected) tone = 'bg-[#CFEFDB] border-2 border-[#168653] text-parchment';
           return (
             <Link
               key={d}
               href={buildSlug(basePath, d, mm, yyyy)}
               aria-current={selected ? 'date' : undefined}
               aria-label={`Ngày ${d} tháng ${mm}${good === true ? ', Hoàng đạo' : good === false ? ', Hắc đạo' : ''}${isToday ? ', hôm nay' : ''}`}
-              className={`cal-cell relative flex flex-col items-center justify-center rounded-md transition-colors leading-none ${tone} ${isToday ? 'ring-2 ring-parchment ring-offset-1 ring-offset-white' : ''}`}
+              className={`cal-cell relative flex flex-col items-center justify-center rounded-md transition-colors leading-none ${tone} ${isToday ? 'ring-2 ring-[#168653] ring-offset-1 ring-offset-white' : ''}`}
             >
               {showQuality && good !== null && (
-                <span aria-hidden="true" className={`absolute top-1 right-1 w-1.5 h-1.5 rounded-full ${good ? (selected ? 'bg-white' : 'bg-jade') : (selected ? 'border border-white' : 'border-[1.5px] border-moon')}`} />
+                <span aria-hidden="true" className={`absolute top-1 right-1 w-1.5 h-1.5 rounded-full ${good ? 'bg-jade' : 'border-[1.5px] border-moon'}`} />
               )}
-              <span className="text-base sm:text-lg font-bold">{d}</span>
-              <span className={`text-[11px] sm:text-xs mt-1 ${selected ? 'text-white/90' : 'text-moon'}`}>{lunarText}</span>
+              <span className="text-lg sm:text-2xl font-bold">{d}</span>
+              <span className="text-[10px] sm:text-[11px] mt-1 text-moon">{lunarText}</span>
             </Link>
           );
         })}

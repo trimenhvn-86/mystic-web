@@ -132,7 +132,7 @@ export default function CamNangDetail({ post, related = [] }) {
               </div>
             </section>
           )}
-          <AdSlot label="cam-nang-cuoi-bai" className="mt-8 max-w-[38rem]" />
+          <AdSlot label="cam-nang-cuoi-bai" kind="link" className="mt-8 max-w-[38rem]" />
         </main>
         <SidebarTools seed={post.slug} />
       </div>

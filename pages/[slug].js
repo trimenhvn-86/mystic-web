@@ -15,10 +15,12 @@ import { getDictionaryTerms, getGuidePosts, getHubContentPreview } from '../lib/
 import { FAQ_MENH, FAQ_TUOI_HOP, FAQ_MAU_MENH, FAQ_VAT_PHAM_PHONG_THUY } from '../content/faq-data';
 import napAmData from '../content/phong-thuy/menh/nap-am.json';
 import daPhongThuyData from '../content/phong-thuy/da-phong-thuy.json';
+import HubIcon from '../components/art/HubIcon';
+import MenhYearForm from '../components/MenhYearForm';
 import MiniCalendar from '../components/MiniCalendar';
 import NumerologyQuickForm from '../components/NumerologyQuickForm';
 import TuViQuickLinks from '../components/TuViQuickLinks';
-import TarotToolGroups, { TarotHeroCTA } from '../components/TarotHubExtras';
+import TarotToolGroups from '../components/TarotHubExtras';
 import Breadcrumb from '../components/Breadcrumb';
 import TuoiHopLinks from '../components/TuoiHopLinks';
 import MenhPhongThuyLinks from '../components/MenhPhongThuyLinks';
@@ -121,16 +123,21 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <meta name="description" content={hub.desc} />
         </Head>
         <Header />
-        <main className="max-w-4xl mx-auto px-5 py-8 sm:py-12">
-          <div className="flex flex-wrap items-center gap-1.5 text-xs text-moon mb-6">
-            <Link href="/" className="hover:text-gold-soft transition-colors">Trang chủ</Link>
-            <span>/</span>
-            <span className="text-parchment">{hub.name}</span>
+        <section className="page-banner">
+          <div className="max-w-4xl mx-auto px-5 py-6 sm:py-8 flex items-center justify-between gap-6 min-h-[140px]">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-1.5 text-sm text-moon mb-2">
+                <Link href="/" className="hover:text-lich transition-colors">Trang chủ</Link>
+                <span aria-hidden="true">/</span>
+                <span className="text-parchment">{hub.name}</span>
+              </div>
+              <h1 className="font-display font-bold leading-tight text-[#0E4D39] mb-1">{hub.name}</h1>
+              <p className="text-moon max-w-lg">{hub.desc}</p>
+            </div>
+            <div className="hidden sm:block w-28 h-28 flex-shrink-0" aria-hidden="true"><HubIcon hub={hub.slug} className="w-full h-full" /></div>
           </div>
-          <h1 className="font-display font-bold leading-tight text-parchment mb-2">{hub.name}</h1>
-          <p className="text-moon max-w-lg mb-8">{hub.desc}</p>
-
-          {hub.slug === 'tarot' && <TarotHeroCTA />}
+        </section>
+        <main className="max-w-4xl mx-auto px-5 py-8 sm:py-10">
 
           {hub.slug === 'lich-ngay-tot' && (
             <section className="mb-10">
@@ -152,9 +159,16 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
             </section>
           )}
 
+          {hub.slug === 'menh-phong-thuy' && (
+            <section className="mb-8" aria-labelledby="h-tra-menh">
+              <h2 id="h-tra-menh" className="font-display text-parchment mb-3">Tra mệnh theo năm sinh</h2>
+              <MenhYearForm />
+            </section>
+          )}
+
           {hub.slug !== 'than-so-hoc-hub' && hub.slug !== 'tarot' && (
             <section className="mb-10">
-              <h2 className="font-display text-parchment mb-4">{hub.slug === 'lich-ngay-tot' ? 'Tám công cụ lịch' : `Công cụ trong ${hub.name}`}</h2>
+              <h2 className="font-display text-parchment mb-4">{hub.slug === 'lich-ngay-tot' ? 'Công cụ lịch và ngày tốt' : `Công cụ trong ${hub.name}`}</h2>
               <div className="grid sm:grid-cols-2 gap-3">
                 {hub.tools.map((tool) =>
                   tool.active ? (
@@ -175,7 +189,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
 
           {hub.slug === 'tarot' && (
             <section className="mb-10">
-              <h2 className="font-display text-parchment mb-4">Công cụ trong {hub.name}</h2>
+              <h2 className="font-display text-parchment mb-4">Chọn cách rút bài</h2>
               <TarotToolGroups />
             </section>
           )}
@@ -193,8 +207,6 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
               <TuViQuickLinks />
             </section>
           )}
-
-          <AdSlot label={`Ad slot — hub ${hub.name}`} className="mb-10" />
 
           <section className="mb-10">
             <h2 className="font-display text-parchment mb-4">Từ điển liên quan</h2>
@@ -227,6 +239,8 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
               <p className="text-sm text-moon">Chưa có bài cẩm nang nào cho mục này — nội dung sẽ được cập nhật qua CMS.</p>
             )}
           </section>
+
+          <AdSlot label={`Ad slot — hub ${hub.name}`} className="mt-10" />
         </main>
         <Footer />
       </>

@@ -10,8 +10,8 @@ module.exports = {
         // Bộ xanh ngọc, vàng kim, nền ngà (đặc tả UIUX V1, 01/12/2026).
         // Giữ nguyên TÊN token cũ để mọi trang tự đổi: ink = nền trang, parchment = chữ chính, gold/lich = xanh thương hiệu.
         ink: {
-          DEFAULT: '#FAF8F1',   // surface-page
-          soft: '#EDF5EF',      // surface-soft: vùng phụ, mục đang chọn
+          DEFAULT: '#F7FBF8',   // surface-page (trắng pha mint rất nhạt)
+          soft: '#F0FAF3',      // surface-soft: mint, phân vùng: vùng phụ, mục đang chọn
           line: '#DDE5DE'       // border-default
         },
         gold: {

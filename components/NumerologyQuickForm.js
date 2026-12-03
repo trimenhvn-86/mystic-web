@@ -54,14 +54,14 @@ export default function NumerologyQuickForm() {
           type="submit"
           className="w-full flex items-center justify-center gap-2 btn-gold py-3 text-sm font-semibold"
         >
-          <Hash size={16} /> Tra cứu Thần số học
+          <Hash size={16} /> Xem biểu đồ của tôi
         </button>
         <button
           type="button"
           onClick={goToLuckyNumber}
-          className="w-full text-center text-sm text-gold-soft hover:underline mt-3"
+          className="w-full text-center text-sm text-moon underline hover:text-lich mt-3"
         >
-          Khám phá Con số may mắn hôm nay →
+          Hoặc xem con số may mắn hôm nay
         </button>
       </form>
 

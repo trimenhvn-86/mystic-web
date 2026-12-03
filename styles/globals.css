@@ -22,7 +22,7 @@
   body {
     overflow-x: hidden;
     max-width: 100vw;
-    background-color: #FAF8F1;
+    background-color: #FFFFFF;
     color: #253B32;
     font-family: 'Be Vietnam Pro', Arial, sans-serif;
     font-size: 1rem;
@@ -66,8 +66,8 @@
     min-height: 44px; font-weight: 600; border-radius: 12px; text-align: center;
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   }
-  .btn-gold { background: #146B50; color: #FFFFFF; }
-  .btn-gold:hover, .btn-gold:active { background: #10543F; }
+  .btn-gold { background: #168653; color: #FFFFFF; }
+  .btn-gold:hover, .btn-gold:active { background: #0F6B42; }
   .btn-gold:disabled { background: #A9BDB3; color: #FFFFFF; cursor: not-allowed; }
   .btn-line { border: 1px solid #146B50; color: #146B50; background: #FFFFFF; }
   .btn-line:hover, .btn-line:active { background: #EDF5EF; color: #10543F; }
@@ -133,3 +133,13 @@
 .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Nền hero trang chủ: ảnh chỉ làm nền, chữ và biểu mẫu là HTML */
+.hero-nen { background-color: #FAFCF8; }
+.hero-nen-mobile { height: 220px; background: #FAFCF8 url('/brand/hero-nen-mobile.webp') center bottom / cover no-repeat; }
+@media (min-width: 1024px) {
+  .hero-nen { background-image: url('/brand/hero-nen.webp'); background-size: auto 118%; background-position: right -20px bottom; background-repeat: no-repeat; }
+}
+
+/* Banner tiêu đề thấp cho trang con */
+.page-banner { background: linear-gradient(90deg, #F0FAF3 0%, #F0FAF3 55%, #E3F4E9 100%); border-bottom: 1px solid #DDE5DE; }

@@ -172,7 +172,7 @@ export default function DoiLichResult({
             <FaqSection faqs={FAQ_DOI_LICH} />
           </div>
 
-          <SidebarTools year={yyyy} />
+          <SidebarTools />
         </div>
 
         <p className="text-xs text-moon mt-8 text-center">

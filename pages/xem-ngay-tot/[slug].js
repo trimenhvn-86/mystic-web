@@ -7,7 +7,7 @@ import Breadcrumb from '../../components/Breadcrumb';
 import Footer from '../../components/Footer';
 import ResultTabs from '../../components/ResultTabs';
 import LucNhamPicker from '../../components/LucNhamPicker';
-import CalendarImageCard from '../../components/CalendarImageCard';
+import DayCalendarSheet from '../../components/DayCalendarSheet';
 import MauSoHomNay from '../../components/MauSoHomNay';
 import HubContentPreview from '../../components/HubContentPreview';
 import SidebarTools from '../../components/SidebarTools';
@@ -92,32 +92,14 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
 
   const tabs = [
     {
-      key: 'gio-dep',
-      label: 'Giờ đẹp',
-      content: (
-        <div>
-          <h2 className="sr-only">Giờ hoàng đạo trong ngày</h2>
-          <p className="text-moon mb-3 text-sm">6 khung giờ Hoàng đạo tốt trong ngày:</p>
-          <div className="grid sm:grid-cols-2 gap-2.5">
-            {gioHoangDao.map((g) => (
-              <div key={g.chi} className="flex items-center justify-between bg-ink-soft rounded-md px-4 py-2.5 border border-ink-line">
-                <span className="text-gold-soft font-display">Giờ {g.chi}</span>
-                <span className="text-moon text-sm">{g.khung}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )
-    },
-    {
       key: 'xuat-hanh',
       label: 'Xuất hành',
       content: (
         <div className="space-y-3">
           <h2 className="sr-only">Ngày xuất hành theo Khổng Minh</h2>
-          <p className="text-moon text-sm">Theo Khổng Minh, hôm nay là ngày <strong className="text-gold-soft">{khongMinh?.ten}</strong>:</p>
+          <p className="text-moon text-sm">Theo Khổng Minh, ngày này là ngày <strong className="text-gold-soft">{khongMinh?.ten}</strong>:</p>
           <p className={khongMinh?.tot ? 'text-jade' : 'text-vermilion'}>
-            {khongMinh?.tot ? '✓ Nên xuất hành, cầu tài trong hôm nay.' : '✗ Không nên xuất hành xa hoặc cầu tài lớn trong hôm nay.'}
+            {khongMinh?.tot ? 'Nên xuất hành, cầu tài trong ngày này.' : 'Không nên xuất hành xa hoặc cầu tài lớn trong ngày này.'}
           </p>
           <p className="text-sm text-parchment">{khongMinh?.luanGiai}</p>
           <p className="text-xs text-moon pt-2">Xem chi tiết đầy đủ ở tab &quot;Khổng Minh&quot; và tính giờ cụ thể ở tab &quot;Lục Nhâm&quot;.</p>
@@ -160,7 +142,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
       label: 'Nên làm',
       content: (
         <div>
-          <h2 className="sr-only">Việc nên làm hôm nay</h2>
+          <h2 className="sr-only">Việc nên làm trong ngày</h2>
           <ul className="list-disc pl-5 space-y-1">
             {activities.nenLam.map((v) => <li key={v}>{v}</li>)}
           </ul>
@@ -172,7 +154,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
       label: 'Kiêng kỵ',
       content: (
         <div>
-          <h2 className="sr-only">Việc nên tránh hôm nay</h2>
+          <h2 className="sr-only">Việc nên tránh trong ngày</h2>
           <ul className="list-disc pl-5 space-y-1">
             {activities.kiengKy.map((v) => <li key={v}>{v}</li>)}
           </ul>
@@ -194,46 +176,48 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
       <Header />
       <main className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Xem ngày tốt', href: '/xem-ngay-tot' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className="font-display font-bold leading-tight text-parchment mb-4">{title}</h1>
-        <p className="text-moon max-w-2xl mb-3 leading-relaxed">{summary}</p>
-        <p className="text-moon text-center max-w-2xl mx-auto mb-8 leading-relaxed text-sm">
-          Ngày {canChiNgay}, năm {canChiNam}, nạp âm {napAmNgay?.napAm}.
-          {gioHoangDao?.length ? ` Giờ Hoàng đạo: ${gioHoangDao.map((g) => `${g.chi} (${g.khung})`).join(', ')}.` : ''}{' '}
-          Xem thêm: <Link href={`/gio-hoang-dao/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-gold-soft hover:underline">giờ Hoàng đạo</Link>,{' '}
-          <Link href={`/doi-lich-am-duong/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-gold-soft hover:underline">đổi lịch âm dương</Link>,{' '}
-          <Link href={`/tu-vi-hom-nay`} className="text-gold-soft hover:underline">tử vi hôm nay</Link>.
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Ngày {dd}/{mm}/{yyyy}: {activities.isGoodDay ? 'Hoàng đạo' : 'Hắc đạo'}</h1>
+        <p className="text-moon max-w-2xl mb-6 leading-relaxed">
+          Âm lịch {lunar.day}/{lunar.month}{lunar.leap ? ' nhuận' : ''}/{lunar.year}, ngày {canChiNgay}. Xem thêm:{' '}
+          <Link href={`/gio-hoang-dao/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-lich underline">giờ Hoàng đạo</Link>,{' '}
+          <Link href={`/doi-lich-am-duong/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-lich underline">đổi lịch âm dương</Link>.
         </p>
 
         <div className="grid lg:grid-cols-[1fr_240px] gap-8">
           <div className="space-y-6 min-w-0">
-            <div className="grid md:grid-cols-[1fr_340px] gap-6 items-start">
-              <div className="mystic-card p-6 order-2 md:order-1">
-                <h2 className="sr-only">Ngày âm lịch hôm nay</h2>
-                <div className="grid sm:grid-cols-2 gap-4 text-center mb-4">
-                  <div>
-                    <p className="text-xs text-moon mb-1">Dương lịch</p>
-                    <p className="text-xl text-gold-soft font-display">{dd}/{mm}/{yyyy}</p>
-                  </div>
-                  <div>
-                    <p className="text-xs text-moon mb-1">Âm lịch</p>
-                    <p className="text-xl text-gold-soft font-display">
-                      {lunar.day}/{lunar.month}{lunar.leap ? ' (nhuận)' : ''}/{lunar.year}
-                    </p>
-                  </div>
-                </div>
-                <div className="grid sm:grid-cols-2 gap-3 text-left mystic-divider pt-4">
-                  <p className="text-moon">Năm: <strong className="text-parchment">{canChiNam}</strong></p>
-                  <p className="text-moon">Ngày: <strong className="text-parchment">{canChiNgay}</strong></p>
-                  <p className="text-moon">Trực: <strong className="text-parchment">{truc}</strong></p>
-                  <p className="text-moon">Sao: <strong className="text-parchment">{sao}</strong></p>
-                </div>
-                <p className={`mt-4 pt-4 mystic-divider ${activities.isGoodDay ? 'text-jade font-semibold' : 'text-vermilion font-semibold'}`}>
-                  {activities.isGoodDay ? '✓ Đây là ngày Hoàng đạo — thuận lợi cho việc lớn.' : '✗ Đây là ngày cần cân nhắc — nên tránh việc trọng đại.'}
-                </p>
+            <div className="grid md:grid-cols-[340px_minmax(0,1fr)] gap-6 items-start">
+              <div className="max-w-[340px] w-full mx-auto md:mx-0">
+                <DayCalendarSheet dd={dd} mm={mm} yyyy={yyyy} lunar={lunar} canChiNam={canChiNam} canChiNgay={canChiNgay} isGoodDay={activities.isGoodDay} gioHoangDao={gioHoangDao} prevDate={prevDate} nextDate={nextDate} />
               </div>
 
-              <div className="order-1 md:order-2">
-                <CalendarImageCard dd={dd} mm={mm} yyyy={yyyy} />
+              <div className="space-y-4 min-w-0">
+                <section className="mystic-card p-5" aria-labelledby="h-gio">
+                  <h2 id="h-gio" className="font-display font-bold text-parchment mb-3">Giờ Hoàng đạo</h2>
+                  <ul className="grid grid-cols-2 lg:grid-cols-3 gap-2.5">
+                    {gioHoangDao.map((g) => (
+                      <li key={g.chi} className="rounded-xl bg-[#F0FAF3] border border-[#CFE8D8] px-3 py-2.5">
+                        <p className="font-semibold text-[#0E4D39]">Giờ {g.chi}</p>
+                        <p className="text-sm text-moon">{g.khung}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+
+                <section className="mystic-card p-5" aria-labelledby="h-tomtat">
+                  <h2 id="h-tomtat" className="font-display font-bold text-parchment mb-3">Tóm tắt ngày</h2>
+                  <dl className="space-y-3 text-[15px]">
+                    <div>
+                      <dt className="text-sm text-moon">Theo Trực và Sao (Hoàng đạo, Hắc đạo)</dt>
+                      <dd className="text-parchment"><strong>{activities.isGoodDay ? 'Ngày Hoàng đạo' : 'Ngày Hắc đạo'}</strong>, Trực {truc}, Sao {sao}. {activities.isGoodDay ? `Thuận lợi cho ${activities.nenLam.slice(0, 2).join(', ').toLowerCase()}.` : `Nên cân nhắc tránh ${activities.kiengKy.slice(0, 2).join(', ').toLowerCase()}.`}</dd>
+                    </div>
+                    <div>
+                      <dt className="text-sm text-moon">Theo Khổng Minh (xuất hành, cầu tài)</dt>
+                      <dd className="text-parchment"><strong>Ngày {khongMinh?.ten}</strong>: {khongMinh?.tot ? 'thuận lợi để xuất hành, cầu tài.' : 'không thuận lợi để đi xa hoặc cầu tài lớn.'}</dd>
+                    </div>
+                  </dl>
+                  <p className="text-xs text-moon mt-3">Hai cách xem này độc lập, nên có thể cho kết luận khác nhau trong cùng một ngày.</p>
+                  <p className="text-xs text-moon mt-1">Nạp âm: {napAmNgay?.napAm}.</p>
+                </section>
               </div>
             </div>
 
@@ -245,11 +229,11 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
                 <p>
                   Ngày {dd}/{mm}/{yyyy} Dương lịch tương ứng {lunar.day}/{lunar.month}{lunar.leap ? ' (nhuận)' : ''}/{lunar.year} Âm lịch,
                   năm {canChiNam}, ngày {canChiNgay}. Ngày mang Trực <strong className="text-gold-soft">{truc}</strong> và
-                  Sao <strong className="text-gold-soft">{sao}</strong> trong Nhị Thập Bát Tú, được xếp vào nhóm{' '}
-                  {activities.isGoodDay ? <span className="text-jade">ngày Hoàng đạo</span> : <span className="text-vermilion">ngày cần cân nhắc</span>}.
+                  Sao <strong className="text-gold-soft">{sao}</strong> trong Nhị Thập Bát Tú, theo cách xem Hoàng đạo, Hắc đạo thì đây là{' '}
+                  {activities.isGoodDay ? <span className="text-jade">ngày Hoàng đạo</span> : <span className="text-[#8A5A00]">ngày Hắc đạo</span>}.
                 </p>
                 <p>
-                  Theo cách tính của Khổng Minh, đây là ngày <strong className="text-gold-soft">{khongMinh?.ten}</strong>{' '}
+                  Theo một cách xem khác, ngày xuất hành của Khổng Minh, đây là ngày <strong className="text-gold-soft">{khongMinh?.ten}</strong>{' '}
                   — {khongMinh?.tot ? 'thuận lợi cho việc xuất hành và cầu tài' : 'không thuận lợi cho việc xuất hành xa hoặc cầu tài lớn'}.
                   {' '}{khongMinh?.luanGiai}
                 </p>
@@ -265,16 +249,11 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
 
             <MiniCalendar dd={dd} mm={mm} yyyy={yyyy} basePath="/xem-ngay-tot" showQuality />
 
-            <div className="flex flex-wrap gap-3 text-sm">
-              <Link href={`/xem-ngay-tot/ngay-${pad(prevDate.dd)}-thang-${pad(prevDate.mm)}-nam-${prevDate.yyyy}`} className="text-moon hover:text-gold-soft">← Ngày trước</Link>
-              <Link href={`/xem-ngay-tot/ngay-${pad(nextDate.dd)}-thang-${pad(nextDate.mm)}-nam-${nextDate.yyyy}`} className="text-moon hover:text-gold-soft">Ngày sau →</Link>
-            </div>
-
             {napAmNgay && <MauSoHomNay hanh={napAmNgay.hanh} mauHop={napAmNgay.mauHop} />}
 
             <div className="mystic-card p-6">
-              <p className="text-gold-soft font-semibold mb-1">Trợ lý quyết định hôm nay</p>
-              <p className="text-xs text-moon mb-4">Nếu hôm nay bạn đang dự định:</p>
+              <p className="text-gold-soft font-semibold mb-1">Trợ lý quyết định cho ngày này</p>
+              <p className="text-xs text-moon mb-4">Nếu bạn định làm vào ngày này:</p>
               <div className="space-y-2.5">
                 {decisionAssistant.map((item) => (
                   <div key={item.label} className="flex items-center justify-between gap-3 bg-ink-soft rounded-md px-4 py-3 border border-ink-line">
@@ -295,7 +274,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
             <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
           </div>
 
-          <SidebarTools year={yyyy} />
+          <SidebarTools />
         </div>
 
         <p className="text-xs text-moon mt-8 text-center">

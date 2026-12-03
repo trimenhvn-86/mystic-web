@@ -94,7 +94,7 @@ export const FAQ_NGAY_TOT = [
     a: 'Ngày Hoàng đạo là ngày mang Trực thuộc nhóm tốt trong chu kỳ 12 Trực (Kiến, Trừ, Mãn, Bình, Định, Chấp, Phá, Nguy, Thành, Thu, Khai, Bế). Ngược lại, ngày mang Trực thuộc nhóm còn lại được gọi là ngày Hắc đạo, nên hạn chế làm việc lớn.'
   },
   {
-    q: 'Có nên cưới hỏi vào hôm nay không?',
+    q: 'Có nên cưới hỏi vào ngày này không?',
     a: 'Cần xem ngày có phải Hoàng đạo không, đồng thời đối chiếu tuổi cô dâu chú rể với ngày đó (tránh Tam Nương, Nguyệt Kỵ, hoặc tuổi xung khắc). Trang kết quả của TriMenh có mục "Việc nên làm/nên tránh" giúp bạn tham khảo nhanh.'
   },
   {

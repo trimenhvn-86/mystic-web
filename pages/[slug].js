@@ -125,9 +125,9 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <div className="flex flex-wrap items-center gap-1.5 text-xs text-moon mb-6">
             <Link href="/" className="hover:text-gold-soft transition-colors">Trang chủ</Link>
             <span>/</span>
-            <span className="text-parchment/70">{hub.name}</span>
+            <span className="text-parchment">{hub.name}</span>
           </div>
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">{hub.name}</h1>
+          <h1 className="font-display font-bold leading-tight text-parchment mb-2">{hub.name}</h1>
           <p className="text-moon max-w-lg mb-8">{hub.desc}</p>
 
           {hub.slug === 'tarot' && <TarotHeroCTA />}
@@ -154,7 +154,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
 
           {hub.slug !== 'than-so-hoc-hub' && hub.slug !== 'tarot' && (
             <section className="mb-10">
-              <h2 className="font-display text-xl text-parchment mb-4">{hub.slug === 'lich-ngay-tot' ? 'Tám công cụ lịch' : `Công cụ trong ${hub.name}`}</h2>
+              <h2 className="font-display text-parchment mb-4">{hub.slug === 'lich-ngay-tot' ? 'Tám công cụ lịch' : `Công cụ trong ${hub.name}`}</h2>
               <div className="grid sm:grid-cols-2 gap-3">
                 {hub.tools.map((tool) =>
                   tool.active ? (
@@ -164,8 +164,8 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
                     </Link>
                   ) : (
                     <div key={tool.label} className="mystic-card px-4 py-3.5 flex items-center justify-between opacity-50">
-                      <span className="text-parchment/70">{tool.label}</span>
-                      <span className="text-[10px] text-moon/60">Sắp ra mắt</span>
+                      <span className="text-parchment">{tool.label}</span>
+                      <span className="text-[10px] text-moon">Sắp ra mắt</span>
                     </div>
                   )
                 )}
@@ -175,21 +175,21 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
 
           {hub.slug === 'tarot' && (
             <section className="mb-10">
-              <h2 className="font-display text-xl text-parchment mb-4">Công cụ trong {hub.name}</h2>
+              <h2 className="font-display text-parchment mb-4">Công cụ trong {hub.name}</h2>
               <TarotToolGroups />
             </section>
           )}
 
           {hub.slug === 'than-so-hoc-hub' && (
             <section className="mb-10">
-              <h2 className="font-display text-xl text-parchment mb-4">Công cụ trong {hub.name}</h2>
+              <h2 className="font-display text-parchment mb-4">Công cụ trong {hub.name}</h2>
               <NumerologyQuickForm />
             </section>
           )}
 
           {hub.slug === 'tu-vi' && (
             <section className="mb-10">
-              <h2 className="font-display text-xl text-parchment mb-4">Tra cứu nhanh</h2>
+              <h2 className="font-display text-parchment mb-4">Tra cứu nhanh</h2>
               <TuViQuickLinks />
             </section>
           )}
@@ -197,34 +197,34 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <AdSlot label={`Ad slot — hub ${hub.name}`} className="mb-10" />
 
           <section className="mb-10">
-            <h2 className="font-display text-xl text-parchment mb-4">Từ điển liên quan</h2>
+            <h2 className="font-display text-parchment mb-4">Từ điển liên quan</h2>
             {dictionaryPreview.length > 0 ? (
               <div className="grid sm:grid-cols-2 gap-3">
                 {dictionaryPreview.map((t) => (
                   <Link key={t.slug} href={`/tu-dien/${t.slug}`} className="mystic-card px-4 py-3 hover:border-lich transition-colors">
                     <p className="text-gold-soft font-medium">{t.title}</p>
-                    <p className="text-sm text-moon/70 line-clamp-1">{t.shortDefinition}</p>
+                    <p className="text-sm text-moon line-clamp-1">{t.shortDefinition}</p>
                   </Link>
                 ))}
               </div>
             ) : (
-              <p className="text-sm text-moon/50">Chưa có thuật ngữ nào cho mục này — nội dung sẽ được cập nhật qua CMS.</p>
+              <p className="text-sm text-moon">Chưa có thuật ngữ nào cho mục này — nội dung sẽ được cập nhật qua CMS.</p>
             )}
           </section>
 
           <section>
-            <h2 className="font-display text-xl text-parchment mb-4">Cẩm nang liên quan</h2>
+            <h2 className="font-display text-parchment mb-4">Cẩm nang liên quan</h2>
             {guidePreview.length > 0 ? (
               <div className="grid sm:grid-cols-2 gap-3">
                 {guidePreview.map((g) => (
                   <Link key={g.slug} href={`/cam-nang/${g.slug}`} className="mystic-card px-4 py-3 hover:border-lich transition-colors">
                     <p className="text-gold-soft font-medium">{g.title}</p>
-                    <p className="text-sm text-moon/70 line-clamp-2">{g.excerpt}</p>
+                    <p className="text-sm text-moon line-clamp-2">{g.excerpt}</p>
                   </Link>
                 ))}
               </div>
             ) : (
-              <p className="text-sm text-moon/50">Chưa có bài cẩm nang nào cho mục này — nội dung sẽ được cập nhật qua CMS.</p>
+              <p className="text-sm text-moon">Chưa có bài cẩm nang nào cho mục này — nội dung sẽ được cập nhật qua CMS.</p>
             )}
           </section>
         </main>
@@ -248,10 +248,10 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <meta property="og:description" content={desc} />
         </Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }]} current={`Mệnh năm ${year}`} />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-3">{title}</h1>
+          <h1 className="font-display font-bold leading-tight text-parchment mb-3">{title}</h1>
           <p className="text-center text-parchment/85 max-w-xl mb-8 leading-relaxed">
             Người sinh năm {year} ({menh.canChi}) thuộc mệnh <strong className="text-gold-soft">{menh.napAm}</strong> (hành {menh.hanh}).
           </p>
@@ -286,13 +286,13 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
 
             {/* Y nghia ban menh */}
             <div className="mystic-card p-6">
-              <h2 className="font-display text-lg text-parchment mb-2">Đặc điểm mệnh {menh.hanh}</h2>
+              <h2 className="font-display text-parchment mb-2">Đặc điểm mệnh {menh.hanh}</h2>
               <p className="text-parchment/85">{menh.moTa}</p>
             </div>
 
             {/* Quan he ngu hanh */}
             <div className="mystic-card p-6">
-              <h2 className="font-display text-lg text-parchment mb-3">Quan hệ Ngũ Hành</h2>
+              <h2 className="font-display text-parchment mb-3">Quan hệ Ngũ Hành</h2>
               <div className="grid grid-cols-2 gap-3 text-sm">
                 <div className="bg-jade/10 border border-jade/30 rounded-md px-3 py-2.5">
                   <p className="text-jade font-medium">Được sinh bởi: {extra.duocSinhBoi}</p>
@@ -411,7 +411,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
             <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
           </div>
 
-          <p className="text-xs text-moon/50 mt-8 text-center">
+          <p className="text-xs text-moon mt-8 text-center">
             Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
           </p>
         </main>
@@ -441,10 +441,10 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <meta property="og:description" content={desc} />
         </Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }]} current={`Màu hợp mệnh năm ${year}`} />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">{title}</h1>
+          <h1 className="font-display font-bold leading-tight text-parchment mb-6">{title}</h1>
 
           <div className="mystic-card p-6 space-y-5">
             <p className="text-center text-moon">
@@ -484,7 +484,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
               </div>
             )}
 
-            <p className="text-xs text-moon/60 pt-2">
+            <p className="text-xs text-moon pt-2">
               Màu sắc nên ứng dụng vào trang phục, vật dụng cá nhân, nội thất, xe cộ để hỗ trợ vượng khí bản mệnh.
             </p>
           </div>
@@ -526,10 +526,10 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <meta property="og:description" content={desc} />
         </Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }]} current={`Vật phẩm phong thủy năm ${year}`} />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">{title}</h1>
+          <h1 className="font-display font-bold leading-tight text-parchment mb-6">{title}</h1>
 
           <div className="mystic-card p-6 space-y-5">
             <p className="text-center text-moon">
@@ -555,7 +555,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
               <p className="text-parchment/85">{daInfo.congDung}</p>
             </div>
 
-            <p className="text-xs text-moon/60 pt-2">
+            <p className="text-xs text-moon pt-2">
               Đá phong thủy nên chọn kích thước phù hợp để đeo tay/cổ, hoặc đặt tại bàn làm việc, không gian sống để hỗ trợ năng lượng bản mệnh.
             </p>
           </div>
@@ -591,10 +591,10 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
         <meta property="og:description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tuổi & Tương Hợp', href: '/tuoi-tuong-hop' }]} current={`Tuổi hợp năm ${year}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">{title}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-6">{title}</h1>
         <div className="mystic-card p-6 space-y-4">
           <div>
             <p className="text-jade font-semibold mb-2">Tam hợp (hợp nhất):</p>

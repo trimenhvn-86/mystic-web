@@ -38,7 +38,7 @@ export default function TuViMonthDashboard({ mm, yyyy, tongQuan, indexScores, be
   return (
     <>
       <div className="mb-6">
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tử Vi Tháng {mm}/{yyyy}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Tử Vi Tháng {mm}/{yyyy}</h1>
       </div>
 
       <div className="mystic-card p-6 mb-6">
@@ -84,7 +84,7 @@ export default function TuViMonthDashboard({ mm, yyyy, tongQuan, indexScores, be
               <Link key={`${d.dd}`} href={`/xem-ngay-tot/${slugOfDay(d.dd, d.mm, d.yyyy)}`} className="w-10 h-10 rounded-full bg-ink-soft border border-vermilion/40 flex items-center justify-center text-sm hover:border-vermilion transition-colors">
                 {d.dd}
               </Link>
-            )) : <p className="text-sm text-moon/60">Không có ngày cần lưu ý đặc biệt tháng này.</p>}
+            )) : <p className="text-sm text-moon">Không có ngày cần lưu ý đặc biệt tháng này.</p>}
           </div>
         </div>
       </div>
@@ -110,7 +110,7 @@ export default function TuViMonthDashboard({ mm, yyyy, tongQuan, indexScores, be
         <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
       </div>
 
-      <p className="text-xs text-moon/50 mt-8 text-center">
+      <p className="text-xs text-moon mt-8 text-center">
         Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
       </p>
     </>

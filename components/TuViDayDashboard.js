@@ -46,8 +46,8 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
     <>
       {/* Hero */}
       <div className="mb-6">
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tử Vi 12 Con Giáp Ngày {dateStr}</h1>
-        <p className="text-moon/70 text-sm mb-3">Ngày {canChiNgay} — Âm lịch {lunar.day}/{lunar.month}{lunar.leap ? ' (nhuận)' : ''}/{lunar.year}</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Tử Vi 12 Con Giáp Ngày {dateStr}</h1>
+        <p className="text-moon text-sm mb-3">Ngày {canChiNgay} — Âm lịch {lunar.day}/{lunar.month}{lunar.leap ? ' (nhuận)' : ''}/{lunar.year}</p>
         <div className="flex items-center gap-1">
           {[1, 2, 3, 4, 5].map((i) => (
             <span key={i} className={i <= rating.stars ? 'text-gold' : 'text-ink-line'}>★</span>
@@ -56,7 +56,7 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
         </div>
       </div>
 
-      <p className="text-moon/80 text-center max-w-xl mx-auto mb-8 leading-relaxed">{summary}</p>
+      <p className="text-moon text-center max-w-xl mx-auto mb-8 leading-relaxed">{summary}</p>
 
       {/* Xem nhanh */}
       <div className="flex flex-wrap justify-center gap-2 mb-8">
@@ -102,7 +102,7 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
         </div>
         <div className="mystic-card p-5 border-vermilion/30">
           <p className="text-vermilion font-semibold mb-2">Hôm nay nên tránh gì</p>
-          <ul className="text-sm space-y-1 text-parchment/70">
+          <ul className="text-sm space-y-1 text-parchment">
             {activities.kiengKy.map((v) => <li key={v}>✗ {v}</li>)}
           </ul>
         </div>
@@ -126,8 +126,8 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
         <p className="text-vermilion font-semibold mb-3">Giờ cần tránh</p>
         <div className="grid sm:grid-cols-2 gap-2.5">
           {gioHacDao.map((g) => (
-            <div key={g.chi} className="flex items-center justify-between bg-ink-soft rounded-md px-4 py-2.5 border border-ink-line opacity-80">
-              <span className="text-vermilion/90 font-display">Giờ {g.chi}</span>
+            <div key={g.chi} className="flex items-center justify-between bg-ink-soft rounded-md px-4 py-2.5 border border-ink-line">
+              <span className="text-vermilion font-display">Giờ {g.chi}</span>
               <span className="text-moon text-sm">{g.khung}</span>
             </div>
           ))}
@@ -191,7 +191,7 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
       {/* Hom qua - hom nay - ngay mai */}
       <div className="flex items-center justify-between mt-8 mb-6 text-sm">
         <Link href={`/tu-vi-hom-nay/${prevSlug}`} className="text-moon hover:text-gold-soft">← Hôm qua</Link>
-        <span className="text-moon/50">{dateStr}</span>
+        <span className="text-moon">{dateStr}</span>
         <Link href={`/tu-vi-hom-nay/${nextSlug}`} className="text-moon hover:text-gold-soft">Ngày mai →</Link>
       </div>
 
@@ -199,7 +199,7 @@ export default function TuViDayDashboard({ dashboard, dateStr, prevSlug, nextSlu
         <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
       </div>
 
-      <p className="text-xs text-moon/50 mt-8 text-center">
+      <p className="text-xs text-moon mt-8 text-center">
         Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
       </p>
     </>

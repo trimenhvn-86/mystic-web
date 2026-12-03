@@ -52,10 +52,10 @@ export default function SoSanhTuoiResult({ result, dictionaryPreview, guidePrevi
         <meta property="og:description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tuổi & Tương Hợp', href: '/tuoi-tuong-hop' }, { label: 'So sánh tuổi 2 người', href: '/so-sanh-tuoi' }]} current="Kết quả" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-8">{title}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-8">{title}</h1>
 
         <div className="mystic-card p-6 text-center mb-6">
           <div className="flex items-center justify-center gap-6 mb-4">
@@ -71,11 +71,11 @@ export default function SoSanhTuoiResult({ result, dictionaryPreview, guidePrevi
           </div>
           <p className={`font-display text-4xl ${scoreColor}`}>{score}/100</p>
           <p className={`text-lg mt-1 ${scoreColor}`}>{label}</p>
-          <p className="text-[11px] text-moon/50 mt-2">* Điểm đánh giá riêng của TriMenh, không phải quy chuẩn phong thủy truyền thống.</p>
+          <p className="text-[11px] text-moon mt-2">* Điểm đánh giá riêng của TriMenh, không phải quy chuẩn phong thủy truyền thống.</p>
         </div>
 
         <div className="mystic-card p-6 mb-6">
-          <h2 className="font-display text-lg text-parchment mb-3">Phân tích chi tiết</h2>
+          <h2 className="font-display text-parchment mb-3">Phân tích chi tiết</h2>
           <div className="grid sm:grid-cols-2 gap-3 text-sm mb-4">
             <p className="text-moon">Quan hệ Địa Chi: <strong className="text-parchment">{RELATION_LABEL[chiRelation]}</strong></p>
             <p className="text-moon">Quan hệ Ngũ hành: <strong className="text-parchment">{menhA.hanh} - {menhB.hanh} ({hanhRelation === 'sinh' ? 'Tương sinh' : hanhRelation === 'khac' ? 'Tương khắc' : hanhRelation === 'dong-hanh' ? 'Cùng hành' : 'Bình thường'})</strong></p>
@@ -105,7 +105,7 @@ export default function SoSanhTuoiResult({ result, dictionaryPreview, guidePrevi
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-6 text-center">
+        <p className="text-xs text-moon mt-6 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

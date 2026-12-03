@@ -38,11 +38,11 @@ export default function SoChiTiet({ num, info, otherNumbers, dictionaryPreview, 
         <meta name="description" content={info.tongQuan} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Thần Số Học', href: '/than-so-hoc-hub' }]} current={info.ten} />
 
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">{info.ten}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-6">{info.ten}</h1>
         <div className="mystic-card p-6 space-y-4">
           <p>{info.tongQuan}</p>
           <div className="mystic-divider pt-4">

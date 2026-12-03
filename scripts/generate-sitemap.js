@@ -29,6 +29,7 @@ const staticUrls = [
   '/cam-nang',
   '/doi-lich-am-duong',
   '/xem-ngay-tot',
+  '/chon-ngay-theo-tuoi',
   '/gio-hoang-dao',
   '/ngay-hoang-dao',
   '/ngay-hac-dao',

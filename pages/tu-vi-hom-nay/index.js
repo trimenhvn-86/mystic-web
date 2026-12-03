@@ -55,7 +55,7 @@ export default function TuViHomNayIndex({ dictionaryPreview, guidePreview }) {
         <meta name="description" content={`Tử vi hôm nay ${data.dateStr}: tổng quan, chỉ số vận trình, giờ may mắn, màu sắc, tuổi hợp và vận trình đủ 12 con giáp.`} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tử Vi', href: '/tu-vi' }]} current="Tử vi hôm nay" />
         <TuViDayDashboard {...data} dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />

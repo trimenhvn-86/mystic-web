@@ -45,7 +45,7 @@ export default function LucNhamPicker({ lunarDay, lunarMonth }) {
         <p className="text-sm text-parchment/90">{result.text}</p>
         {result.huong && <p className="text-sm text-moon mt-2">Hướng cầu tài gợi ý: <strong className="text-parchment">{result.huong}</strong></p>}
       </div>
-      <p className="text-xs text-moon/50">
+      <p className="text-xs text-moon">
         * Cách tính theo Lục Nhâm Tướng Pháp (Lý Thuần Phong) — mang tính tham khảo, chiêm nghiệm dân gian.
       </p>
     </div>

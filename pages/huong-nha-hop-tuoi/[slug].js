@@ -46,10 +46,10 @@ export default function HuongNhaResult({ gender, year, cungMenh, huong, dictiona
         <meta property="og:description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }, { label: 'Hướng nhà hợp tuổi', href: '/huong-nha-hop-tuoi' }]} current={`Năm ${year}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-8">{title}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-8">{title}</h1>
 
         <div className="mystic-card p-6 text-center mb-6">
           <p className="text-moon text-sm mb-1">{genderLabel} sinh năm {year}</p>
@@ -96,7 +96,7 @@ export default function HuongNhaResult({ gender, year, cungMenh, huong, dictiona
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Công thức tham khảo theo Bát Trạch Minh Cảnh — mang tính tham khảo, chiêm nghiệm dân gian, chưa qua kiểm duyệt chuyên gia.
         </p>
       </main>

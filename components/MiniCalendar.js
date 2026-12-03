@@ -81,10 +81,10 @@ export default function MiniCalendar({ dd, mm, yyyy, basePath = '/doi-lich-am-du
         </div>
       )}
 
-      <div className="grid grid-cols-7 gap-1 text-center text-xs font-semibold text-moon mb-1.5">
+      <div className="grid grid-cols-[repeat(7,minmax(0,1fr))] gap-1 text-center text-xs font-semibold text-moon mb-1.5">
         {THU_HEADER.map((t) => <div key={t}>{t}</div>)}
       </div>
-      <div className="grid grid-cols-7 gap-1">
+      <div className="grid grid-cols-[repeat(7,minmax(0,1fr))] gap-1">
         {cells.map((d, i) => {
           if (d === null) return <div key={`empty-${i}`} />;
           const { lunarText, good } = info(d);

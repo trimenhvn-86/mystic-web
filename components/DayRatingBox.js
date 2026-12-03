@@ -20,7 +20,7 @@ export default function DayRatingBox({ stars, label, nenLam, kiengKy }) {
           </div>
         ))}
         {kiengKy.slice(0, 2).map((v) => (
-          <div key={v} className="flex items-center gap-2 text-sm text-parchment/60">
+          <div key={v} className="flex items-center gap-2 text-sm text-parchment">
             <X size={16} className="text-vermilion flex-shrink-0" /> {v}
           </div>
         ))}

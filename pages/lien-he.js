@@ -54,11 +54,11 @@ export default function LienHe() {
         <meta property="og:description" content="Liên hệ với TriMenh để hợp tác quảng cáo, góp ý nội dung hoặc báo lỗi." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[]} current="Liên hệ" />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Liên Hệ</h1>
-        <p className="text-moon/70 text-sm mb-8">
+          <h1 className="font-display font-bold leading-tight text-parchment mb-2">Liên Hệ</h1>
+        <p className="text-moon text-sm mb-8">
           Hợp tác quảng cáo, góp ý nội dung hoặc báo lỗi — gửi cho TriMenh qua form bên dưới.
         </p>
 

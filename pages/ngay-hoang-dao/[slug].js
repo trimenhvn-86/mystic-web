@@ -83,11 +83,11 @@ export default function NgayHoangDaoResult({ dd, mm, yyyy, lunar, canChiNam, can
         <meta name="description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Ngày Hoàng đạo', href: '/ngay-hoang-dao' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className={`font-display font-extrabold text-3xl sm:text-4xl leading-tight mb-4 ${isGoodDay ? 'text-jade' : 'text-vermilion'}`}>{title}</h1>
-        <p className="text-moon/80 max-w-2xl mb-8 leading-relaxed">{summary}</p>
+        <h1 className={`font-display font-bold text-3xl sm:text-4xl leading-tight mb-4 ${isGoodDay ? 'text-jade' : 'text-vermilion'}`}>{title}</h1>
+        <p className="text-moon max-w-2xl mb-8 leading-relaxed">{summary}</p>
 
         <div className="grid md:grid-cols-[340px_1fr] gap-6 items-start">
           <CalendarImageCard dd={dd} mm={mm} yyyy={yyyy} />
@@ -106,7 +106,7 @@ export default function NgayHoangDaoResult({ dd, mm, yyyy, lunar, canChiNam, can
 
             {/* Vi sao la hoang dao */}
             <div className="mystic-card p-6">
-              <h2 className="font-display text-lg text-parchment mb-3">Vì sao {isGoodDay ? 'là' : 'không phải'} ngày Hoàng Đạo?</h2>
+              <h2 className="font-display text-parchment mb-3">Vì sao {isGoodDay ? 'là' : 'không phải'} ngày Hoàng Đạo?</h2>
               <div className="grid sm:grid-cols-2 gap-3 text-sm">
                 <p className="text-moon">Loại ngày: <strong className="text-parchment">{loaiNgay}</strong></p>
                 <p className="text-moon">Sao: <strong className="text-parchment">{sao}</strong></p>
@@ -119,7 +119,7 @@ export default function NgayHoangDaoResult({ dd, mm, yyyy, lunar, canChiNam, can
 
             {/* Gio hoang dao */}
             <div className="mystic-card p-6">
-              <h2 className="font-display text-lg text-parchment mb-3">Giờ Hoàng Đạo trong ngày</h2>
+              <h2 className="font-display text-parchment mb-3">Giờ Hoàng Đạo trong ngày</h2>
               <div className="grid sm:grid-cols-2 gap-2.5">
                 {gioHoangDao.map((g) => (
                   <div key={g.chi} className="flex items-center justify-between bg-ink-soft rounded-md px-4 py-2.5 border border-ink-line">
@@ -142,7 +142,7 @@ export default function NgayHoangDaoResult({ dd, mm, yyyy, lunar, canChiNam, can
               </div>
               <div className="mystic-card p-5 border-vermilion/30">
                 <p className="text-vermilion font-semibold mb-2">Nên tránh</p>
-                <ul className="text-sm space-y-1 text-parchment/70">
+                <ul className="text-sm space-y-1 text-parchment">
                   {activities.kiengKy.map((v) => <li key={v}>✗ {v}</li>)}
                 </ul>
               </div>
@@ -160,7 +160,7 @@ export default function NgayHoangDaoResult({ dd, mm, yyyy, lunar, canChiNam, can
           </div>
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

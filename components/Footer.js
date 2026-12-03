@@ -14,7 +14,7 @@ const SOCIALS = [
 export default function Footer({ withEmail = false }) {
   return (
     <footer className={`mt-16 bg-ink-soft border-t-4 border-parchment`}>
-      <div className="max-w-6xl mx-auto px-5 py-10">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-10">
         {/* Brand + social */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
           <div>
@@ -89,7 +89,7 @@ export default function Footer({ withEmail = false }) {
       </div>
 
       <div className="border-t border-ink-line bg-ink">
-        <div className="max-w-6xl mx-auto px-5 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-moon">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-moon">
           <p>&copy; {new Date().getFullYear()} TriMenh.com. Nội dung chỉ mang tính tham khảo, chiêm nghiệm — không khuyến khích mê tín hay phụ thuộc vào dự đoán.</p>
         </div>
       </div>

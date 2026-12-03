@@ -7,30 +7,32 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Giao diện "tờ lịch bloc": giấy sáng, mực đen xanh, đỏ lịch.
-        // Giữ nguyên TÊN token cũ để mọi trang tự đổi theo: ink = nền giấy, parchment = chữ mực.
+        // Bộ xanh ngọc, vàng kim, nền ngà (đặc tả UIUX V1, 01/12/2026).
+        // Giữ nguyên TÊN token cũ để mọi trang tự đổi: ink = nền trang, parchment = chữ chính, gold/lich = xanh thương hiệu.
         ink: {
-          DEFAULT: '#F7F6F1',   // nền giấy lịch
-          soft: '#EDEBE2',      // nền khối phụ (mặt giấy đậm hơn một chút)
-          line: '#D3CFC0'       // đường kẻ, viền
+          DEFAULT: '#FAF8F1',   // surface-page
+          soft: '#EDF5EF',      // surface-soft: vùng phụ, mục đang chọn
+          line: '#DDE5DE'       // border-default
         },
         gold: {
-          DEFAULT: '#C42B1C',   // nhấn chính = đỏ lịch (tên 'gold' giữ lại để các trang cũ tự đổi màu)
-          soft: '#8E1F15'       // đỏ sẫm — chữ nhấn mạnh, liên kết
+          DEFAULT: '#146B50',   // brand-primary (tên 'gold' giữ lại cho các trang cũ)
+          soft: '#146B50'
         },
         lich: {
-          DEFAULT: '#C42B1C',   // đỏ lịch — số ngày, nút chính, dải trên tờ lịch
-          deep: '#9E1F14'
+          DEFAULT: '#146B50',   // brand-primary: nút chính, liên kết nổi bật
+          deep: '#10543F'       // brand-hover
         },
+        kim: '#D4AD54',         // brand-gold: chỉ cho icon và chi tiết trang trí, không làm chữ nhỏ
         jade: '#1F7A5C',        // ngày tốt / Hoàng đạo
-        vermilion: '#A8231B',   // ngày xấu / Hắc đạo, cảnh báo
-        moon: '#55555F',        // chữ phụ
-        parchment: '#1B1B24'    // chữ chính — mực đen xanh
+        vermilion: '#B3261E',   // lỗi, ngày xấu / Hắc đạo
+        moon: '#52645B',        // text-secondary
+        parchment: '#253B32'    // text-primary
       },
+      borderRadius: { DEFAULT: '10px', md: '10px', lg: '12px', xl: '16px', '2xl': '16px' },
       fontFamily: {
-        display: ['"Be Vietnam Pro"', 'sans-serif'],
-        body: ['"Be Vietnam Pro"', 'sans-serif'],
-        read: ['"Source Serif 4"', '"Noto Serif"', '"Times New Roman"', 'serif'],
+        display: ['"Be Vietnam Pro"', 'Arial', 'sans-serif'],
+        body: ['"Be Vietnam Pro"', 'Arial', 'sans-serif'],
+        read: ['"Be Vietnam Pro"', 'Arial', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace']
       },
     }

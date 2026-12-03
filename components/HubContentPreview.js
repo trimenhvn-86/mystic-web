@@ -8,14 +8,14 @@ export default function HubContentPreview({ dictionaryPreview = [], guidePreview
       {dictionaryPreview.length > 0 && (
         <div>
           <div className="flex items-baseline justify-between mb-3">
-            <h2 className="font-display text-lg text-parchment">Từ điển liên quan</h2>
+            <h2 className="font-display text-parchment">Từ điển liên quan</h2>
             <Link href="/tu-dien" className="text-xs text-gold-soft hover:underline">Xem tất cả →</Link>
           </div>
           <div className="grid sm:grid-cols-2 gap-2.5">
             {dictionaryPreview.map((t) => (
               <Link key={t.slug} href={`/tu-dien/${t.slug}`} className="mystic-card px-4 py-3 hover:border-lich transition-colors">
                 <p className="text-gold-soft text-sm font-medium">{t.title}</p>
-                <p className="text-xs text-moon/70 line-clamp-1">{t.shortDefinition}</p>
+                <p className="text-xs text-moon line-clamp-1">{t.shortDefinition}</p>
               </Link>
             ))}
           </div>
@@ -24,14 +24,14 @@ export default function HubContentPreview({ dictionaryPreview = [], guidePreview
       {guidePreview.length > 0 && (
         <div>
           <div className="flex items-baseline justify-between mb-3">
-            <h2 className="font-display text-lg text-parchment">Cẩm nang liên quan</h2>
+            <h2 className="font-display text-parchment">Cẩm nang liên quan</h2>
             <Link href="/cam-nang" className="text-xs text-gold-soft hover:underline">Xem tất cả →</Link>
           </div>
           <div className="grid sm:grid-cols-2 gap-2.5">
             {guidePreview.map((g) => (
               <Link key={g.slug} href={`/cam-nang/${g.slug}`} className="mystic-card px-4 py-3 hover:border-lich transition-colors">
                 <p className="text-gold-soft text-sm font-medium">{g.title}</p>
-                <p className="text-xs text-moon/70 line-clamp-2">{g.excerpt}</p>
+                <p className="text-xs text-moon line-clamp-2">{g.excerpt}</p>
               </Link>
             ))}
           </div>

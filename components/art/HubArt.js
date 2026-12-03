@@ -2,15 +2,15 @@
  * Bộ minh họa riêng của TriMenh: hình khối phẳng, ít màu như tranh in lịch.
  * Mỗi chuyên mục một tranh. Vùng chính nằm trong dải y 75 đến 285 để cắt thành banner ngang vẫn đủ hình.
  */
-const INK = '#1B1B24';
-const RED = '#C42B1C';
-const REDD = '#9E1F14';
-const PAPER = '#F7F6F1';
-const SOFT = '#EDEBE2';
-const JADE = '#1F7A5C';
-const JADED = '#17614A';
-const GOLD = '#E0A93B';
-const STONE = '#9C998B';
+const INK = '#253B32';
+const RED = '#146B50';
+const REDD = '#10543F';
+const PAPER = '#FAF8F1';
+const SOFT = '#EDF5EF';
+const JADE = '#2E8F6B';
+const JADED = '#1F6F52';
+const GOLD = '#D4AD54';
+const STONE = '#8FA397';
 
 function star4(cx, cy, r, fill, key) {
   const k = r * 0.18;

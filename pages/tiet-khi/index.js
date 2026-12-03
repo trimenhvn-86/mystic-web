@@ -51,11 +51,11 @@ export default function TietKhiForm() {
         <meta property="og:description" content="Tra cứu Tiết Khí theo ngày Dương lịch. Xem 24 Tiết Khí trong năm và ý nghĩa." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <HubToolBreadcrumb current="Tiết khí" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Tra Cứu Tiết Khí</h1>
-        <p className="text-moon/70 text-sm mb-8">Xem ngày hôm nay thuộc Tiết Khí nào trong 24 Tiết Khí.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Tra Cứu Tiết Khí</h1>
+        <p className="text-moon text-sm mb-8">Xem ngày hôm nay thuộc Tiết Khí nào trong 24 Tiết Khí.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">Ngày
@@ -92,7 +92,7 @@ export default function TietKhiForm() {
 
           <div className="mystic-divider pt-8 space-y-6 text-parchment/85 leading-relaxed">
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">24 Tiết Khí là gì?</h2>
+              <h2 className="font-display text-parchment mb-3">24 Tiết Khí là gì?</h2>
               <p>24 Tiết Khí là hệ thống chia năm Dương lịch thành 24 mốc theo vị trí Mặt Trời, mỗi mốc cách nhau khoảng 15 ngày, phản ánh sự chuyển mùa (Lập Xuân, Xuân Phân, Hạ Chí, Thu Phân, Đông Chí...). Đây là công cụ quan trọng trong nông nghiệp truyền thống và phong thủy.</p>
             </section>
           </div>

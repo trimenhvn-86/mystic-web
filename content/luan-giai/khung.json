@@ -1,0 +1,68 @@
+{
+  "_ghiChu": "BẢN NHÁP ĐỂ THẦY TỬ VI DUYỆT VÀ SỬA. AI chỉ được dựa vào các ý dưới đây khi luận giải. Mỗi mục sửa trực tiếp, giữ nguyên tên khóa. Không thêm lời phán chắc chắn về bệnh tật, tuổi thọ, tai họa.",
+  "nhatChu": {
+    "Giáp": "Giáp Mộc như cây cổ thụ: thẳng thắn, có chí hướng, thích dẫn dắt; dễ cứng nhắc, khó cúi mình khi gặp áp lực.",
+    "Ất": "Ất Mộc như dây leo, cỏ hoa: mềm dẻo, khéo thích nghi, giỏi giao tiếp; dễ lệ thuộc hoàn cảnh, thiếu quyết đoán lúc cần.",
+    "Bính": "Bính Hỏa như mặt trời: nhiệt tình, rộng rãi, ưa nổi bật; dễ nóng vội, nói trước nghĩ sau.",
+    "Đinh": "Đinh Hỏa như ngọn đèn: tinh tế, ấm áp, giàu cảm xúc; dễ lo nghĩ, nhạy cảm với lời nói của người khác.",
+    "Mậu": "Mậu Thổ như núi đất: vững chãi, đáng tin, chậm mà chắc; dễ bảo thủ, ngại thay đổi.",
+    "Kỷ": "Kỷ Thổ như đất ruộng: kín đáo, chu đáo, biết nuôi dưỡng người khác; dễ giữ trong lòng, hay lo xa.",
+    "Canh": "Canh Kim như gươm kiếm: cương trực, quyết đoán, trọng nghĩa; dễ cứng, khó nghe lời trái ý.",
+    "Tân": "Tân Kim như trang sức: tinh tế, thích cái đẹp, có tự trọng cao; dễ nhạy cảm và hay so sánh.",
+    "Nhâm": "Nhâm Thủy như sông lớn: phóng khoáng, thông minh, ưa tự do; dễ thiếu kiên định, thay đổi nhanh.",
+    "Quý": "Quý Thủy như mưa, suối: nhạy bén, giàu trực giác, kín đáo; dễ bi quan, suy nghĩ nhiều."
+  },
+  "nguHanh": {
+    "thieu": {
+      "Kim": "Thiếu Kim: có thể thiếu sự dứt khoát, kỷ luật; nên rèn tính quyết đoán, ngăn nắp.",
+      "Mộc": "Thiếu Mộc: có thể thiếu sự phát triển, linh hoạt; nên học hỏi và mở rộng quan hệ.",
+      "Thủy": "Thiếu Thủy: có thể thiếu sự mềm mỏng, trí tuệ linh hoạt; nên đọc, học, nghỉ ngơi đủ.",
+      "Hỏa": "Thiếu Hỏa: có thể thiếu nhiệt huyết, tự tin; nên chủ động hành động, giao tiếp.",
+      "Thổ": "Thiếu Thổ: có thể thiếu sự ổn định, bền bỉ; nên xây thói quen và nền tảng lâu dài."
+    },
+    "vuong": {
+      "Kim": "Kim nhiều: cứng rắn, nguyên tắc; cần mềm mỏng hơn trong ứng xử.",
+      "Mộc": "Mộc nhiều: nhiều ý tưởng, dễ dàn trải; cần tập trung mục tiêu.",
+      "Thủy": "Thủy nhiều: linh hoạt, nhiều suy tư; cần giữ định hướng rõ.",
+      "Hỏa": "Hỏa nhiều: nhiệt huyết, nóng nảy; cần giữ bình tĩnh khi quyết định.",
+      "Thổ": "Thổ nhiều: chắc chắn, chậm; cần chủ động thay đổi khi cần."
+    }
+  },
+  "chinhTinh": {
+    "Tử Vi": "Tử Vi: có khí chất lãnh đạo, tự trọng, thích vị thế; cần biết lắng nghe.",
+    "Thiên Cơ": "Thiên Cơ: nhanh trí, giỏi tính toán, thích học; dễ lo nghĩ nhiều.",
+    "Thái Dương": "Thái Dương: rộng rãi, nhiệt tình, thích giúp người; dễ hao tâm vì người khác.",
+    "Vũ Khúc": "Vũ Khúc: thực tế, quyết đoán, nhạy chuyện tiền bạc; dễ cứng và ít nói.",
+    "Thiên Đồng": "Thiên Đồng: hiền hòa, thích bình yên, biết hưởng thụ; dễ ngại va chạm.",
+    "Liêm Trinh": "Liêm Trinh: có cá tính mạnh, nguyên tắc, nhiều đam mê; dễ cực đoan.",
+    "Thiên Phủ": "Thiên Phủ: ổn định, biết tích lũy, đáng tin; dễ thận trọng quá mức.",
+    "Thái Âm": "Thái Âm: dịu dàng, tinh tế, giàu cảm xúc; dễ nhạy cảm và hay suy nghĩ.",
+    "Tham Lang": "Tham Lang: đa tài, ham học hỏi, nhiều ham muốn trải nghiệm; cần tiết chế để không dàn trải.",
+    "Cự Môn": "Cự Môn: giỏi lý lẽ, nói năng, phân tích; dễ gây hiểu lầm hay tranh cãi.",
+    "Thiên Tướng": "Thiên Tướng: công bằng, biết giúp đỡ và phối hợp; dễ phụ thuộc người khác.",
+    "Thiên Lương": "Thiên Lương: điềm đạm, có tinh thần che chở, hay chăm lo; dễ gánh việc của người khác.",
+    "Thất Sát": "Thất Sát: mạnh mẽ, dám làm, thích thử thách; dễ nóng và biến động.",
+    "Phá Quân": "Phá Quân: thích đổi mới, dám bứt phá; dễ thay đổi, thiếu ổn định."
+  },
+  "cung": {
+    "Mệnh": "Cung Mệnh nói về tính cách và cách sống chung.",
+    "Quan Lộc": "Cung Quan Lộc nói về cách làm việc và hướng nghề nghiệp.",
+    "Tài Bạch": "Cung Tài Bạch nói về cách kiếm và giữ tiền, thái độ với tiền bạc.",
+    "Phu Thê": "Cung Phu Thê nói về cách yêu và cách chung sống với người bạn đời.",
+    "Phúc Đức": "Cung Phúc Đức nói về đời sống tinh thần, nền tảng gia tộc."
+  },
+  "namCaNhan": {
+    "1": "Năm khởi đầu: hợp mở việc mới, quyết định rõ ràng.",
+    "2": "Năm hợp tác: kiên nhẫn, lắng nghe, xây quan hệ.",
+    "3": "Năm sáng tạo: giao tiếp, thể hiện, mở rộng.",
+    "4": "Năm xây nền: kỷ luật, làm chắc từng bước.",
+    "5": "Năm thay đổi: linh hoạt, dễ có biến động và cơ hội mới.",
+    "6": "Năm gia đình, trách nhiệm: chăm sóc người thân, ổn định tổ ấm.",
+    "7": "Năm nội tâm: nghỉ ngơi, học, nhìn lại bản thân.",
+    "8": "Năm công việc, tiền bạc: quản lý, mở rộng, chú ý cân bằng.",
+    "9": "Năm khép lại: buông cái cũ, hoàn tất, chuẩn bị chu kỳ mới.",
+    "11": "Năm trực giác cao: lắng nghe cảm nhận, tránh tự áp lực.",
+    "22": "Năm xây dựng lớn: làm việc quy mô, cần kiên trì.",
+    "33": "Năm phụng sự: giúp đỡ người khác, cần giữ ranh giới cho mình."
+  }
+}

@@ -29,7 +29,7 @@ export default function NumerologyChart({ dd, mm, yyyy }) {
               count > 0 ? 'bg-gold/10 border-gold/40' : 'bg-ink-soft border-ink-line'
             }`}
           >
-            <span className={`font-display text-lg ${count > 0 ? 'text-gold-soft' : 'text-moon/30'}`}>
+            <span className={`font-display text-lg ${count > 0 ? 'text-gold-soft' : 'text-moon'}`}>
               {count > 0 ? n.toString().repeat(count) : n}
             </span>
           </div>

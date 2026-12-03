@@ -52,10 +52,10 @@ export default function XemTuoiKetHonResult({ result, advice, yearBride, yearGro
         <meta property="og:description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tuổi & Tương Hợp', href: '/tuoi-tuong-hop' }, { label: 'Xem tuổi kết hôn', href: '/xem-tuoi-ket-hon' }]} current="Kết quả" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-8">{title}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-8">{title}</h1>
 
         <div className="mystic-card p-6 text-center mb-6">
           <div className="flex items-center justify-center gap-6 mb-4">
@@ -83,7 +83,7 @@ export default function XemTuoiKetHonResult({ result, advice, yearBride, yearGro
         <div className="mystic-card p-6 space-y-2 text-sm mb-6">
           <p className="text-moon">Mệnh: <strong className="text-parchment">{menhBride.hanh}</strong> — <strong className="text-parchment">{menhGroom.hanh}</strong> ({RELATION_LABEL[hanhRelation] || 'Bình thường'})</p>
           <p className="text-moon">Quan hệ Địa Chi: <strong className="text-parchment">{RELATION_LABEL[chiRelation]}</strong></p>
-          {notes.map((n) => <p key={n} className="text-parchment/70">• {n}</p>)}
+          {notes.map((n) => <p key={n} className="text-parchment">• {n}</p>)}
         </div>
 
         <AdSlot label="Ad slot — xem tuổi kết hôn" className="mb-6" />
@@ -98,7 +98,7 @@ export default function XemTuoiKetHonResult({ result, advice, yearBride, yearGro
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

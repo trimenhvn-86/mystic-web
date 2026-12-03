@@ -85,18 +85,18 @@ export default function TarotHomNay({ initial, dictionaryPreview, guidePreview }
         <meta name="description" content={`Tarot hôm nay ${dateStr}: lá ${card.nameVi} (${upright ? 'Xuôi' : 'Ngược'}). ${dailyMsg}`} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tarot', href: '/tarot' }]} current="Tarot hôm nay" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tarot Hôm Nay</h1>
-        <p className="text-moon/70 text-sm mb-8">{dateStr} — lá bài chung cho hôm nay</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Tarot Hôm Nay</h1>
+        <p className="text-moon text-sm mb-8">{dateStr} — lá bài chung cho hôm nay</p>
 
         <div className="flex justify-center mb-6">
           <TarotCardFlip card={card} upright={upright} flipped={flipped} onFlip={() => {}} responsive hint={false} />
         </div>
 
         <div className="text-center mb-6">
-          <h2 className="font-display text-2xl text-gold-soft">{card.nameVi}</h2>
+          <h2 className="font-display text-gold-soft">{card.nameVi}</h2>
           <p className="text-sm text-moon">{card.nameEn}</p>
           <div className="flex items-center justify-center gap-2 mt-2">
             <span className="text-xs px-2.5 py-1 rounded bg-ink-soft border border-ink-line text-moon">{metaLine}</span>
@@ -155,7 +155,7 @@ export default function TarotHomNay({ initial, dictionaryPreview, guidePreview }
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-6 text-center">
+        <p className="text-xs text-moon mt-6 text-center">
           Tarot mang tính tham khảo, chiêm nghiệm — không thay thế quyết định cá nhân.
         </p>
       </main>

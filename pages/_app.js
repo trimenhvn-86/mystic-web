@@ -51,7 +51,7 @@ export default function App({ Component, pageProps }) {
         <meta name="google-site-verification" content="4Al67m0IrHmrKDCvrnmwrj2nujRtUbXkhIayyp5Dv08" />
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <meta name="theme-color" content="#F7F6F1" />
+        <meta name="theme-color" content="#FAF8F1" />
         {homeSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />}
         <meta property="og:site_name" content="TriMenh" />
         <meta property="og:type" content="website" />

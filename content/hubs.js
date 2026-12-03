@@ -19,7 +19,8 @@ const HUBS = [
       { href: '/ngay-hac-dao', label: 'Ngày Hắc đạo', active: true },
       { href: '/can-chi', label: 'Can Chi', active: true },
       { href: '/tiet-khi', label: 'Tiết khí', active: true },
-      { href: '/xem-ngay', label: 'Xem ngày theo việc cụ thể', active: true }
+      { href: '/xem-ngay', label: 'Xem ngày theo việc cụ thể', active: true },
+      { href: '/chon-ngay-theo-tuoi', label: 'Chọn ngày theo tuổi', active: true }
     ]
   },
   {

@@ -47,11 +47,11 @@ export default function MauSacHopMenhForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Tra cứu màu sắc hợp mệnh và màu nên tránh theo năm sinh, dựa trên Ngũ hành Nạp âm." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }]} current="Màu hợp mệnh" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Màu Sắc Hợp Mệnh</h1>
-        <p className="text-moon/70 text-sm mb-8">Nhập năm sinh Dương lịch để xem màu hợp và màu nên tránh.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Màu Sắc Hợp Mệnh</h1>
+        <p className="text-moon text-sm mb-8">Nhập năm sinh Dương lịch để xem màu hợp và màu nên tránh.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
             Năm sinh
@@ -67,7 +67,7 @@ export default function MauSacHopMenhForm({ dictionaryPreview, guidePreview }) {
 
         <div className="mt-10 space-y-8">
           <div className="text-parchment/85 leading-relaxed">
-            <h2 className="font-display text-xl text-parchment mb-3">Vì sao màu sắc lại hợp/kỵ với mệnh?</h2>
+            <h2 className="font-display text-parchment mb-3">Vì sao màu sắc lại hợp/kỵ với mệnh?</h2>
             <p>
               Theo Ngũ hành, mỗi mệnh (Kim, Mộc, Thủy, Hỏa, Thổ) đều có màu sắc tương ứng và màu tương sinh (hỗ trợ).
               Ngược lại, màu thuộc hành khắc chế mệnh của bạn nên hạn chế sử dụng trong trang phục, xe cộ, không gian

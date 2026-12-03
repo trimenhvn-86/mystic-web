@@ -102,11 +102,11 @@ export default function TietKhiResult({ dd, mm, yyyy, current, startDate, next, 
         <meta name="description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Tiết khí', href: '/tiet-khi' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-4">{title}</h1>
-        <p className="text-moon/80 max-w-2xl mb-8 leading-relaxed">{summary}</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-4">{title}</h1>
+        <p className="text-moon max-w-2xl mb-8 leading-relaxed">{summary}</p>
 
         <div className="grid md:grid-cols-[340px_1fr] gap-6 items-start">
           <CalendarImageCard dd={dd} mm={mm} yyyy={yyyy} />
@@ -141,7 +141,7 @@ export default function TietKhiResult({ dd, mm, yyyy, current, startDate, next, 
             <FaqSection faqs={FAQ_TIET_KHI} />
             <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
 
-            <p className="text-xs text-moon/50 text-center">
+            <p className="text-xs text-moon text-center">
               * Tính theo công thức thiên văn xấp xỉ, có thể lệch 1 ngày ở đúng thời điểm chuyển tiết so với nguồn chính thức.
             </p>
           </div>

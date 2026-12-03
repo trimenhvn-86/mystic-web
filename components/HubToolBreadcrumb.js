@@ -7,7 +7,7 @@ export default function HubToolBreadcrumb({ current }) {
       <span>/</span>
       <Link href="/lich-ngay-tot" className="hover:text-gold-soft transition-colors">Lịch &amp; Ngày Tốt</Link>
       <span>/</span>
-      <span className="text-parchment/70">{current}</span>
+      <span className="text-parchment">{current}</span>
     </div>
   );
 }

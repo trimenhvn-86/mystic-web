@@ -36,11 +36,11 @@ export default function TarotCardDetail({ card, related, dictionaryPreview, guid
         <meta name="description" content={card.meaningUpright.slice(0, 155)} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tarot', href: '/tarot' }, { label: 'Bộ bài 78 lá', href: '/tarot/bo-bai' }]} current={card.nameVi} />
 
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-8">{title}</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-8">{title}</h1>
 
         <div className="flex justify-center mb-8">
           <TarotCardArt card={card} upright={true} size={180} />

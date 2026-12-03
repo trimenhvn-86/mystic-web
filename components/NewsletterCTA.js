@@ -52,7 +52,7 @@ export default function NewsletterCTA({ title, text, button = 'Nhận lịch mi�
               onChange={(e) => setEmail(e.target.value)}
               placeholder="email@cuaban.com"
               autoComplete="email"
-              className="flex-1 min-w-0 bg-ink border border-ink-line rounded-md px-3 py-2.5 text-sm text-parchment placeholder:text-moon/60 focus:border-lich"
+              className="flex-1 min-w-0 bg-ink border border-ink-line rounded-md px-3 py-2.5 text-sm text-parchment placeholder:text-moon focus:border-lich"
             />
             <button type="submit" disabled={status === 'sending'} className="btn-gold px-4 py-2.5 text-sm whitespace-nowrap disabled:opacity-60">
               {status === 'sending' ? 'Đang gửi' : button}

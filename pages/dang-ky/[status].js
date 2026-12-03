@@ -19,7 +19,7 @@ export default function Status({ status }) {
       <Head><title>{title} — TriMenh</title><meta name="robots" content="noindex,nofollow" /></Head>
       <Header />
       <main className="max-w-xl mx-auto px-5 py-16">
-        <h1 className="font-display font-extrabold text-3xl text-parchment mb-3">{title}</h1>
+        <h1 className="font-display font-bold text-parchment mb-3">{title}</h1>
         <p className="text-moon leading-relaxed mb-6">{text}</p>
         <Link href="/" className="btn-gold px-5 py-3 inline-block">Về trang chủ</Link>
       </main>

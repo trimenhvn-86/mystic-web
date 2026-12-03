@@ -40,8 +40,8 @@ export default function TuViWeekDashboard({ week, year, monday, sunday, tongQuan
   return (
     <>
       <div className="mb-6">
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tử Vi Tuần {week}/{year}</h1>
-        <p className="text-moon/70 text-sm">{rangeStr}</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Tử Vi Tuần {week}/{year}</h1>
+        <p className="text-moon text-sm">{rangeStr}</p>
       </div>
 
       <div className="mystic-card p-6 mb-6">
@@ -66,7 +66,7 @@ export default function TuViWeekDashboard({ week, year, monday, sunday, tongQuan
                 <span>{d.thu} ({pad(d.dd)}/{pad(d.mm)})</span>
                 <span className="text-gold">{'★'.repeat(d.stars)}</span>
               </Link>
-            )) : <p className="text-sm text-moon/60">Không có ngày nổi bật rõ rệt tuần này.</p>}
+            )) : <p className="text-sm text-moon">Không có ngày nổi bật rõ rệt tuần này.</p>}
           </div>
         </div>
         <div className="mystic-card p-5 border-vermilion/30">
@@ -77,7 +77,7 @@ export default function TuViWeekDashboard({ week, year, monday, sunday, tongQuan
                 <span>{d.thu} ({pad(d.dd)}/{pad(d.mm)})</span>
                 <span className="text-vermilion">{'★'.repeat(d.stars)}</span>
               </Link>
-            )) : <p className="text-sm text-moon/60">Không có ngày cần lưu ý đặc biệt tuần này.</p>}
+            )) : <p className="text-sm text-moon">Không có ngày cần lưu ý đặc biệt tuần này.</p>}
           </div>
         </div>
       </div>
@@ -103,7 +103,7 @@ export default function TuViWeekDashboard({ week, year, monday, sunday, tongQuan
         <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
       </div>
 
-      <p className="text-xs text-moon/50 mt-8 text-center">
+      <p className="text-xs text-moon mt-8 text-center">
         Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
       </p>
     </>

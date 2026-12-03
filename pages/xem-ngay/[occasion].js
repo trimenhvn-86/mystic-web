@@ -69,11 +69,11 @@ export default function XemNgayOccasion({ occasion, initial }) {
         <meta property="og:description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Xem ngày tốt theo việc', href: '/xem-ngay' }]} current={occasion.label} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Xem Ngày Tốt {occasion.label}</h1>
-        <p className="text-moon/70 text-sm mb-8">Danh sách ngày Hoàng đạo tốt trong 60 ngày tới</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Xem Ngày Tốt {occasion.label}</h1>
+        <p className="text-moon text-sm mb-8">Danh sách ngày Hoàng đạo tốt trong 60 ngày tới</p>
 
         <div className="mystic-card p-6 mb-6">
           <p className="text-sm text-parchment/85">{occasion.tip}</p>
@@ -90,7 +90,7 @@ export default function XemNgayOccasion({ occasion, initial }) {
               <span className="text-gold">{'★'.repeat(d.stars)}</span>
             </Link>
           )) : (
-            <p className="text-sm text-moon/60 text-center">Chưa tìm thấy ngày nổi bật trong 60 ngày tới, thử xem thêm tại Xem ngày tốt.</p>
+            <p className="text-sm text-moon text-center">Chưa tìm thấy ngày nổi bật trong 60 ngày tới, thử xem thêm tại Xem ngày tốt.</p>
           )}
         </div>
 
@@ -111,7 +111,7 @@ export default function XemNgayOccasion({ occasion, initial }) {
           Xem chi tiết đầy đủ 1 ngày cụ thể →
         </Link>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Danh sách dựa trên đánh giá Hoàng đạo/Hắc đạo chung — chưa tính riêng đặc thù từng việc theo trường phái chuyên sâu, mang tính tham khảo.
         </p>
       </main>

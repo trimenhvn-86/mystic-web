@@ -23,12 +23,12 @@ export default function GioiThieu() {
         />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl">
         <div className="text-center mb-8">
           <Image src="/brand/trimenh-logo.png" alt="TriMenh" width={96} height={96} className="mx-auto mb-4" />
           <Breadcrumb trail={[]} current="Giới thiệu" />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">TriMenh — Khám phá vận mệnh, kiến tạo tương lai.</h1>
+          <h1 className="font-display font-bold leading-tight text-parchment mb-1">TriMenh — Khám phá vận mệnh, kiến tạo tương lai.</h1>
           <p className="text-gold-soft text-sm">Hiểu mình để sống tốt hơn</p>
         </div>
 
@@ -51,7 +51,7 @@ export default function GioiThieu() {
             dùng không chỉ nhận được một lời luận giải mà còn có thêm những gợi ý để ứng dụng vào cuộc sống hằng ngày.
           </p>
           <div className="mystic-divider pt-5">
-            <p className="text-moon/90">
+            <p className="text-moon">
               TriMenh không khuyến khích mê tín hay phụ thuộc vào dự đoán. Chúng tôi mong muốn mỗi công cụ trở thành một
               nguồn tham khảo hữu ích, giúp bạn hiểu mình rõ hơn, nhận diện cơ hội, chuẩn bị cho thử thách và sống chủ động hơn.
             </p>
@@ -60,7 +60,7 @@ export default function GioiThieu() {
 
         {/* Triet ly cai ten "Tri Menh" */}
         <div className="mystic-card p-6 sm:p-8 mt-8 border-gold/20">
-          <h2 className="font-display text-xl text-parchment mb-4 text-center">Vì sao là &quot;Tri Mệnh&quot;?</h2>
+          <h2 className="font-display text-parchment mb-4 text-center">Vì sao là &quot;Tri Mệnh&quot;?</h2>
           <div className="space-y-4 text-parchment/85 leading-relaxed text-[15px]">
             <p>
               Trong Kinh Dịch có câu: &quot;Lạc Thiên tri mệnh, cố bất ưu&quot; – nghĩa là thuận theo lẽ trời, thấu hiểu số mệnh,
@@ -90,7 +90,7 @@ export default function GioiThieu() {
 
         {/* 6 Hub */}
         <div className="mt-8">
-          <h2 className="font-display text-xl text-parchment mb-4 text-center">6 Hub tri thức của TriMenh</h2>
+          <h2 className="font-display text-parchment mb-4 text-center">6 Hub tri thức của TriMenh</h2>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
             {HUBS.map((h) => {
               const Icon = HUB_ICONS[h.icon] || Layers;
@@ -100,7 +100,7 @@ export default function GioiThieu() {
                     <Icon size={18} className="text-gold" />
                   </div>
                   <p className="text-gold-soft font-medium text-sm mb-1">{h.name}</p>
-                  <p className="text-xs text-moon/70">{h.desc}</p>
+                  <p className="text-xs text-moon">{h.desc}</p>
                 </Link>
               );
             })}
@@ -109,7 +109,7 @@ export default function GioiThieu() {
 
         {/* Cong cu pho bien */}
         <div className="mt-10">
-          <h2 className="font-display text-xl text-parchment mb-4 text-center">Công cụ miễn phí tại TriMenh</h2>
+          <h2 className="font-display text-parchment mb-4 text-center">Công cụ miễn phí tại TriMenh</h2>
           <div className="grid sm:grid-cols-2 gap-2.5">
             {popularTools.map((t) => (
               <Link key={t.href} href={t.href} className="flex items-start gap-2.5 bg-ink-soft border border-ink-line rounded-md px-4 py-3 text-sm text-parchment/85 hover:border-lich transition-colors">

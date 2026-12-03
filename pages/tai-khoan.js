@@ -43,12 +43,12 @@ function Overview({ me, reload }) {
   return (
     <div className="grid md:grid-cols-2 gap-5">
       <section className="mystic-card p-6">
-        <h2 className="font-display font-bold text-lg text-parchment mb-1">Gói hiện tại: {p.name}</h2>
+        <h2 className="font-display font-bold text-parchment mb-1">Gói hiện tại: {p.name}</h2>
         <p className="text-sm text-moon mb-4">{p.id === 'free' ? 'Gói miễn phí không giới hạn thời gian.' : `Hết hạn ngày ${fmtDate(me.user.planExpires)}.`}</p>
         <Link href="/goi" className="btn-line px-4 py-2 inline-block text-sm">{p.id === 'free' ? 'Nâng cấp gói' : 'Gia hạn hoặc đổi gói'}</Link>
       </section>
       <section className="mystic-card p-6">
-        <h2 className="font-display font-bold text-lg text-parchment mb-4">Hạn mức tháng {u.month.slice(5)}/{u.month.slice(0, 4)}</h2>
+        <h2 className="font-display font-bold text-parchment mb-4">Hạn mức tháng {u.month.slice(5)}/{u.month.slice(0, 4)}</h2>
         <Meter label="Lượt xuất báo cáo" used={u.used} limit={u.limit} />
         <Meter label="Hồ sơ đã lưu" used={u.profiles} limit={u.profilesLimit} />
         {u.credits > 0 && <p className="text-sm text-moon">Còn {u.credits} lượt mua lẻ, dùng sau khi hết hạn mức tháng và không mất khi sang tháng.</p>}
@@ -77,7 +77,7 @@ function Profiles({ me, reload }) {
   return (
     <div className="grid md:grid-cols-2 gap-5">
       <section className="mystic-card p-6">
-        <h2 className="font-display font-bold text-lg text-parchment mb-3">Hồ sơ ({list.length}/{me.usage.profilesLimit})</h2>
+        <h2 className="font-display font-bold text-parchment mb-3">Hồ sơ ({list.length}/{me.usage.profilesLimit})</h2>
         {list.length === 0 && <p className="text-sm text-moon">Chưa có hồ sơ. Thêm người đầu tiên ở bên cạnh.</p>}
         <ul className="divide-y divide-ink-line">
           {list.map((p) => (
@@ -85,6 +85,8 @@ function Profiles({ me, reload }) {
               <span><b className="text-parchment">{p.name}</b> <span className="text-moon">{String(p.dd).padStart(2, '0')}/{String(p.mm).padStart(2, '0')}/{p.yyyy}, {p.gender === 'nu' ? 'nữ' : 'nam'}{p.gio !== null && p.gio !== undefined ? `, giờ ${CHI_GIO[p.gio].split(' ')[0]}` : ''}</span></span>
               <span className="flex gap-3 whitespace-nowrap">
                 <Link href={`/bao-cao?id=${p.id}`} className="text-lich underline">Báo cáo</Link>
+                <Link href="/chon-ngay-theo-tuoi" className="text-lich underline">Chọn ngày</Link>
+                <Link href="/than-so-pro" className="text-lich underline">Thần số Pro</Link>
                 <Link href={`/than-so-hoc?dd=${p.dd}&mm=${p.mm}&yyyy=${p.yyyy}&hoTen=${encodeURIComponent(p.name)}`} className="text-lich underline">Xem</Link>
                 <button onClick={() => del(p.id)} className="text-moon underline" aria-label={`Xóa hồ sơ ${p.name}`}>Xóa</button>
               </span>
@@ -93,7 +95,7 @@ function Profiles({ me, reload }) {
         </ul>
       </section>
       <form onSubmit={add} className="mystic-card p-6">
-        <h2 className="font-display font-bold text-lg text-parchment mb-3">Thêm hồ sơ</h2>
+        <h2 className="font-display font-bold text-parchment mb-3">Thêm hồ sơ</h2>
         <label className="block text-sm mb-1 text-parchment" htmlFor="pn">Tên</label>
         <input id="pn" className={`${inputCls} mb-3`} value={f.name} onChange={set('name')} required />
         <fieldset className="mb-3"><legend className="text-sm mb-1 text-parchment">Ngày sinh dương lịch</legend>
@@ -120,7 +122,7 @@ function Orders() {
   const label = { pending: 'Chờ thanh toán', paid: 'Đã thanh toán', cancelled: 'Đã hủy' };
   return (
     <section className="mystic-card p-6 overflow-x-auto">
-      <h2 className="font-display font-bold text-lg text-parchment mb-3">Đơn hàng</h2>
+      <h2 className="font-display font-bold text-parchment mb-3">Đơn hàng</h2>
       {data.orders.length === 0 ? <p className="text-sm text-moon">Chưa có đơn nào. <Link href="/goi" className="text-lich underline">Xem các gói</Link></p> : (
         <table className="w-full text-sm"><thead><tr className="text-left border-b border-ink-line text-parchment"><th className="py-2 pr-3">Mã</th><th className="pr-3">Gói</th><th className="pr-3">Số tiền</th><th>Tình trạng</th></tr></thead>
           <tbody>{data.orders.map((o) => (
@@ -143,7 +145,7 @@ function Brand({ me }) {
   }
   return (
     <form onSubmit={save} className="mystic-card p-6">
-      <h2 className="font-display font-bold text-lg text-parchment mb-1">Thông tin in trên báo cáo</h2>
+      <h2 className="font-display font-bold text-parchment mb-1">Thông tin in trên báo cáo</h2>
       <p className="text-sm text-moon mb-3">{pro ? 'Tên và liên hệ này sẽ in ở đầu và cuối mọi báo cáo bạn xuất.' : 'Chỉ đại lý Pro mới in được tên và liên hệ của riêng mình. Bạn vẫn có thể lưu sẵn ở đây.'}</p>
       <div className="grid sm:grid-cols-3 gap-3 mb-3">
         <input aria-label="Tên hiển thị" placeholder="Tên hiển thị" className={inputCls} value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
@@ -165,7 +167,7 @@ function Agent({ me }) {
   return (
     <div className="space-y-5">
       <section className="mystic-card p-6">
-        <h2 className="font-display font-bold text-lg text-parchment mb-1">Liên kết giới thiệu của bạn</h2>
+        <h2 className="font-display font-bold text-parchment mb-1">Liên kết giới thiệu của bạn</h2>
         <p className="text-sm text-moon mb-3">Hạng: <b className="text-parchment">{d.tier === 'pro' ? 'Đại lý Pro' : 'Cộng tác viên'}</b>{d.proExpires ? `, hết hạn ${fmtDate(d.proExpires)}` : ''}. Số đơn đã thanh toán: {d.paidCount}. Mã của bạn: <b className="font-mono text-parchment">{d.code}</b></p>
         <div className="flex gap-2">
           <input readOnly aria-label="Liên kết giới thiệu" className={`${inputCls} font-mono text-sm`} value={link} onFocus={(e) => e.target.select()} />
@@ -181,7 +183,7 @@ function Agent({ me }) {
       </section>
       <p className="text-xs text-moon">Chi vào ngày 10 hằng tháng khi “Có thể nhận” từ {fmtVnd(d.minPayout)}. Đã chi: {fmtVnd(d.paidOut)}.</p>
       <section className="mystic-card p-6 overflow-x-auto">
-        <h2 className="font-display font-bold text-lg text-parchment mb-3">Đơn gần đây</h2>
+        <h2 className="font-display font-bold text-parchment mb-3">Đơn gần đây</h2>
         {d.recent.length === 0 ? <p className="text-sm text-moon">Chưa có đơn nào từ khách của bạn.</p> : (
           <table className="w-full text-sm"><thead><tr className="text-left border-b border-ink-line text-parchment"><th className="py-2 pr-3">Ngày</th><th className="pr-3">Khách</th><th className="pr-3">Gói</th><th className="pr-3">Hoa hồng</th><th>Tình trạng</th></tr></thead>
             <tbody>{d.recent.map((o) => <tr key={o.id} className="border-b border-ink-line text-moon"><td className="py-2 pr-3">{fmtDate(o.paidAt)}</td><td className="pr-3">{o.customer}</td><td className="pr-3">{o.name}</td><td className="pr-3">{fmtVnd(o.commission)} ({Math.round(o.rate * 100)}%)</td><td>{o.commissionPaid ? 'Đã chi' : 'Chưa chi'}</td></tr>)}</tbody></table>
@@ -207,7 +209,7 @@ export default function TaiKhoan() {
       <Header />
       <main className="max-w-5xl mx-auto px-5 py-10">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <div><h1 className="font-display font-extrabold text-3xl text-parchment">Tài khoản</h1><p className="text-sm text-moon">{me.user.name} · {me.user.email}</p></div>
+          <div><h1 className="font-display font-bold text-parchment">Tài khoản</h1><p className="text-sm text-moon">{me.user.name} · {me.user.email}</p></div>
           <button onClick={logout} className="btn-line px-4 py-2 text-sm">Đăng xuất</button>
         </div>
         <div className="flex gap-2 flex-wrap mb-6" role="tablist">

@@ -23,7 +23,7 @@ const GROUPS = [
 export function TarotHeroCTA() {
   return (
     <div className="mb-10">
-      <p className="text-moon/80 text-center mb-4">Chọn cách trải bài phù hợp với câu hỏi của bạn:</p>
+      <p className="text-moon text-center mb-4">Chọn cách trải bài phù hợp với câu hỏi của bạn:</p>
       <div className="grid sm:grid-cols-3 gap-3">
         <Link href="/tarot-hom-nay" className="flex flex-col items-center gap-2 mystic-card p-5 hover:border-lich transition-colors">
           <Sparkles size={22} className="text-gold" />

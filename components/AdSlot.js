@@ -34,7 +34,7 @@ export default function AdSlot({ label = 'Quảng cáo', className = '', slim = 
   return (
     <div className={className}>
       <p className="text-[11px] text-moon mb-1">Quảng cáo</p>
-      <div className="ad-frame w-full min-h-[100px] flex items-center justify-center text-xs text-moon/60">
+      <div className="ad-frame w-full min-h-[100px] flex items-center justify-center text-xs text-moon">
         {/* TODO: thay bằng <ins class="adsbygoogle" ...></ins> thật */}
       </div>
     </div>

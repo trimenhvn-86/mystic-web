@@ -59,11 +59,11 @@ export default function NgayHoangDaoForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Tra cứu ngày Hoàng đạo theo ngày tháng năm. Xem giờ hoàng đạo, việc nên làm, việc kiêng kỵ và luận giải chi tiết." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <HubToolBreadcrumb current="Ngày Hoàng đạo" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Ngày Hoàng Đạo</h1>
-        <p className="text-moon/70 text-sm mb-8">Tra cứu ngày Hoàng đạo theo ngày, tháng, năm.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Ngày Hoàng Đạo</h1>
+        <p className="text-moon text-sm mb-8">Tra cứu ngày Hoàng đạo theo ngày, tháng, năm.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">Ngày
@@ -100,19 +100,19 @@ export default function NgayHoangDaoForm({ dictionaryPreview, guidePreview }) {
 
           <div className="mystic-divider pt-8 space-y-6 text-parchment/85 leading-relaxed">
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Ngày Hoàng Đạo là gì?</h2>
+              <h2 className="font-display text-parchment mb-3">Ngày Hoàng Đạo là gì?</h2>
               <p>Ngày Hoàng Đạo là ngày mang Trực thuộc nhóm cát tinh trong chu kỳ 12 Trực (Kiến, Trừ, Mãn, Bình, Định, Chấp, Phá, Nguy, Thành, Thu, Khai, Bế), được dân gian xem là thuận lợi cho các việc quan trọng như khai trương, cưới hỏi, xuất hành.</p>
             </section>
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Cách xác định ngày Hoàng Đạo</h2>
+              <h2 className="font-display text-parchment mb-3">Cách xác định ngày Hoàng Đạo</h2>
               <p>Trực của một ngày được tính dựa trên Chi của ngày đối chiếu với Chi của tháng Âm lịch, lặp lại theo chu kỳ cố định 12 ngày. TriMenh tự động tính Trực và đối chiếu thêm Sao (Nhị Thập Bát Tú) để đưa ra đánh giá tổng hợp.</p>
             </section>
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Ngày này phù hợp làm gì?</h2>
+              <h2 className="font-display text-parchment mb-3">Ngày này phù hợp làm gì?</h2>
               <p>Ngày Hoàng Đạo thường phù hợp cho khai trương, ký hợp đồng, xuất hành, cầu tài. Tuy nhiên vẫn nên đối chiếu thêm tuổi bản mệnh và mục đích cụ thể trước khi quyết định.</p>
             </section>
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Những lưu ý khi chọn ngày</h2>
+              <h2 className="font-display text-parchment mb-3">Những lưu ý khi chọn ngày</h2>
               <p>Không có ngày nào tốt tuyệt đối cho mọi người và mọi việc — nên xem đây là 1 kênh tham khảo bên cạnh các yếu tố thực tế khác.</p>
             </section>
           </div>

@@ -55,10 +55,10 @@ export default function ConSoMayMan() {
       <>
         <Head><title>Con Số May Mắn Của Bạn — TriMenh</title></Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <Breadcrumb trail={[{ label: 'Thần Số Học', href: '/than-so-hoc-hub' }]} current="Con số may mắn" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">Con Số May Mắn</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-6">Con Số May Mắn</h1>
           <div className="mystic-card p-6 text-center space-y-4">
             <p className="text-moon text-sm">Số Chủ Đạo: <strong className="text-parchment">{result.lifePath}</strong> — Mệnh: <strong className="text-parchment">{result.hanh}</strong></p>
             <div className="flex justify-center gap-3 flex-wrap pt-2">
@@ -94,10 +94,10 @@ export default function ConSoMayMan() {
         <meta property="og:description" content="Tìm con số may mắn hợp với bản mệnh dựa trên ngày sinh, kết hợp Thần số học và Ngũ hành." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Con Số May Mắn</h1>
-        <p className="text-moon/70 text-sm mb-8">Nhập ngày sinh để tìm con số hợp mệnh</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Con Số May Mắn</h1>
+        <p className="text-moon text-sm mb-8">Nhập ngày sinh để tìm con số hợp mệnh</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">

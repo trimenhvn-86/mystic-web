@@ -119,8 +119,8 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
           <p className={khongMinh?.tot ? 'text-jade' : 'text-vermilion'}>
             {khongMinh?.tot ? '✓ Nên xuất hành, cầu tài trong hôm nay.' : '✗ Không nên xuất hành xa hoặc cầu tài lớn trong hôm nay.'}
           </p>
-          <p className="text-sm text-parchment/80">{khongMinh?.luanGiai}</p>
-          <p className="text-xs text-moon/60 pt-2">Xem chi tiết đầy đủ ở tab &quot;Khổng Minh&quot; và tính giờ cụ thể ở tab &quot;Lục Nhâm&quot;.</p>
+          <p className="text-sm text-parchment">{khongMinh?.luanGiai}</p>
+          <p className="text-xs text-moon pt-2">Xem chi tiết đầy đủ ở tab &quot;Khổng Minh&quot; và tính giờ cụ thể ở tab &quot;Lục Nhâm&quot;.</p>
         </div>
       )
     },
@@ -139,7 +139,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
             </p>
             <p className="text-sm text-parchment/90">{khongMinh?.luanGiai}</p>
           </div>
-          <p className="text-xs text-moon/50">
+          <p className="text-xs text-moon">
             * Theo tài liệu &quot;Ngày tốt xuất hành của Cụ Khổng Minh&quot; (ngày âm lịch, áp dụng mọi năm) — mang tính tham khảo, chiêm nghiệm dân gian.
           </p>
         </div>
@@ -192,11 +192,11 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
         <meta property="og:image" content={`https://trimenh.com/api/lich-anh?dd=${dd}&mm=${mm}&yyyy=${yyyy}`} />
       </Head>
       <Header />
-      <main className="max-w-6xl mx-auto px-5 py-8 sm:py-12">
+      <main className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Xem ngày tốt', href: '/xem-ngay-tot' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-4">{title}</h1>
-        <p className="text-moon/80 max-w-2xl mb-3 leading-relaxed">{summary}</p>
-        <p className="text-moon/80 text-center max-w-2xl mx-auto mb-8 leading-relaxed text-sm">
+        <h1 className="font-display font-bold leading-tight text-parchment mb-4">{title}</h1>
+        <p className="text-moon max-w-2xl mb-3 leading-relaxed">{summary}</p>
+        <p className="text-moon text-center max-w-2xl mx-auto mb-8 leading-relaxed text-sm">
           Ngày {canChiNgay}, năm {canChiNam}, nạp âm {napAmNgay?.napAm}.
           {gioHoangDao?.length ? ` Giờ Hoàng đạo: ${gioHoangDao.map((g) => `${g.chi} (${g.khung})`).join(', ')}.` : ''}{' '}
           Xem thêm: <Link href={`/gio-hoang-dao/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-gold-soft hover:underline">giờ Hoàng đạo</Link>,{' '}
@@ -240,7 +240,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
             <ResultTabs tabs={tabs} />
 
             <div className="mystic-card p-6">
-              <h2 className="font-display text-lg text-gold-soft mb-3">Luận giải chi tiết</h2>
+              <h2 className="font-display text-gold-soft mb-3">Luận giải chi tiết</h2>
               <div className="space-y-3 text-sm leading-relaxed text-parchment/90">
                 <p>
                   Ngày {dd}/{mm}/{yyyy} Dương lịch tương ứng {lunar.day}/{lunar.month}{lunar.leap ? ' (nhuận)' : ''}/{lunar.year} Âm lịch,
@@ -257,7 +257,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
                   Nếu cần chọn giờ xuất hành cụ thể trong ngày, nên tham khảo thêm mục Lục Nhâm (tính theo giờ dự định đi) và mục
                   Giờ đẹp (giờ Hoàng đạo cố định trong ngày) để chọn thời điểm phù hợp nhất.
                 </p>
-                <p className="text-xs text-moon/50 pt-1">
+                <p className="text-xs text-moon pt-1">
                   Toàn bộ nội dung trên mang tính tham khảo, chiêm nghiệm dân gian theo Lịch Vạn Niên — không thay thế quyết định cá nhân.
                 </p>
               </div>
@@ -298,7 +298,7 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
           <SidebarTools year={yyyy} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

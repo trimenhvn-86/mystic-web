@@ -15,11 +15,11 @@ export default function ChinhSachBaoMat() {
         <meta name="robots" content="noindex, follow" />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl">
         <Breadcrumb trail={[]} current="Chính sách bảo mật" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Chính Sách Bảo Mật</h1>
-        <p className="text-moon/70 text-sm mb-8">Cập nhật lần cuối: tháng 12/2026</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Chính Sách Bảo Mật</h1>
+        <p className="text-moon text-sm mb-8">Cập nhật lần cuối: tháng 12/2026</p>
 
         <div className="mystic-card p-6 sm:p-8 space-y-6 leading-relaxed text-parchment/90 text-[15px]">
           <p>
@@ -29,7 +29,7 @@ export default function ChinhSachBaoMat() {
           </p>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">1. Thông tin chúng tôi thu thập</h2>
+            <h2 className="font-display text-gold-soft mb-3">1. Thông tin chúng tôi thu thập</h2>
             <p className="mb-3">Bạn <strong>không cần tài khoản</strong> để dùng các công cụ tra cứu miễn phí. Chúng tôi thu thập một số thông tin sau:</p>
             <ul className="list-disc pl-5 space-y-2">
               <li>
@@ -65,7 +65,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">2. Cookie</h2>
+            <h2 className="font-display text-gold-soft mb-3">2. Cookie</h2>
             <p>
               Website sử dụng cookie của Google Analytics để phân tích lượt truy cập. Bạn có thể chặn cookie này bất kỳ
               lúc nào qua cài đặt trình duyệt (thường ở mục Quyền riêng tư/Privacy) hoặc dùng tiện ích chặn theo dõi —
@@ -74,7 +74,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">3. Chia sẻ thông tin với bên thứ ba</h2>
+            <h2 className="font-display text-gold-soft mb-3">3. Chia sẻ thông tin với bên thứ ba</h2>
             <p className="mb-3">Chúng tôi <strong>không bán</strong> thông tin của bạn cho bất kỳ ai. Thông tin chỉ được chia sẻ với các bên cung cấp dịch vụ cần thiết để vận hành website:</p>
             <ul className="list-disc pl-5 space-y-2">
               <li><strong>Google Analytics</strong> — đo lường lượt truy cập ẩn danh.</li>
@@ -85,7 +85,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">4. Quảng cáo</h2>
+            <h2 className="font-display text-gold-soft mb-3">4. Quảng cáo</h2>
             <p>
               TriMenh.com có thể hiển thị quảng cáo trong tương lai để duy trì vận hành miễn phí cho người dùng. Nếu có,
               đơn vị quảng cáo (VD: Google AdSense) có thể sử dụng cookie riêng của họ để cá nhân hóa quảng cáo — bạn có
@@ -97,7 +97,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">5. Bảo mật dữ liệu</h2>
+            <h2 className="font-display text-gold-soft mb-3">5. Bảo mật dữ liệu</h2>
             <p>
               Website sử dụng kết nối HTTPS mã hóa cho mọi lượt truy cập. Vì không yêu cầu tài khoản/mật khẩu, TriMenh.com
               không lưu trữ thông tin đăng nhập hay dữ liệu nhạy cảm (thông tin tài chính, giấy tờ tùy thân...) của người dùng.
@@ -105,7 +105,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">6. Quyền của bạn</h2>
+            <h2 className="font-display text-gold-soft mb-3">6. Quyền của bạn</h2>
             <p>
               Với công cụ tra cứu miễn phí, thông tin bạn nhập không được lưu lại sau khi rời trang. Với tài khoản, bạn
               có thể tự xóa từng hồ sơ trong trang Tài khoản, và có thể yêu cầu xóa toàn bộ tài khoản cùng dữ liệu liên quan. Nếu bạn từng gửi thông tin qua form Liên hệ và muốn yêu cầu xóa, vui
@@ -114,7 +114,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">7. Trẻ em</h2>
+            <h2 className="font-display text-gold-soft mb-3">7. Trẻ em</h2>
             <p>
               TriMenh.com không hướng đến đối tượng trẻ em dưới 13 tuổi và không chủ đích thu thập thông tin từ nhóm
               tuổi này. Nếu phát hiện có thu thập ngoài ý muốn, chúng tôi sẽ xóa ngay khi được thông báo.
@@ -122,7 +122,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div>
-            <h2 className="font-display text-lg text-gold-soft mb-3">8. Liên hệ</h2>
+            <h2 className="font-display text-gold-soft mb-3">8. Liên hệ</h2>
             <p>
               Nếu có thắc mắc về Chính sách bảo mật này, vui lòng liên hệ qua trang{' '}
               <a href="/lien-he" className="text-gold-soft underline">Liên hệ</a> của website.
@@ -130,7 +130,7 @@ export default function ChinhSachBaoMat() {
           </div>
 
           <div className="mystic-divider pt-5">
-            <p className="text-xs text-moon/60">
+            <p className="text-xs text-moon">
               Chính sách này có thể được cập nhật theo thời gian để phản ánh đúng thực tế vận hành của website. Phiên
               bản mới nhất luôn được đăng tại trang này.
             </p>

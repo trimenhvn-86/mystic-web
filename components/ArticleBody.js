@@ -44,7 +44,7 @@ export default function ArticleBody({ html, seed = '', hub = '' }) {
       <p className="font-display font-bold text-parchment mb-2">Trong bài này</p>
       <ol className="space-y-1.5 text-[0.95rem]">
         {toc.map((t, i) => (
-          <li key={t.id}><a href={`#${t.id}`} className="text-moon hover:text-lich"><span className="text-moon/60 mr-2">{i + 1}.</span>{t.text}</a></li>
+          <li key={t.id}><a href={`#${t.id}`} className="text-moon hover:text-lich"><span className="text-moon mr-2">{i + 1}.</span>{t.text}</a></li>
         ))}
       </ol>
     </nav>

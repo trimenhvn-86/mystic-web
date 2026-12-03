@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { useRouter } from 'next/router';
 import { CalendarDays, Layers, Repeat, Hash } from 'lucide-react';
 
@@ -10,8 +10,9 @@ const TABS = [
   { id: 'lich', label: 'Đổi lịch', icon: Repeat },
   { id: 'so', label: 'Thần số học', icon: Hash }
 ];
+const BUTTON = { ngay: 'Xem ngày', menh: 'Tra mệnh', lich: 'Đổi lịch', so: 'Lập biểu đồ' };
 
-/** Khối tra cứu đầu trang chủ: chọn việc, nhập một thông tin, sang thẳng trang kết quả. */
+/** Khối tra cứu đầu trang chủ: bốn tab, mỗi tab một biểu mẫu nhỏ, gửi thẳng tới công cụ thật. Một nút chính. */
 export default function HeroLookup({ todayIso, defaultYear }) {
   const router = useRouter();
   const [tab, setTab] = useState('ngay');
@@ -20,71 +21,80 @@ export default function HeroLookup({ todayIso, defaultYear }) {
   const [dob, setDob] = useState('');
   const [name, setName] = useState('');
   const [err, setErr] = useState('');
+  const tabRefs = useRef([]);
 
-  function dateSlug(iso) {
-    const [y, m, d] = iso.split('-');
-    return `ngay-${pad(d)}-thang-${pad(m)}-nam-${y}`;
-  }
+  const dateSlug = (iso) => { const [y, m, d] = iso.split('-'); return `ngay-${pad(d)}-thang-${pad(m)}-nam-${y}`; };
 
   function submit(e) {
     e.preventDefault();
     setErr('');
     if (tab === 'ngay' || tab === 'lich') {
-      if (!date) { setErr('Chọn ngày cần xem.'); return; }
+      if (!date) { setErr('Chọn ngày cần xem, ví dụ 01/12/2026.'); return; }
       router.push(`/${tab === 'ngay' ? 'xem-ngay-tot' : 'doi-lich-am-duong'}/${dateSlug(date)}`);
     } else if (tab === 'menh') {
       const y = parseInt(year, 10);
-      if (!y || y < 1900 || y > 2100) { setErr('Nhập năm sinh từ 1900 đến 2100.'); return; }
+      if (!y || y < 1900 || y > 2100) { setErr('Nhập năm sinh từ 1900 đến 2100, ví dụ 1995.'); return; }
       router.push(`/${y}-menh-gi`);
     } else {
-      if (!dob || !name.trim()) { setErr('Nhập đủ ngày sinh và họ tên.'); return; }
+      if (!dob || !name.trim()) { setErr('Nhập đủ ngày sinh và họ tên đầy đủ.'); return; }
       const [y, m, d] = dob.split('-');
-      const q = new URLSearchParams({ dd: String(parseInt(d, 10)), mm: String(parseInt(m, 10)), yyyy: y, hoTen: name.trim() });
-      router.push(`/than-so-hoc?${q.toString()}`);
+      router.push(`/than-so-hoc?${new URLSearchParams({ dd: String(parseInt(d, 10)), mm: String(parseInt(m, 10)), yyyy: y, hoTen: name.trim() })}`);
     }
   }
 
-  const field = 'w-full bg-white border border-ink-line rounded-md px-3.5 py-3 text-base text-parchment focus:border-lich';
-  const labels = { ngay: 'Chọn ngày cần xem', lich: 'Chọn ngày dương lịch', menh: 'Năm sinh của bạn' };
-  const buttons = { ngay: 'Xem ngày này', lich: 'Đổi sang âm lịch', menh: 'Tra mệnh', so: 'Lập biểu đồ' };
+  // Mũi tên trái phải chuyển tab
+  function onKey(e, i) {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const n = (i + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length;
+    setTab(TABS[n].id); setErr('');
+    tabRefs.current[n] && tabRefs.current[n].focus();
+  }
 
   return (
     <div className="mystic-card overflow-hidden">
-      <div role="tablist" aria-label="Chọn việc cần tra" className="grid grid-cols-4 border-b border-ink-line">
-        {TABS.map((t) => {
-          const Icon = t.icon;
-          const on = tab === t.id;
-          return (
-            <button key={t.id} role="tab" aria-selected={on} type="button" onClick={() => { setTab(t.id); setErr(''); }}
-              className={`min-h-[3.25rem] px-1 py-2 text-[13px] sm:text-sm font-semibold flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 border-b-2 -mb-px transition-colors ${on ? 'border-lich text-parchment bg-white' : 'border-transparent text-moon bg-ink-soft hover:text-parchment'}`}>
-              <Icon size={16} aria-hidden="true" /><span>{t.label}</span>
-            </button>
-          );
-        })}
+      <div className="relative">
+        <div role="tablist" aria-label="Chọn việc cần tra" className="flex overflow-x-auto no-scrollbar border-b border-ink-line bg-ink-soft">
+          {TABS.map((t, i) => {
+            const Icon = t.icon; const on = tab === t.id;
+            return (
+              <button key={t.id} ref={(el) => { tabRefs.current[i] = el; }} role="tab" id={`tab-${t.id}`} aria-selected={on} aria-controls="tab-panel" tabIndex={on ? 0 : -1} type="button"
+                onClick={() => { setTab(t.id); setErr(''); }} onKeyDown={(e) => onKey(e, i)}
+                className={`min-h-[48px] flex-shrink-0 px-4 text-[15px] font-semibold whitespace-nowrap inline-flex items-center gap-2 border-b-2 -mb-px transition-colors ${on ? 'border-lich text-lich bg-white' : 'border-transparent text-moon hover:text-parchment'}`}>
+                <Icon size={18} aria-hidden="true" />{t.label}
+              </button>
+            );
+          })}
+        </div>
+        <div className="md:hidden pointer-events-none absolute right-0 top-0 h-full w-8 bg-gradient-to-l from-ink-soft to-transparent" aria-hidden="true" />
       </div>
-      <form onSubmit={submit} className="p-4 sm:p-5" role="tabpanel">
+      <form onSubmit={submit} className="p-4 md:p-5" role="tabpanel" id="tab-panel" aria-labelledby={`tab-${tab}`} noValidate>
         {(tab === 'ngay' || tab === 'lich') && (
-          <label className="block text-sm text-moon mb-3">{labels[tab]}
-            <input type="date" value={date} onChange={(e) => setDate(e.target.value)} className={`${field} mt-1.5`} />
-          </label>
-        )}
-        {tab === 'menh' && (
-          <label className="block text-sm text-moon mb-3">{labels.menh}
-            <input inputMode="numeric" value={year} onChange={(e) => setYear(e.target.value)} placeholder="Ví dụ: 1995" className={`${field} mt-1.5`} />
-          </label>
-        )}
-        {tab === 'so' && (
-          <div className="grid sm:grid-cols-2 gap-3 mb-3">
-            <label className="block text-sm text-moon">Ngày sinh
-              <input type="date" value={dob} onChange={(e) => setDob(e.target.value)} className={`${field} mt-1.5`} />
-            </label>
-            <label className="block text-sm text-moon">Họ và tên đầy đủ
-              <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Nguyễn Văn A" className={`${field} mt-1.5`} />
-            </label>
+          <div className="mb-4">
+            <label htmlFor="hero-date" className="block text-sm font-medium text-parchment mb-1.5">{tab === 'ngay' ? 'Ngày cần xem' : 'Ngày dương lịch cần đổi'}</label>
+            <input id="hero-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} className="field" />
           </div>
         )}
-        {err && <p role="alert" className="text-sm text-vermilion mb-3">{err}</p>}
-        <button type="submit" className="btn-gold w-full py-3.5 text-base">{buttons[tab]}</button>
+        {tab === 'menh' && (
+          <div className="mb-4">
+            <label htmlFor="hero-year" className="block text-sm font-medium text-parchment mb-1.5">Năm sinh dương lịch</label>
+            <input id="hero-year" inputMode="numeric" value={year} onChange={(e) => setYear(e.target.value)} placeholder="Ví dụ: 1995" aria-describedby="hero-year-help" className="field" />
+            <p id="hero-year-help" className="text-sm text-moon mt-1.5">Gồm 4 chữ số, từ 1900 đến 2100.</p>
+          </div>
+        )}
+        {tab === 'so' && (
+          <div className="grid sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label htmlFor="hero-dob" className="block text-sm font-medium text-parchment mb-1.5">Ngày sinh</label>
+              <input id="hero-dob" type="date" value={dob} onChange={(e) => setDob(e.target.value)} className="field" />
+            </div>
+            <div>
+              <label htmlFor="hero-name" className="block text-sm font-medium text-parchment mb-1.5">Họ và tên đầy đủ</label>
+              <input id="hero-name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Nguyễn Văn A" autoComplete="name" className="field" />
+            </div>
+          </div>
+        )}
+        {err && <p role="alert" className="text-sm font-medium text-vermilion mb-3">{err}</p>}
+        <button type="submit" className="btn-gold w-full sm:w-auto sm:min-w-[11rem] px-6 text-base">{BUTTON[tab]}</button>
       </form>
     </div>
   );

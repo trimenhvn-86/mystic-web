@@ -55,7 +55,7 @@ export default function TarotCardFlip({ card, upright, flipped, onFlip, size = 2
         </div>
       </div>
       {!flipped && hint && (
-        <p className="text-center text-xs text-moon/60 mt-3">Bấm vào lá bài để rút</p>
+        <p className="text-center text-xs text-moon mt-3">Bấm vào lá bài để rút</p>
       )}
     </div>
   );

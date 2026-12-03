@@ -73,7 +73,7 @@ export default function TuViTuanSlug(props) {
           <meta name="description" content={`Tử vi tuần ${props.week}/${props.year}: tổng quan, chỉ số vận trình, ngày đẹp nhất, vận trình 12 con giáp.`} />
         </Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
           <TuViWeekDashboard {...props} />
         </main>
@@ -107,11 +107,11 @@ export default function TuViTuanSlug(props) {
         <meta property="og:description" content={`Tử vi tuổi ${data.conGiap} tuần ${rangeStr}: tổng quan, công danh, tài lộc, tình duyên, màu may mắn.`} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tử Vi', href: '/tu-vi' }, { label: 'Tử vi tuần', href: '/tu-vi-tuan' }]} current={`Tuổi ${data.conGiap}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Tuổi {data.conGiap}</h1>
-        <p className="text-moon/70 text-sm mb-8">Tuần {rangeStr} — Mệnh {data.hanh}</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Tuổi {data.conGiap}</h1>
+        <p className="text-moon text-sm mb-8">Tuần {rangeStr} — Mệnh {data.hanh}</p>
         <div className="mystic-card p-6 space-y-4">
           <div>
             <p className="text-gold-soft font-semibold mb-1">Tổng quan tuần</p>

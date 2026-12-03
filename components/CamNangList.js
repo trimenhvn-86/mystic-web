@@ -37,10 +37,10 @@ export default function CamNangList({ posts, page, totalPages }) {
         {page < totalPages && <link rel="next" href={`https://trimenh.com${pageHref(page + 1)}`} />}
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0">
           <Breadcrumb trail={page > 1 ? [{ label: 'Cẩm nang', href: '/cam-nang' }] : []} current={page > 1 ? `Trang ${page}` : 'Cẩm nang'} />
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-parchment mb-2">Cẩm nang</h1>
+          <h1 className="font-display font-bold text-parchment mb-2">Cẩm nang</h1>
           <p className="text-moon max-w-xl mb-8">
             Hướng dẫn thực tế, từ chọn ngày cưới đến xem hướng nhà. Mỗi bài có ví dụ cụ thể để bạn làm theo được ngay.
           </p>

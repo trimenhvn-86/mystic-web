@@ -35,14 +35,14 @@ export default function DaiLy() {
       <Header />
       <main className="max-w-5xl mx-auto px-5 py-10">
         <Breadcrumb current="Đại lý" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl text-parchment mt-4 mb-2">Đại lý và cộng tác viên</h1>
+        <h1 className="font-display font-bold text-parchment mt-4 mb-2">Đại lý và cộng tác viên</h1>
         <p className="text-moon max-w-2xl mb-8">Bạn tư vấn cho nhiều gia đình mỗi tháng. Gửi họ một liên kết riêng, khách dùng TriMenh để chọn ngày và xem tuổi, bạn nhận hoa hồng cho mỗi đơn.</p>
 
         <div className="grid md:grid-cols-2 gap-5">
           {[AGENT.ctv, AGENT.pro].map((t) => (
             <section key={t.id} className={`mystic-card p-6 flex flex-col ${t.id === 'pro' ? 'ring-2 ring-lich' : ''}`}>
-              <h2 className="font-display font-bold text-xl text-parchment">{t.name}</h2>
-              <p className="mt-2 mb-4"><span className="text-3xl font-extrabold text-parchment">{t.price ? fmtVnd(t.price) : '0đ'}</span>{t.price ? <span className="text-moon text-sm"> / năm</span> : null}</p>
+              <h2 className="font-display font-bold text-parchment">{t.name}</h2>
+              <p className="mt-2 mb-4"><span className="text-3xl font-bold text-parchment">{t.price ? fmtVnd(t.price) : '0đ'}</span>{t.price ? <span className="text-moon text-sm"> / năm</span> : null}</p>
               <ul className="space-y-2 text-sm text-moon flex-1 mb-5">
                 {t.perks.map((x) => <li key={x} className="flex gap-2"><Check size={16} className="text-jade mt-0.5 flex-shrink-0" aria-hidden="true" />{x}</li>)}
               </ul>
@@ -53,13 +53,13 @@ export default function DaiLy() {
         {err && <p role="alert" className="text-sm text-lich mt-3">{err}</p>}
 
         <section className="mystic-card p-6 mt-5">
-          <h2 className="font-display font-bold text-xl text-parchment mb-1">{PACK20.name}</h2>
+          <h2 className="font-display font-bold text-parchment mb-1">{PACK20.name}</h2>
           <p className="text-moon mb-1">{fmtVnd(PACK20.price)} cho {PACK20.credits} lượt xuất báo cáo, tức {fmtVnd(PACK20.price / PACK20.credits)} mỗi lượt. Phù hợp khi bạn tặng báo cáo cho khách. Lượt này cộng thêm vào hạn mức tháng và không mất khi hết tháng.</p>
           <div className="max-w-xs mt-4">{isAgent ? <BuyButton item="pack20" me={me} label="Mua gói 20 lượt" cls="btn-line" /> : <p className="text-sm text-moon">Đăng ký cộng tác viên trước để mua gói này.</p>}</div>
         </section>
 
         <section className="mt-10">
-          <h2 className="font-display font-bold text-2xl text-parchment mb-4">Quy tắc hoa hồng</h2>
+          <h2 className="font-display font-bold text-parchment mb-4">Quy tắc hoa hồng</h2>
           <ul className="space-y-2 text-moon list-disc pl-5">
             <li>Hoa hồng tính trên giá bán từng đơn gói Plus và Gia đình: {Math.round(AGENT.ctv.rate * 100)}% cho mọi đại lý, lên {Math.round(AGENT.pro.rateTop * 100)}% cho Đại lý Pro sau {AGENT.pro.topAfter} đơn đã thanh toán.</li>
             <li>Khi khách gia hạn, bạn nhận {Math.round(RENEW_RATE * 100)}% trong {RENEW_MONTHS} tháng đầu kể từ lần mua đầu tiên.</li>

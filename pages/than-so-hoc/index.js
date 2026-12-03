@@ -151,7 +151,7 @@ export default function ThanSoHoc({ dictionaryPreview, guidePreview }) {
                 {result.arrows.map((a) => (
                   <div key={a.ten} className="bg-ink-soft rounded-md px-4 py-3 border border-gold/20">
                     <p className="text-gold-soft font-display">{a.ten}</p>
-                    <p className="text-sm text-parchment/80">{a.mota}</p>
+                    <p className="text-sm text-parchment">{a.mota}</p>
                   </div>
                 ))}
               </div>
@@ -227,12 +227,12 @@ export default function ThanSoHoc({ dictionaryPreview, guidePreview }) {
           <meta name="description" content={summary} />
         </Head>
         <Header />
-        <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+        <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
-          <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-4">
+          <h1 className="font-display font-bold leading-tight text-parchment mb-4">
             Bản đồ Thần Số Học của {form.hoTen}
           </h1>
-          <p className="text-moon/80 max-w-xl mb-8 leading-relaxed">{summary}</p>
+          <p className="text-moon max-w-xl mb-8 leading-relaxed">{summary}</p>
 
           <ResultTabs tabs={tabs} />
 
@@ -296,18 +296,18 @@ export default function ThanSoHoc({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Lập biểu đồ ngày sinh (Birth Chart) miễn phí: tính Số Chủ Đạo, Số Sứ Mệnh, Số Linh Hồn, Số Biểu Đạt, Số Trưởng Thành theo hệ Pythagoras." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <div className="flex flex-wrap items-center gap-1.5 text-xs text-moon mb-6">
           <Link href="/" className="hover:text-gold-soft transition-colors">Trang chủ</Link>
           <span>/</span>
           <Link href="/than-so-hoc-hub" className="hover:text-gold-soft transition-colors">Thần Số Học</Link>
           <span>/</span>
-          <span className="text-parchment/70">Lập biểu đồ ngày sinh</span>
+          <span className="text-parchment">Lập biểu đồ ngày sinh</span>
         </div>
 
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Lập Biểu Đồ Ngày Sinh (Birth Chart)</h1>
-        <p className="text-moon/70 text-sm mb-4">Khám phá bản thân qua ngày sinh và họ tên</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Lập Biểu Đồ Ngày Sinh (Birth Chart)</h1>
+        <p className="text-moon text-sm mb-4">Khám phá bản thân qua ngày sinh và họ tên</p>
 
         <div className="mystic-card p-5 mb-6 text-sm">
           <p className="text-moon mb-2">Biểu đồ ngày sinh sẽ tính:</p>
@@ -352,13 +352,13 @@ export default function ThanSoHoc({ dictionaryPreview, guidePreview }) {
           </label>
           <button type="submit" className="btn-gold py-3.5 text-base font-semibold mt-2">Tính ngay</button>
         </form>
-        <p className="text-xs text-moon/60 text-center mt-3">
+        <p className="text-xs text-moon text-center mt-3">
           Miễn phí · Chính xác theo hệ Pythagoras · Không lưu dữ liệu nếu chưa đăng nhập
         </p>
 
         <div className="mt-10 space-y-8">
           <div>
-            <h2 className="text-moon text-sm mb-3">Tìm hiểu ý nghĩa từng con số:</h2>
+            <h2 className="text-moon mb-3">Tìm hiểu ý nghĩa từng con số:</h2>
             <div className="flex flex-wrap gap-2">
               {CORE_NUMBERS.map((n) => (
                 <Link

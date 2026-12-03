@@ -63,11 +63,11 @@ export default function RutLaTarot({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Rút ngẫu nhiên 1 lá Tarot và xem thông điệp dành cho bạn ngay lúc này." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tarot', href: '/tarot' }]} current="Rút 1 lá" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-1">Rút 1 Lá Tarot</h1>
-        <p className="text-moon/70 text-sm mb-8">Tĩnh tâm, đặt câu hỏi trong đầu, rồi bấm vào lá bài để rút</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-1">Rút 1 Lá Tarot</h1>
+        <p className="text-moon text-sm mb-8">Tĩnh tâm, đặt câu hỏi trong đầu, rồi bấm vào lá bài để rút</p>
 
         <TarotCardFlip
           card={result?.card}
@@ -80,7 +80,7 @@ export default function RutLaTarot({ dictionaryPreview, guidePreview }) {
         {flipped && result && (
           <>
             <div className="text-center mt-6 mb-6">
-              <h2 className="font-display text-2xl text-gold-soft">{result.card.nameVi}</h2>
+              <h2 className="font-display text-gold-soft">{result.card.nameVi}</h2>
               <p className="text-sm text-moon">{result.card.nameEn} — {result.upright ? 'Xuôi' : 'Ngược'}</p>
             </div>
 
@@ -128,7 +128,7 @@ export default function RutLaTarot({ dictionaryPreview, guidePreview }) {
           <HubContentPreview dictionaryPreview={dictionaryPreview} guidePreview={guidePreview} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-6 text-center">
+        <p className="text-xs text-moon mt-6 text-center">
           Tarot mang tính tham khảo, chiêm nghiệm — không thay thế quyết định cá nhân.
         </p>
       </main>

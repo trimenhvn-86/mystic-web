@@ -8,7 +8,7 @@ export default function AuthShell({ title, children }) {
       <Head><title>{title} — TriMenh</title><meta name="robots" content="noindex,nofollow" /></Head>
       <Header />
       <main className="max-w-md mx-auto px-5 py-12">
-        <h1 className="font-display font-extrabold text-3xl text-parchment mb-6">{title}</h1>
+        <h1 className="font-display font-bold text-parchment mb-6">{title}</h1>
         {children}
       </main>
       <Footer />

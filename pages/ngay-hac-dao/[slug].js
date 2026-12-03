@@ -92,11 +92,11 @@ export default function NgayHacDaoResult({ dd, mm, yyyy, lunar, canChiNam, canCh
         <meta name="description" content={desc} />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Ngày Hắc đạo', href: '/ngay-hac-dao' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className={`font-display font-extrabold text-3xl sm:text-4xl leading-tight mb-4 ${isBadDay ? 'text-vermilion' : 'text-jade'}`}>{title}</h1>
-        <p className="text-moon/80 max-w-2xl mb-8 leading-relaxed">{summary}</p>
+        <h1 className={`font-display font-bold text-3xl sm:text-4xl leading-tight mb-4 ${isBadDay ? 'text-vermilion' : 'text-jade'}`}>{title}</h1>
+        <p className="text-moon max-w-2xl mb-8 leading-relaxed">{summary}</p>
 
         <div className="grid md:grid-cols-[340px_1fr] gap-6 items-start">
           <CalendarImageCard dd={dd} mm={mm} yyyy={yyyy} />
@@ -155,7 +155,7 @@ export default function NgayHacDaoResult({ dd, mm, yyyy, lunar, canChiNam, canCh
           </div>
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

@@ -108,10 +108,10 @@ export default function DoiLichResult({
         <meta property="og:image" content={`https://trimenh.com/api/lich-anh?dd=${dd}&mm=${mm}&yyyy=${yyyy}`} />
       </Head>
       <Header />
-      <main className="max-w-6xl mx-auto px-5 py-8 sm:py-12">
+      <main className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12">
         <Breadcrumb trail={[{ label: 'Lịch & Ngày Tốt', href: '/lich-ngay-tot' }, { label: 'Đổi lịch âm dương', href: '/doi-lich-am-duong' }]} current={`Ngày ${dd}/${mm}/${yyyy}`} />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-4">{title}</h1>
-        <p className="text-moon/80 max-w-2xl mb-8 leading-relaxed">{summary}</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-4">{title}</h1>
+        <p className="text-moon max-w-2xl mb-8 leading-relaxed">{summary}</p>
 
         <div className="grid lg:grid-cols-[1fr_240px] gap-8">
           <div className="space-y-6 min-w-0">
@@ -175,7 +175,7 @@ export default function DoiLichResult({
           <SidebarTools year={yyyy} />
         </div>
 
-        <p className="text-xs text-moon/50 mt-8 text-center">
+        <p className="text-xs text-moon mt-8 text-center">
           Nội dung mang tính tham khảo, chiêm nghiệm dân gian — không thay thế quyết định cá nhân.
         </p>
       </main>

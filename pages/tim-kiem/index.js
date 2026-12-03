@@ -38,10 +38,10 @@ export default function TimKiem({ index }) {
         <meta name="robots" content="noindex" />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[]} current="Tìm kiếm" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-6">Tìm kiếm</h1>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-6">Tìm kiếm</h1>
         <div className="relative mb-6">
           <SearchIcon size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-moon" />
           <input
@@ -55,18 +55,18 @@ export default function TimKiem({ index }) {
         </div>
 
         {q.trim() === '' ? (
-          <p className="text-sm text-moon/60 text-center">Gõ để tìm trong toàn bộ Hub, công cụ, từ điển và cẩm nang.</p>
+          <p className="text-sm text-moon text-center">Gõ để tìm trong toàn bộ Hub, công cụ, từ điển và cẩm nang.</p>
         ) : results.length > 0 ? (
           <div className="space-y-2">
             {results.map((r) => (
               <Link key={`${r.type}-${r.href}`} href={r.href} className="mystic-card px-4 py-3 flex items-center justify-between hover:border-lich transition-colors">
                 <span className="text-parchment">{r.title}</span>
-                <span className="text-xs text-moon/60">{r.type}</span>
+                <span className="text-xs text-moon">{r.type}</span>
               </Link>
             ))}
           </div>
         ) : (
-          <p className="text-sm text-moon/60 text-center">Không tìm thấy kết quả phù hợp.</p>
+          <p className="text-sm text-moon text-center">Không tìm thấy kết quả phù hợp.</p>
         )}
       </main>
         <SidebarTools seed="tim-kiem-index" />

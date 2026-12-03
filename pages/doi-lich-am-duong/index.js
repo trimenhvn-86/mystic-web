@@ -58,18 +58,18 @@ export default function DoiLichForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Chuyển đổi ngày Dương lịch sang Âm lịch và ngược lại, chính xác theo múi giờ Việt Nam." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <div className="flex flex-wrap items-center gap-1.5 text-xs text-moon mb-6">
           <Link href="/" className="hover:text-gold-soft transition-colors">Trang chủ</Link>
           <span>/</span>
           <Link href="/lich-ngay-tot" className="hover:text-gold-soft transition-colors">Lịch &amp; Ngày Tốt</Link>
           <span>/</span>
-          <span className="text-parchment/70">Đổi lịch âm dương</span>
+          <span className="text-parchment">Đổi lịch âm dương</span>
         </div>
 
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Đổi Lịch Âm Dương</h1>
-        <p className="text-moon/70 text-sm mb-8">Chuyển đổi 2 chiều Dương ⇄ Âm lịch</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Đổi Lịch Âm Dương</h1>
+        <p className="text-moon text-sm mb-8">Chuyển đổi 2 chiều Dương ⇄ Âm lịch</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="flex gap-2 mb-1">
             <button type="button" onClick={() => setMode('duong')}
@@ -103,7 +103,7 @@ export default function DoiLichForm({ dictionaryPreview, guidePreview }) {
           </div>
           <button type="submit" className="btn-gold py-3.5 text-base font-semibold mt-2">Xem kết quả</button>
         </form>
-        <p className="text-xs text-moon/60 text-center mt-3">
+        <p className="text-xs text-moon text-center mt-3">
           ✓ Chính xác theo lịch Âm Việt Nam &nbsp;·&nbsp; ✓ Cập nhật đến năm 2100 &nbsp;·&nbsp; ✓ Miễn phí
         </p>
 

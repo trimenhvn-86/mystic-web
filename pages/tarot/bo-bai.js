@@ -47,12 +47,12 @@ export default function TarotBoBai({ major, minorBySuit }) {
       <Header />
       <main className="max-w-5xl mx-auto px-5 py-8 sm:py-12">
         <Breadcrumb trail={[{ label: 'Tarot', href: '/tarot' }]} current="Bộ bài 78 lá" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Bộ Bài Tarot 78 Lá</h1>
-        <p className="text-moon/70 text-sm mb-10">Bấm vào từng lá để xem ý nghĩa xuôi và ngược đầy đủ</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Bộ Bài Tarot 78 Lá</h1>
+        <p className="text-moon text-sm mb-10">Bấm vào từng lá để xem ý nghĩa xuôi và ngược đầy đủ</p>
 
         <section className="mb-12">
-          <h2 className="font-display text-xl text-gold-soft mb-1">Ẩn Chính — Major Arcana (22 lá)</h2>
-          <p className="text-xs text-moon/60 mb-5">Các bài học lớn, bước ngoặt cuộc đời</p>
+          <h2 className="font-display text-gold-soft mb-1">Ẩn Chính — Major Arcana (22 lá)</h2>
+          <p className="text-xs text-moon mb-5">Các bài học lớn, bước ngoặt cuộc đời</p>
           <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-y-8 gap-x-2">
             {major.map((c) => <CardGridItem key={c.slug} card={c} />)}
           </div>
@@ -60,8 +60,8 @@ export default function TarotBoBai({ major, minorBySuit }) {
 
         {minorBySuit.map((group) => (
           <section key={group.suit} className="mb-12">
-            <h2 className="font-display text-xl text-gold-soft mb-1">{group.label}</h2>
-            <p className="text-xs text-moon/60 mb-5">14 lá — Át đến 10, Thị Đồng, Kỵ Sĩ, Hoàng Hậu, Vua</p>
+            <h2 className="font-display text-gold-soft mb-1">{group.label}</h2>
+            <p className="text-xs text-moon mb-5">14 lá — Át đến 10, Thị Đồng, Kỵ Sĩ, Hoàng Hậu, Vua</p>
             <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-y-8 gap-x-2">
               {group.cards.map((c) => <CardGridItem key={c.slug} card={c} />)}
             </div>

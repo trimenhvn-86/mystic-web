@@ -62,11 +62,11 @@ export default function DaPhongThuyForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Tra cứu đá phong thủy hợp mệnh theo năm sinh, dựa trên Ngũ hành Nạp âm." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Mệnh & Phong Thủy', href: '/menh-phong-thuy' }]} current="Vật phẩm phong thủy" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Vật Phẩm Phong Thủy — Đá Hợp Mệnh</h1>
-        <p className="text-moon/70 text-sm mb-8">Nhập năm sinh Dương lịch để xem đá hợp mệnh.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Vật Phẩm Phong Thủy — Đá Hợp Mệnh</h1>
+        <p className="text-moon text-sm mb-8">Nhập năm sinh Dương lịch để xem đá hợp mệnh.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
             Năm sinh
@@ -82,7 +82,7 @@ export default function DaPhongThuyForm({ dictionaryPreview, guidePreview }) {
 
         <div className="mt-10 space-y-8">
           <div className="text-parchment/85 leading-relaxed">
-            <h2 className="font-display text-xl text-parchment mb-3">Vì sao mỗi mệnh hợp đá khác nhau?</h2>
+            <h2 className="font-display text-parchment mb-3">Vì sao mỗi mệnh hợp đá khác nhau?</h2>
             <p>
               Theo Ngũ hành, mỗi mệnh có màu sắc và tính chất năng lượng riêng. Đá phong thủy được chọn theo màu sắc và
               nguồn gốc hình thành tương ứng với hành đó (hoặc hành tương sinh), giúp cân bằng năng lượng cho người đeo

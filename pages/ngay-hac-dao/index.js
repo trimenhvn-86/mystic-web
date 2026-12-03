@@ -59,11 +59,11 @@ export default function NgayHacDaoForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Tra cứu ngày Hắc đạo — ngày nên hạn chế làm việc lớn. Xem việc nên tránh và gợi ý ngày thay thế." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <HubToolBreadcrumb current="Ngày Hắc đạo" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Ngày Hắc Đạo</h1>
-        <p className="text-moon/70 text-sm mb-8">Kiểm tra xem ngày bạn định làm việc lớn có phải Hắc Đạo không.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Ngày Hắc Đạo</h1>
+        <p className="text-moon text-sm mb-8">Kiểm tra xem ngày bạn định làm việc lớn có phải Hắc Đạo không.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">Ngày
@@ -100,11 +100,11 @@ export default function NgayHacDaoForm({ dictionaryPreview, guidePreview }) {
 
           <div className="mystic-divider pt-8 space-y-6 text-parchment/85 leading-relaxed">
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Ngày Hắc Đạo là gì?</h2>
+              <h2 className="font-display text-parchment mb-3">Ngày Hắc Đạo là gì?</h2>
               <p>Ngày Hắc Đạo là ngày mang Trực không thuộc nhóm cát tinh trong chu kỳ 12 Trực (Thập Nhị Kiến Trừ) — đối lập với ngày Hoàng Đạo. Dân gian cho rằng nên hạn chế khởi sự việc lớn trong những ngày này.</p>
             </section>
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Có nên kiêng hoàn toàn không?</h2>
+              <h2 className="font-display text-parchment mb-3">Có nên kiêng hoàn toàn không?</h2>
               <p>Không cần thiết. Ngày Hắc Đạo vẫn phù hợp cho các công việc thường ngày, chỉ nên cân nhắc dời các việc trọng đại (cưới hỏi, khai trương, động thổ) sang ngày Hoàng Đạo gần nhất nếu có thể sắp xếp được.</p>
             </section>
           </div>

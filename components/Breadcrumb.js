@@ -32,7 +32,7 @@ export default function Breadcrumb({ trail = [], current }) {
             {item.href ? (
               <Link href={item.href} className="hover:text-gold-soft transition-colors">{item.label}</Link>
             ) : (
-              <span className="text-parchment/70">{item.label}</span>
+              <span className="text-parchment">{item.label}</span>
             )}
             {i < items.length - 1 && <span>/</span>}
           </span>

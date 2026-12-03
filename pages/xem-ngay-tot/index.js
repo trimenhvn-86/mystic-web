@@ -63,11 +63,11 @@ export default function XemNgayTotForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Tra cứu ngày Hoàng đạo, Hắc đạo, giờ tốt xấu theo ngày tháng năm sinh." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <HubToolBreadcrumb current="Xem ngày tốt" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Xem Ngày Tốt Xấu</h1>
-        <p className="text-moon/70 text-sm mb-8">Tra cứu ngày tốt, giờ hoàng đạo, lịch âm, Can Chi, Ngũ hành và việc nên làm.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Xem Ngày Tốt Xấu</h1>
+        <p className="text-moon text-sm mb-8">Tra cứu ngày tốt, giờ hoàng đạo, lịch âm, Can Chi, Ngũ hành và việc nên làm.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
@@ -100,7 +100,7 @@ export default function XemNgayTotForm({ dictionaryPreview, guidePreview }) {
           </div>
           <button type="submit" className="btn-gold py-3.5 text-base font-semibold mt-2">Xem kết quả</button>
         </form>
-        <p className="text-xs text-moon/60 text-center mt-3">
+        <p className="text-xs text-moon text-center mt-3">
           ✓ Chính xác theo lịch Âm Việt Nam &nbsp;·&nbsp; ✓ Cập nhật đến năm 2100 &nbsp;·&nbsp; ✓ Miễn phí
         </p>
 

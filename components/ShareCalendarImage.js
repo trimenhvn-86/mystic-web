@@ -49,7 +49,7 @@ export default function ShareCalendarImage({ dd, mm, yyyy, pageUrl }) {
           <Send size={15} /> Telegram
         </a>
       </div>
-      <p className="text-xs text-moon/50 text-center mt-4">
+      <p className="text-xs text-moon text-center mt-4">
         Ảnh tự sinh từ dữ liệu hệ thống — khi dán link trang này lên Facebook/Zalo, ảnh sẽ tự hiện kèm theo.
       </p>
     </div>

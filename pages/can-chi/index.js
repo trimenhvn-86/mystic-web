@@ -51,11 +51,11 @@ export default function CanChiForm() {
         <meta property="og:description" content="Tra cứu Can Chi của ngày, tháng, năm theo lịch Âm. Xem Thiên Can, Địa Chi và ý nghĩa." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <HubToolBreadcrumb current="Can Chi" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Tra Cứu Can Chi</h1>
-        <p className="text-moon/70 text-sm mb-8">Xem Can Chi Ngày - Tháng - Năm theo lịch Âm.</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Tra Cứu Can Chi</h1>
+        <p className="text-moon text-sm mb-8">Xem Can Chi Ngày - Tháng - Năm theo lịch Âm.</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-3 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">Ngày
@@ -92,7 +92,7 @@ export default function CanChiForm() {
 
           <div className="mystic-divider pt-8 space-y-6 text-parchment/85 leading-relaxed">
             <section>
-              <h2 className="font-display text-xl text-parchment mb-3">Can Chi được tính như thế nào?</h2>
+              <h2 className="font-display text-parchment mb-3">Can Chi được tính như thế nào?</h2>
               <p>Mỗi ngày, tháng, năm Âm lịch đều mang 1 tổ hợp Can Chi riêng, lặp lại theo chu kỳ 60 (Lục Thập Hoa Giáp). TriMenh tính Can Chi Ngày dựa trên số ngày Julius đã trôi qua, Can Chi Năm dựa trên năm Âm lịch, và Can Chi Tháng theo công thức Ngũ Hổ Độn (Can tháng Giêng phụ thuộc Can của năm, các tháng sau tăng dần).</p>
             </section>
           </div>

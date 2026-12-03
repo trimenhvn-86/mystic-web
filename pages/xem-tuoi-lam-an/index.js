@@ -48,11 +48,11 @@ export default function XemTuoiLamAnForm({ dictionaryPreview, guidePreview }) {
         <meta property="og:description" content="Xem tuổi hợp tác làm ăn, kinh doanh có hợp nhau không theo Can Chi, Ngũ hành. Tính điểm tương hợp và lời khuyên hợp tác." />
       </Head>
       <Header />
-      <div className="max-w-6xl mx-auto px-5 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
         <main className="min-w-0 max-w-3xl w-full mx-auto lg:mx-0">
         <Breadcrumb trail={[{ label: 'Tuổi & Tương Hợp', href: '/tuoi-tuong-hop' }]} current="Xem tuổi làm ăn" />
-        <h1 className="font-display font-extrabold text-3xl sm:text-4xl leading-tight text-parchment mb-2">Xem Tuổi Làm Ăn</h1>
-        <p className="text-moon/70 text-sm mb-8">Nhập năm sinh 2 người để xem mức độ hợp tác kinh doanh</p>
+        <h1 className="font-display font-bold leading-tight text-parchment mb-2">Xem Tuổi Làm Ăn</h1>
+        <p className="text-moon text-sm mb-8">Nhập năm sinh 2 người để xem mức độ hợp tác kinh doanh</p>
         <form onSubmit={handleSubmit} className="mystic-card p-6 flex flex-col gap-4">
           <div className="grid grid-cols-2 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">

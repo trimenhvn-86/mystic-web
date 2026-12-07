@@ -13,6 +13,7 @@ import { getLuckyNumbers, HA_DO } from '../lib/luckyNumber';
 import { HUBS, getHubBySlug, getCmsHubValue } from '../content/hubs';
 import { getDictionaryTerms, getGuidePosts, getHubContentPreview } from '../lib/content';
 import { FAQ_MENH, FAQ_TUOI_HOP, FAQ_MAU_MENH, FAQ_VAT_PHAM_PHONG_THUY } from '../content/faq-data';
+import { getMenhRieng } from '../lib/menhNam';
 import napAmData from '../content/phong-thuy/menh/nap-am.json';
 import daPhongThuyData from '../content/phong-thuy/da-phong-thuy.json';
 import HubIcon from '../components/art/HubIcon';
@@ -73,7 +74,7 @@ export async function getStaticProps({ params }) {
     const mauKy = extra.khacBoi ? napAmData.mauHopMenh[extra.khacBoi] : [];
     const preview = await getHubContentPreview('menh-phong-thuy');
     return {
-      props: { type: 'menh', year, menh, amDuong, extra, luckyNumbers, tuoiHopForMenh, mauKy, ...preview },
+      props: { type: 'menh', year, menh, amDuong, extra, luckyNumbers, tuoiHopForMenh, mauKy, rieng: getMenhRieng(year, menh.napAm, getVietnamNow().getFullYear()), ...preview },
       revalidate: 2592000
     };
   }
@@ -113,7 +114,7 @@ export async function getStaticProps({ params }) {
   return { notFound: true };
 }
 
-export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionaryPreview, guidePreview, amDuong, extra, luckyNumbers, tuoiHopForMenh, mauKy, daInfo }) {
+export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionaryPreview, guidePreview, amDuong, extra, luckyNumbers, tuoiHopForMenh, mauKy, daInfo, rieng }) {
   if (type === 'hub') {
     const Icon = HUB_ICONS[hub.icon] || Layers;
     return (
@@ -248,8 +249,8 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
   }
 
   if (type === 'menh') {
-    const title = `Sinh năm ${year} mệnh gì? — Tra cứu Ngũ Hành`;
-    const desc = `Người sinh năm ${year} (${menh.canChi}) thuộc mệnh ${menh.hanh} — nạp âm ${menh.napAm}. Xem màu hợp mệnh, con số may mắn, hướng hợp và nghề nghiệp phù hợp.`;
+    const title = `Sinh năm ${year} mệnh gì? ${menh.canChi}, mệnh ${menh.hanh} (${menh.napAm})`;
+    const desc = `Sinh năm ${year} (${menh.canChi}) mệnh ${menh.hanh}, nạp âm ${menh.napAm}. Cung phi nam ${rieng.cungNam.ten}, nữ ${rieng.cungNu.ten}; tuổi hợp, màu hợp, hướng nhà và năm Tam Tai.`;
     const currentYear = getVietnamNow().getFullYear();
     const years = Array.from({ length: 17 }, (_, i) => year + 8 - i).filter((y) => y >= 1940 && y <= currentYear);
 
@@ -260,6 +261,7 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
           <meta name="description" content={desc} />
           <meta property="og:title" content={title} />
           <meta property="og:description" content={desc} />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: rieng.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }) }} />
         </Head>
         <Header />
         <div className="max-w-[1200px] mx-auto px-4 md:px-8 py-8 sm:py-12 grid lg:grid-cols-[minmax(0,1fr)_320px] gap-10 lg:gap-14">
@@ -296,6 +298,52 @@ export default function YearToolPage({ type, year, menh, tuoiHop, hub, dictionar
                   <p className="text-[11px] text-moon mt-1">Hành</p>
                 </div>
               </div>
+            </div>
+
+            {/* Riêng cho năm sinh: nội dung chỉ đúng với năm này */}
+            <div className="mystic-card p-6">
+              <h2 className="font-display text-parchment mb-3">Điểm riêng của người sinh năm {year}</h2>
+              <p className="text-parchment/85 mb-3">Năm {year} là năm {rieng.canChi}. Năm nay người sinh năm này {rieng.tuoi} tuổi (tuổi mụ {rieng.tuoi + 1}).</p>
+              <ul className="space-y-2 text-parchment/85 text-[15px]">
+                <li><strong>Nạp âm {menh.napAm}.</strong> {rieng.napAmText}</li>
+                <li>{rieng.canText}</li>
+                <li>{rieng.chiText}</li>
+              </ul>
+            </div>
+
+            <div className="mystic-card p-6">
+              <h2 className="font-display text-parchment mb-3">Cung phi và hướng nhà năm {year}</h2>
+              <div className="grid sm:grid-cols-2 gap-3 text-sm">
+                {[['Nam', rieng.cungNam], ['Nữ', rieng.cungNu]].map(([g, c]) => (
+                  <div key={g} className="bg-ink-soft rounded-md border border-ink-line px-4 py-3">
+                    <p className="font-semibold text-parchment">{g} sinh năm {year}: cung {c.ten}</p>
+                    <p className="text-moon">{c.nhom}</p>
+                    <p className="mt-1 text-parchment/85">Hướng hợp: {c.huong.join(', ')}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="text-xs text-moon mt-3">Tính theo Bát Trạch, mang tính tham khảo.</p>
+            </div>
+
+            <div className="mystic-card p-6">
+              <h2 className="font-display text-parchment mb-3">Tuổi mụ và Tam Tai từ {rieng.rows[0].nam}</h2>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead><tr className="text-left text-moon"><th className="py-2 pr-3 font-medium">Năm</th><th className="py-2 pr-3 font-medium">Can Chi</th><th className="py-2 pr-3 font-medium">Tuổi mụ</th><th className="py-2 font-medium">Tam Tai</th></tr></thead>
+                  <tbody>{rieng.rows.map((r) => (
+                    <tr key={r.nam} className="border-t border-ink-line"><td className="py-2 pr-3">{r.nam}</td><td className="py-2 pr-3">{r.canChi}</td><td className="py-2 pr-3">{r.tuoiMu}</td><td className="py-2">{r.tamTai ? 'Có' : 'Không'}</td></tr>
+                  ))}</tbody>
+                </table>
+              </div>
+            </div>
+
+            <div className="mystic-card p-6">
+              <h2 className="font-display text-parchment mb-3">Hỏi nhanh về tuổi {rieng.canChi}</h2>
+              <dl className="space-y-3 text-[15px]">
+                {rieng.faq.map((f) => (
+                  <div key={f.q}><dt className="font-semibold text-parchment">{f.q}</dt><dd className="text-parchment/85">{f.a}</dd></div>
+                ))}
+              </dl>
             </div>
 
             {/* Y nghia ban menh */}

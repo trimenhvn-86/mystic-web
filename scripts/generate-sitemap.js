@@ -83,6 +83,9 @@ for (let i = -7; i <= 60; i++) { // chỉ khoảng gần; noindex ngoài -3/+12 
   if (i >= TUVI_DAILY_RANGE[0] && i <= TUVI_DAILY_RANGE[1]) dailyUrls.push(`/tu-vi-hom-nay/${slug}`);
 }
 
+// Lịch âm theo tháng: 2023 → hết năm sau (khớp isOutsideMonthWindow)
+for (let y = 2023; y <= today.getFullYear() + 1; y++) for (let m = 1; m <= 12; m++) dailyUrls.push(`/doi-lich-am-duong/lich-am-thang-${m}-nam-${y}`);
+
 // Tu vi tuan (8 tuan toi) va tu vi thang (6 thang toi)
 const { getISOWeekInfo } = require('../lib/weekUtils');
 const periodUrls = [];
@@ -156,7 +159,7 @@ async function main() {
     { file: 'sitemap-trang-chinh.xml', items: staticUrls },
     { file: 'sitemap-theo-ngay.xml', items: [...dailyUrls, ...periodUrls] },
     { file: 'sitemap-theo-nam-sinh.xml', items: yearUrls },
-    { file: 'sitemap-noi-dung.xml', items: cmsUrls }
+    { file: 'sitemap-noi-dung.xml', items: cmsUrls },
   ];
 
   const outDir = path.join(__dirname, '..', 'public');

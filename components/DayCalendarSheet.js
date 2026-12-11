@@ -5,13 +5,13 @@ import { ChevronLeft, ChevronRight, Download, Share2, Check } from 'lucide-react
 
 const THU = ['CHỦ NHẬT', 'THỨ HAI', 'THỨ BA', 'THỨ TƯ', 'THỨ NĂM', 'THỨ SÁU', 'THỨ BẢY'];
 const pad = (n) => String(n).padStart(2, '0');
-const slugOf = (d) => `/xem-ngay-tot/ngay-${pad(d.dd)}-thang-${pad(d.mm)}-nam-${d.yyyy}`;
+const slugOf = (d, base = '/xem-ngay-tot') => `${base}/ngay-${pad(d.dd)}-thang-${pad(d.mm)}-nam-${d.yyyy}`;
 
 /**
  * Tờ lịch của một ngày, dựng bằng HTML. Số ngày dương là điểm nhấn; ngày âm, can chi, loại ngày và giờ Hoàng đạo đọc được ngay.
  * Ảnh tải xuống (/api/lich-anh) dùng cùng dữ liệu và cùng bố cục.
  */
-export default function DayCalendarSheet({ dd, mm, yyyy, lunar, canChiNam, canChiNgay, isGoodDay, gioHoangDao, prevDate, nextDate }) {
+export default function DayCalendarSheet({ dd, mm, yyyy, lunar, canChiNam, canChiNgay, isGoodDay, gioHoangDao, prevDate, nextDate, basePath = '/xem-ngay-tot' }) {
   const router = useRouter();
   const [isToday, setIsToday] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -27,7 +27,7 @@ export default function DayCalendarSheet({ dd, mm, yyyy, lunar, canChiNam, canCh
   function pick(e) {
     const v = e.target.value; if (!v) return;
     const [y, m, d] = v.split('-').map(Number);
-    router.push(slugOf({ dd: d, mm: m, yyyy: y }));
+    router.push(slugOf({ dd: d, mm: m, yyyy: y }, basePath));
   }
   async function share() {
     const url = window.location.href;
@@ -59,12 +59,12 @@ export default function DayCalendarSheet({ dd, mm, yyyy, lunar, canChiNam, canCh
       </article>
 
       <nav aria-label="Chuyển ngày" className="mt-3 flex items-center justify-between gap-1">
-        <Link href={slugOf(prevDate)} className="flex items-center gap-1 min-h-[44px] px-2 text-sm text-parchment hover:text-lich"><ChevronLeft size={18} aria-hidden="true" /> Trước</Link>
+        <Link href={slugOf(prevDate, basePath)} className="flex items-center gap-1 min-h-[44px] px-2 text-sm text-parchment hover:text-lich"><ChevronLeft size={18} aria-hidden="true" /> Trước</Link>
         <label className="relative">
           <span className="sr-only">Chọn ngày</span>
           <input type="date" value={iso} onChange={pick} className="field !min-h-[44px] text-sm w-[10.5rem]" />
         </label>
-        <Link href={slugOf(nextDate)} className="flex items-center gap-1 min-h-[44px] px-2 text-sm text-parchment hover:text-lich">Sau <ChevronRight size={18} aria-hidden="true" /></Link>
+        <Link href={slugOf(nextDate, basePath)} className="flex items-center gap-1 min-h-[44px] px-2 text-sm text-parchment hover:text-lich">Sau <ChevronRight size={18} aria-hidden="true" /></Link>
       </nav>
 
       <div className="mt-2 flex gap-2">

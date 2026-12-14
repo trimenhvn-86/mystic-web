@@ -52,6 +52,11 @@ const isDue = (a) => process.env.SHOW_SCHEDULED === '1' || !a.publishedAt || Str
 const allArticles = readDir(ARTICLES_DIR, 'articles', ['title', 'htmlContent', 'hub']);
 const scheduled = allArticles.filter((a) => !isDue(a)).map((a) => String(a.publishedAt).slice(0, 10)).sort();
 
+// Bài hẹn đăng chưa đến ngày: gỡ link trỏ tới nó (giữ chữ) để không có link 404; đến ngày build lại thì link tự hiện.
+const pendingSlugs = new Set(allArticles.filter((a) => !isDue(a)).map((a) => a.slug));
+const unlinkPending = (html) =>
+  String(html || '').replace(/<a\s+href="\/cam-nang\/([a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, text) => (pendingSlugs.has(slug) ? text : m));
+
 const articles = allArticles
   .filter(isDue)
   .map((a) => ({
@@ -65,7 +70,7 @@ const articles = allArticles
     seoDescription: a.seoDescription || null,
     featuredImageUrl: a.featuredImageUrl || null,
     featuredImageAlt: a.featuredImageAlt || null,
-    htmlContent: a.htmlContent
+    htmlContent: unlinkPending(a.htmlContent)
   }))
   .sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')));
 

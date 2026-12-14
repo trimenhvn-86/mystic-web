@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { validDate } from '../../lib/slugGuard';
 import { isOutsideIndexWindow } from '../../lib/indexWindow';
 import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
@@ -65,13 +66,16 @@ export async function getStaticProps({ params }) {
 
   if (solarMatch) {
     [, dd, mm, yyyy] = solarMatch.map(Number);
-    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { notFound: true };
+    if (!validDate(dd, mm, yyyy, 1900, 2100)) return { notFound: true };
     lunar = convertSolar2Lunar(dd, mm, yyyy);
   } else if (lunarMatch) {
     let [, ld, lm, ly] = lunarMatch.map(Number);
+    // Chặn sớm: convertLunar2Solar quét ~1.100 ngày (tốn CPU), không để năm/ngày/tháng ảo lọt vào
+    if (ld < 1 || ld > 30 || lm < 1 || lm > 12 || ly < 1900 || ly > 2100) return { notFound: true };
     const solar = convertLunar2Solar(ld, lm, ly, 0);
     if (!solar) return { notFound: true };
     dd = solar.day; mm = solar.month; yyyy = solar.year;
+    if (!validDate(dd, mm, yyyy, 1900, 2100)) return { notFound: true };
     lunar = { day: ld, month: lm, year: ly, leap: 0 };
   } else {
     return { notFound: true };
@@ -106,7 +110,7 @@ export async function getStaticProps({ params }) {
       nextDate: { dd: nextDd, mm: nextMm, yyyy: nextYyyy },
       ...preview
     },
-    revalidate: 86400
+    revalidate: 604800
   };
 }
 

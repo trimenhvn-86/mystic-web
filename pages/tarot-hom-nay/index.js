@@ -34,7 +34,7 @@ export async function getStaticProps() {
   const vn = getVietnamNow();
   const dd = vn.getDate(), mm = vn.getMonth() + 1, yyyy = vn.getFullYear();
   const { card, upright } = getDailyCard(dd, mm, yyyy);
-  return { props: { initial: { card, upright, dateStr: `${dd}/${mm}/${yyyy}` }, ...preview }, revalidate: 1800 };
+  return { props: { initial: { card, upright, dateStr: `${dd}/${mm}/${yyyy}` }, ...preview }, revalidate: 21600 };
 }
 
 export default function TarotHomNay({ initial, dictionaryPreview, guidePreview }) {

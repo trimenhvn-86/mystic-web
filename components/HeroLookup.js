@@ -30,10 +30,13 @@ export default function HeroLookup({ todayIso, defaultYear }) {
     setErr('');
     if (tab === 'ngay' || tab === 'lich') {
       if (!date) { setErr('Chọn ngày cần xem, ví dụ 01/12/2026.'); return; }
+      const yr = parseInt(date.slice(0, 4), 10);
+      if (tab === 'ngay' && (yr < 2020 || yr > 2040)) { setErr('Xem ngày tốt hỗ trợ từ năm 2020 đến 2040.'); return; }
+      if (tab === 'lich' && (yr < 1900 || yr > 2100)) { setErr('Đổi lịch hỗ trợ từ năm 1900 đến 2100.'); return; }
       router.push(`/${tab === 'ngay' ? 'xem-ngay-tot' : 'doi-lich-am-duong'}/${dateSlug(date)}`);
     } else if (tab === 'menh') {
       const y = parseInt(year, 10);
-      if (!y || y < 1900 || y > 2100) { setErr('Nhập năm sinh từ 1900 đến 2100, ví dụ 1995.'); return; }
+      if (!y || y < 1940 || y > 2030) { setErr('Nhập năm sinh từ 1940 đến 2030, ví dụ 1995.'); return; }
       router.push(`/${y}-menh-gi`);
     } else {
       if (!dob || !name.trim()) { setErr('Nhập đủ ngày sinh và họ tên đầy đủ.'); return; }
@@ -71,14 +74,14 @@ export default function HeroLookup({ todayIso, defaultYear }) {
         {(tab === 'ngay' || tab === 'lich') && (
           <div className="mb-4">
             <label htmlFor="hero-date" className="block text-sm font-medium text-parchment mb-1.5">{tab === 'ngay' ? 'Ngày cần xem' : 'Ngày dương lịch cần đổi'}</label>
-            <input id="hero-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} className="field" />
+            <input id="hero-date" type="date" min={tab === 'ngay' ? '2020-01-01' : '1900-01-01'} max={tab === 'ngay' ? '2040-12-31' : '2100-12-31'} value={date} onChange={(e) => setDate(e.target.value)} className="field" />
           </div>
         )}
         {tab === 'menh' && (
           <div className="mb-4">
             <label htmlFor="hero-year" className="block text-sm font-medium text-parchment mb-1.5">Năm sinh dương lịch</label>
             <input id="hero-year" inputMode="numeric" value={year} onChange={(e) => setYear(e.target.value)} placeholder="Ví dụ: 1995" aria-describedby="hero-year-help" className="field" />
-            <p id="hero-year-help" className="text-sm text-moon mt-1.5">Gồm 4 chữ số, từ 1900 đến 2100.</p>
+            <p id="hero-year-help" className="text-sm text-moon mt-1.5">Gồm 4 chữ số, từ 1940 đến 2030.</p>
           </div>
         )}
         {tab === 'so' && (

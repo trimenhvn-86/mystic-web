@@ -8,5 +8,30 @@ Disallow: /tai-khoan
 Disallow: /dang-nhap
 Disallow: /dang-ky-tai-khoan
 Disallow: /dat-lai-mat-khau
+Disallow: /bao-cao-cua-toi/
+
+# Bot công cụ SEO / thu thập dữ liệu hàng loạt: không có lợi cho site, chỉ tốn tài nguyên
+User-agent: AhrefsBot
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+User-agent: BLEXBot
+Disallow: /
+User-agent: DataForSeoBot
+Disallow: /
+User-agent: PetalBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Amazonbot
+Disallow: /
+User-agent: MauiBot
+Disallow: /
+User-agent: serpstatbot
+Disallow: /
 
 Sitemap: https://trimenh.com/sitemap.xml

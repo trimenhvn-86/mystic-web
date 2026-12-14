@@ -57,13 +57,13 @@ export default function XemTuoiLamAnForm({ dictionaryPreview, guidePreview }) {
           <div className="grid grid-cols-2 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
               Năm sinh Đối tác 1
-              <input type="number" min="1900" max="2100" required value={yearA}
+              <input type="number" min="1940" max="2015" required value={yearA}
                 onChange={(e) => setYearA(e.target.value)}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
               Năm sinh Đối tác 2
-              <input type="number" min="1900" max="2100" required value={yearB}
+              <input type="number" min="1940" max="2015" required value={yearB}
                 onChange={(e) => setYearB(e.target.value)}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>

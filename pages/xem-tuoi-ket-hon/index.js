@@ -57,13 +57,13 @@ export default function XemTuoiKetHonForm({ dictionaryPreview, guidePreview }) {
           <div className="grid grid-cols-2 gap-3">
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
               Năm sinh Cô dâu
-              <input type="number" min="1900" max="2100" required value={yearBride}
+              <input type="number" min="1940" max="2015" required value={yearBride}
                 onChange={(e) => setYearBride(e.target.value)}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
               Năm sinh Chú rể
-              <input type="number" min="1900" max="2100" required value={yearGroom}
+              <input type="number" min="1940" max="2015" required value={yearGroom}
                 onChange={(e) => setYearGroom(e.target.value)}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>

@@ -71,7 +71,7 @@ export default function DaPhongThuyForm({ dictionaryPreview, guidePreview }) {
           <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
             Năm sinh
             <input
-              type="number" min="1900" max="2100" required
+              type="number" min="1940" max="2030" required
               value={year}
               onChange={(e) => setYear(e.target.value)}
               className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base"

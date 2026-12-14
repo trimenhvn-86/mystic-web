@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { validDate } from '../../lib/slugGuard';
 import Link from 'next/link';
 import { Layers } from 'lucide-react';
 import Header from '../../components/Header';
@@ -36,7 +37,7 @@ export async function getStaticProps({ params }) {
   const m = params.slug.match(SLUG_RE);
   if (!m) return { notFound: true };
   const [, dd, mm, yyyy] = m.map(Number);
-  if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { notFound: true };
+  if (!validDate(dd, mm, yyyy, 2000, 2050)) return { notFound: true };
 
   const lunar = convertSolar2Lunar(dd, mm, yyyy);
   const canChiNam = getCanChiNam(lunar.year);

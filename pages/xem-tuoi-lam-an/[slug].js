@@ -29,7 +29,7 @@ export async function getStaticProps({ params }) {
   if (!m) return { notFound: true };
   const yearA = Number(m[1]);
   const yearB = Number(m[2]);
-  if (yearA < 1900 || yearA > 2100 || yearB < 1900 || yearB > 2100) return { notFound: true };
+  if (yearA < 1940 || yearA > 2015 || yearB < 1940 || yearB > 2015) return { notFound: true };
 
   const result = compareTuoi(yearA, yearB);
   const advice = getBusinessAdvice(result.score);

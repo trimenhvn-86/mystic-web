@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { validDate } from '../../lib/slugGuard';
 import { isOutsideIndexWindow } from '../../lib/indexWindow';
 import Link from 'next/link';
 import { Clock3 } from 'lucide-react';
@@ -39,7 +40,7 @@ export async function getStaticProps({ params }) {
   const m = params.slug.match(SLUG_RE);
   if (!m) return { notFound: true };
   const [, dd, mm, yyyy] = m.map(Number);
-  if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { notFound: true };
+  if (!validDate(dd, mm, yyyy, 2020, 2040)) return { notFound: true };
 
   const chiNgay = getChiNgay(dd, mm, yyyy);
   const gioList = getGioHoangDao(dd, mm, yyyy);
@@ -55,7 +56,7 @@ export async function getStaticProps({ params }) {
       nextDate: { dd: nextDd, mm: nextMm, yyyy: nextYyyy },
       ...preview
     },
-    revalidate: 86400
+    revalidate: 604800
   };
 }
 

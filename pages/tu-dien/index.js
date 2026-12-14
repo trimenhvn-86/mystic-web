@@ -9,7 +9,7 @@ import { getDictionaryTerms, isConfigured } from '../../lib/content';
 
 export async function getStaticProps() {
   const terms = await getDictionaryTerms();
-  return { props: { terms, cmsConfigured: isConfigured }, revalidate: terms.length === 0 ? 300 : 3600 };
+  return { props: { terms, cmsConfigured: isConfigured }, revalidate: terms.length === 0 ? 300 : 2592000 };
 }
 
 export default function TuDienIndex({ terms, cmsConfigured }) {

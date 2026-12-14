@@ -5,13 +5,14 @@
   "scripts": {
     "predev": "node scripts/build-cms-index.js",
     "dev": "next dev",
-    "prebuild": "node scripts/build-cms-index.js",
+    "prebuild": "node scripts/kiem-chi-phi.js && node scripts/build-cms-index.js",
     "build": "next build",
     "start": "next start",
     "postbuild": "node scripts/generate-sitemap.js",
     "lint": "next lint",
     "import:csv": "node scripts/import-articles.js",
-    "export:sanity": "node scripts/export-from-sanity.js"
+    "export:sanity": "node scripts/export-from-sanity.js",
+    "kiem-chi-phi": "node scripts/kiem-chi-phi.js"
   },
   "dependencies": {
     "@portabletext/react": "^3.1.0",

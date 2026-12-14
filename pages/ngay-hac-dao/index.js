@@ -77,7 +77,7 @@ export default function NgayHacDaoForm({ dictionaryPreview, guidePreview }) {
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">Năm
-              <input type="number" min="1900" max="2100" required value={date.yyyy}
+              <input type="number" min="2020" max="2040" required value={date.yyyy}
                 onChange={(e) => setDate({ ...date, yyyy: e.target.value })}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base" />
             </label>

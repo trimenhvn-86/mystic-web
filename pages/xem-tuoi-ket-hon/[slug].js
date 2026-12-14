@@ -29,7 +29,7 @@ export async function getStaticProps({ params }) {
   if (!m) return { notFound: true };
   const yearBride = Number(m[1]);
   const yearGroom = Number(m[2]);
-  if (yearBride < 1900 || yearBride > 2100 || yearGroom < 1900 || yearGroom > 2100) return { notFound: true };
+  if (yearBride < 1940 || yearBride > 2015 || yearGroom < 1940 || yearGroom > 2015) return { notFound: true };
 
   const result = compareTuoi(yearBride, yearGroom);
   const advice = getMarriageAdvice(result.score);

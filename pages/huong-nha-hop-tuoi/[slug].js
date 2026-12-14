@@ -24,7 +24,7 @@ export async function getStaticProps({ params }) {
   if (!m) return { notFound: true };
   const gender = m[1];
   const year = Number(m[2]);
-  if (year < 1900 || year > 2100) return { notFound: true };
+  if (year < 1940 || year > 2015) return { notFound: true };
 
   const cungMenh = getCungMenh(year, gender);
   const huong = getHuongNha(cungMenh);

@@ -33,7 +33,7 @@ export async function getStaticProps({ params }) {
   if (monthMatch) {
     const mm = Number(monthMatch[1]);
     const yyyy = Number(monthMatch[2]);
-    if (mm < 1 || mm > 12) return { notFound: true };
+    if (mm < 1 || mm > 12 || yyyy < 2020 || yyyy > 2040) return { notFound: true };
     const dashboard = buildMonthDashboard(mm, yyyy);
     const preview = await getHubContentPreview('tu-vi');
     return { props: { type: 'thang', ...dashboard, ...preview }, revalidate: 2592000 };
@@ -44,7 +44,7 @@ export async function getStaticProps({ params }) {
     const preview = await getHubContentPreview('tu-vi');
     const vn = getVietnamNow();
     const data = getTuViThang(vn.getMonth() + 1, vn.getFullYear(), chi);
-    return { props: { type: 'con-giap', chi, initial: { data }, ...preview }, revalidate: 3600 };
+    return { props: { type: 'con-giap', chi, initial: { data }, ...preview }, revalidate: 86400 };
   }
 
   return { notFound: true };

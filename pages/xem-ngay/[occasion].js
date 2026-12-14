@@ -35,7 +35,7 @@ export async function getStaticProps({ params }) {
   if (!occasion) return { notFound: true };
   // Dựng sẵn ở server (giờ Việt Nam) để HTML gốc có đủ danh sách ngày tốt cho Google
   const initial = computeBestDays(getVietnamNow());
-  return { props: { occasion, initial }, revalidate: 3600 };
+  return { props: { occasion, initial }, revalidate: 21600 };
 }
 
 export default function XemNgayOccasion({ occasion, initial }) {

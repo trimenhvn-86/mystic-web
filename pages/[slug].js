@@ -63,7 +63,7 @@ export async function getStaticProps({ params }) {
 
   if (menhMatch) {
     const year = Number(menhMatch[1]);
-    if (year < 1900 || year > 2100) return { notFound: true };
+    if (year < 1940 || year > 2030) return { notFound: true };
     const menh = getMenhNguHanh(year);
     if (!menh) return { notFound: true };
     const amDuong = getAmDuongCan(menh.canChi);
@@ -81,7 +81,7 @@ export async function getStaticProps({ params }) {
 
   if (hopTuoiMatch) {
     const year = Number(hopTuoiMatch[1]);
-    if (year < 1900 || year > 2100) return { notFound: true };
+    if (year < 1940 || year > 2030) return { notFound: true };
     const chi = getChiFromYear(year);
     const tuoiHop = getTuoiHop(chi);
     const preview = await getHubContentPreview('tuoi-tuong-hop');
@@ -91,7 +91,7 @@ export async function getStaticProps({ params }) {
   const hopMauMatch = slug.match(HOP_MAU_RE);
   if (hopMauMatch) {
     const year = Number(hopMauMatch[1]);
-    if (year < 1900 || year > 2100) return { notFound: true };
+    if (year < 1940 || year > 2030) return { notFound: true };
     const menh = getMenhNguHanh(year);
     if (!menh) return { notFound: true };
     const extra = getNguHanhExtra(menh.hanh);
@@ -103,7 +103,7 @@ export async function getStaticProps({ params }) {
   const hopDaMatch = slug.match(HOP_DA_RE);
   if (hopDaMatch) {
     const year = Number(hopDaMatch[1]);
-    if (year < 1900 || year > 2100) return { notFound: true };
+    if (year < 1940 || year > 2030) return { notFound: true };
     const menh = getMenhNguHanh(year);
     if (!menh) return { notFound: true };
     const daInfo = daPhongThuyData[menh.hanh];

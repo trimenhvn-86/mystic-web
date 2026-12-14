@@ -35,7 +35,7 @@ export async function getStaticProps({ params }) {
   if (weekMatch) {
     const week = Number(weekMatch[1]);
     const year = Number(weekMatch[2]);
-    if (week < 1 || week > 53) return { notFound: true };
+    if (week < 1 || week > 53 || year < 2020 || year > 2040) return { notFound: true };
     const dashboard = buildWeekDashboard(week, year);
     const preview = await getHubContentPreview('tu-vi');
     return { props: { type: 'tuan', ...dashboard, ...preview }, revalidate: 2592000 };
@@ -48,7 +48,7 @@ export async function getStaticProps({ params }) {
     const vn = getVietnamNow();
     const data = getTuViTuan(vn.getDate(), vn.getMonth() + 1, vn.getFullYear(), chi);
     const rangeStr = `${pad(data.tuNgay.dd)}/${pad(data.tuNgay.mm)} - ${pad(data.denNgay.dd)}/${pad(data.denNgay.mm)}/${data.denNgay.yyyy}`;
-    return { props: { type: 'con-giap', chi, initial: { data, rangeStr }, ...preview }, revalidate: 3600 };
+    return { props: { type: 'con-giap', chi, initial: { data, rangeStr }, ...preview }, revalidate: 43200 };
   }
 
   return { notFound: true };

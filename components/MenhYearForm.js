@@ -9,13 +9,13 @@ export default function MenhYearForm() {
   function submit(e) {
     e.preventDefault();
     const y = parseInt(year, 10);
-    if (!y || y < 1900 || y > 2100) { setErr('Nhập năm sinh từ 1900 đến 2100, ví dụ 1995.'); return; }
+    if (!y || y < 1940 || y > 2030) { setErr('Nhập năm sinh từ 1940 đến 2030, ví dụ 1995.'); return; }
     router.push(`/${y}-menh-gi`);
   }
   return (
     <form onSubmit={submit} className="mystic-card p-5 flex flex-col sm:flex-row sm:items-end gap-3">
       <label className="flex-1 text-sm text-moon">Năm sinh dương lịch
-        <input type="number" inputMode="numeric" min="1900" max="2100" required value={year} onChange={(e) => { setYear(e.target.value); setErr(''); }} className="field mt-1" aria-describedby={err ? 'menh-err' : undefined} />
+        <input type="number" inputMode="numeric" min="1940" max="2030" required value={year} onChange={(e) => { setYear(e.target.value); setErr(''); }} className="field mt-1" aria-describedby={err ? 'menh-err' : undefined} />
       </label>
       <button type="submit" className="btn-gold px-6 sm:min-w-[10rem]">Tra mệnh</button>
       {err && <p id="menh-err" role="alert" className="text-sm text-vermilion sm:basis-full">{err}</p>}

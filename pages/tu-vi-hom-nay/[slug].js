@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { validDate } from '../../lib/slugGuard';
 import Head from 'next/head';
 import Link from 'next/link';
 import { Sun } from 'lucide-react';
@@ -44,7 +45,7 @@ export async function getStaticProps({ params }) {
   const dateMatch = slug.match(DATE_RE);
   if (dateMatch) {
     const [, dd, mm, yyyy] = dateMatch.map(Number);
-    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { notFound: true };
+    if (!validDate(dd, mm, yyyy, 2020, 2040)) return { notFound: true };
     const dashboard = buildDayDashboard(dd, mm, yyyy);
     const jd = jdFromDate(dd, mm, yyyy);
     const [pd, pm, py] = jdToDate(jd - 1);
@@ -60,7 +61,7 @@ export async function getStaticProps({ params }) {
         nextSlug: slugOf(nd, nm, ny),
         ...preview
       },
-      revalidate: 86400
+      revalidate: 604800
     };
   }
 
@@ -77,7 +78,7 @@ export async function getStaticProps({ params }) {
       data: getTuViHomNay(vn.getDate(), vn.getMonth() + 1, vn.getFullYear(), chi),
       dateStr: `${vn.getDate()}/${vn.getMonth() + 1}/${vn.getFullYear()}`
     };
-    return { props: { type: 'con-giap', chi, initial, ...preview }, revalidate: 1800 };
+    return { props: { type: 'con-giap', chi, initial, ...preview }, revalidate: 21600 };
   }
 
   return { notFound: true };

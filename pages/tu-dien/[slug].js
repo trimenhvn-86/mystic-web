@@ -11,13 +11,13 @@ import { getDictionaryTerms, getDictionaryTermBySlug } from '../../lib/content';
 export async function getStaticPaths() {
   let terms = [];
   try { terms = await getDictionaryTerms(); } catch (e) { terms = []; }
-  return { paths: terms.map((t) => ({ params: { slug: t.slug } })), fallback: 'blocking' };
+  return { paths: terms.map((t) => ({ params: { slug: t.slug } })), fallback: process.env.CONTENT_SOURCE === 'sanity' ? 'blocking' : false }; // nội dung đọc từ file lúc build: slug lạ trả 404 tĩnh, không gọi hàm
 }
 
 export async function getStaticProps({ params }) {
   const term = await getDictionaryTermBySlug(params.slug);
-  if (!term) return { notFound: true, revalidate: 300 };
-  return { props: { term }, revalidate: 3600 };
+  if (!term) return { notFound: true, revalidate: 86400 };
+  return { props: { term }, revalidate: 2592000 };
 }
 
 export default function TuDienDetail({ term }) {

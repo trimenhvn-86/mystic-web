@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import { validDate } from '../../lib/slugGuard';
 import { isOutsideIndexWindow } from '../../lib/indexWindow';
 import Link from 'next/link';
 import { Sparkles, ThumbsUp, ThumbsDown, HelpCircle } from 'lucide-react';
@@ -52,7 +53,7 @@ export async function getStaticProps({ params }) {
   const parsed = parseSlug(params.slug);
   if (!parsed) return { notFound: true };
   const { dd, mm, yyyy } = parsed;
-  if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { notFound: true };
+  if (!validDate(dd, mm, yyyy, 2020, 2040)) return { notFound: true };
 
   const lunar = convertSolar2Lunar(dd, mm, yyyy);
   const canChiNam = getCanChiNam(lunar.year);
@@ -77,7 +78,7 @@ export async function getStaticProps({ params }) {
       nextDate: { dd: nextDd, mm: nextMm, yyyy: nextYyyy },
       ...preview
     },
-    revalidate: 86400
+    revalidate: 604800
   };
 }
 
@@ -179,8 +180,8 @@ export default function NgayTotXauResult({ dd, mm, yyyy, lunar, canChiNam, canCh
         <h1 className="font-display font-bold leading-tight text-parchment mb-2">Ngày {dd}/{mm}/{yyyy}: {activities.isGoodDay ? 'Hoàng đạo' : 'Hắc đạo'}</h1>
         <p className="text-moon max-w-2xl mb-6 leading-relaxed">
           Âm lịch {lunar.day}/{lunar.month}{lunar.leap ? ' nhuận' : ''}/{lunar.year}, ngày {canChiNgay}. Xem thêm:{' '}
-          <Link href={`/gio-hoang-dao/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-lich underline">giờ Hoàng đạo</Link>,{' '}
-          <Link href={`/doi-lich-am-duong/ngay-${dd}-thang-${mm}-nam-${yyyy}`} className="text-lich underline">đổi lịch âm dương</Link>.
+          <Link href={`/gio-hoang-dao/ngay-${pad(dd)}-thang-${pad(mm)}-nam-${yyyy}`} className="text-lich underline">giờ Hoàng đạo</Link>,{' '}
+          <Link href={`/doi-lich-am-duong/ngay-${pad(dd)}-thang-${pad(mm)}-nam-${yyyy}`} className="text-lich underline">đổi lịch âm dương</Link>.
         </p>
 
         <div className="grid lg:grid-cols-[1fr_280px] gap-8">

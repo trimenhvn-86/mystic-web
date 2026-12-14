@@ -91,7 +91,7 @@ export default function XemNgayTotForm({ dictionaryPreview, guidePreview }) {
             <label className="flex flex-col gap-1 text-xs text-moon min-w-0">
               Năm
               <input
-                type="number" min="1900" max="2100" required
+                type="number" min="2020" max="2040" required
                 value={date.yyyy}
                 onChange={(e) => setDate({ ...date, yyyy: e.target.value })}
                 className="bg-ink-soft border border-ink-line rounded-md px-3 py-3 text-parchment text-base"
@@ -101,7 +101,7 @@ export default function XemNgayTotForm({ dictionaryPreview, guidePreview }) {
           <button type="submit" className="btn-gold py-3.5 text-base font-semibold mt-2">Xem kết quả</button>
         </form>
         <p className="text-xs text-moon text-center mt-3">
-          ✓ Chính xác theo lịch Âm Việt Nam &nbsp;·&nbsp; ✓ Cập nhật đến năm 2100 &nbsp;·&nbsp; ✓ Miễn phí
+          ✓ Chính xác theo lịch Âm Việt Nam &nbsp;·&nbsp; ✓ Cập nhật đến năm 2040 &nbsp;·&nbsp; ✓ Miễn phí
         </p>
 
         <div className="mt-10 space-y-8">

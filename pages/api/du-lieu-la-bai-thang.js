@@ -11,7 +11,10 @@ export default function handler(req, res) {
   const mm = req.query.mm ? Number(req.query.mm) : today.getMonth() + 1;
   const yyyy = req.query.yyyy ? Number(req.query.yyyy) : today.getFullYear();
 
-  if (mm < 1 || mm > 12) {
+  if (!Number.isInteger(yyyy) || yyyy < 2020 || yyyy > 2040) {
+    return res.status(400).json({ error: 'Năm không hợp lệ (2020-2040)' });
+  }
+  if (!Number.isInteger(mm) || mm < 1 || mm > 12) {
     return res.status(400).json({ error: 'Tháng không hợp lệ (1-12)' });
   }
 

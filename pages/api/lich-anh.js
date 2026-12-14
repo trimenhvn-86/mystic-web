@@ -3,6 +3,7 @@ import qrcode from 'qrcode-generator';
 import { convertSolar2Lunar, getCanChiNam, getCanChiNgay } from '../../lib/lunar';
 import { getTruc, getSao28, getSuggestedActivities } from '../../lib/dayQuality';
 import { getGioHoangDao } from '../../lib/gioHoangDao';
+import { validDate } from '../../lib/slugGuard';
 
 export const config = { runtime: 'edge' };
 
@@ -149,6 +150,10 @@ export default async function handler(req) {
   if (!dd || !mm || !yyyy) {
     return new Response('Thiếu tham số ngày', { status: 400 });
   }
+  // Chặn ngày ảo / năm lạ: mỗi tổ hợp lạ là một lần dựng ảnh 1080x1080 tốn tiền
+  if (!validDate(dd, mm, yyyy, 1900, 2100)) {
+    return new Response('Ngày không hợp lệ', { status: 400 });
+  }
 
   const lunar = convertSolar2Lunar(dd, mm, yyyy);
   const canChiNam = getCanChiNam(lunar.year);
@@ -213,6 +218,6 @@ export default async function handler(req) {
         </div>
       </div>
     ),
-    { width: 1080, height: 1080, fonts: await loadFonts(), headers: { 'Cache-Control': 'no-store, must-revalidate' } }
+    { width: 1080, height: 1080, fonts: await loadFonts(), headers: { 'Cache-Control': 'public, max-age=86400, s-maxage=2592000, stale-while-revalidate=86400' } }
   );
 }

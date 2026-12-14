@@ -24,7 +24,7 @@ export async function getStaticPaths() {
   // Nếu Sanity lỗi lúc build thì không dựng trước trang nào; fallback 'blocking' sẽ dựng khi có người truy cập.
   let posts = [];
   try { posts = await getGuidePosts(); } catch (e) { posts = []; }
-  return { paths: posts.map((p) => ({ params: { slug: p.slug } })), fallback: 'blocking' };
+  return { paths: posts.map((p) => ({ params: { slug: p.slug } })), fallback: process.env.CONTENT_SOURCE === 'sanity' ? 'blocking' : false }; // nội dung đọc từ file lúc build: slug lạ trả 404 tĩnh, không gọi hàm
 }
 
 const absUrl = (u) => (u && u.startsWith('/') ? `https://trimenh.com${u}` : u);
@@ -32,7 +32,7 @@ const absUrl = (u) => (u && u.startsWith('/') ? `https://trimenh.com${u}` : u);
 export async function getStaticProps({ params }) {
   const post = await getGuidePostBySlug(params.slug);
   // Sanity lỗi => getGuidePostBySlug ném lỗi => ISR giữ bản cũ. Chỉ khi Sanity trả null (không có bài) mới 404.
-  if (!post) return { notFound: true, revalidate: 300 };
+  if (!post) return { notFound: true, revalidate: 86400 };
   // Bài liên quan: cùng chuyên mục trước, rồi bài mới nhất (tối đa 4) để tăng liên kết nội bộ
   let related = [];
   try {
@@ -42,7 +42,7 @@ export async function getStaticProps({ params }) {
       .slice(0, 4)
       .map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt || '' }));
   } catch (e) { related = []; }
-  return { props: { post: { ...post, featuredImageUrl: coverFor(post.slug, post.featuredImageUrl) }, related }, revalidate: 3600 };
+  return { props: { post: { ...post, featuredImageUrl: coverFor(post.slug, post.featuredImageUrl) }, related }, revalidate: 2592000 };
 }
 
 export default function CamNangDetail({ post, related = [] }) {

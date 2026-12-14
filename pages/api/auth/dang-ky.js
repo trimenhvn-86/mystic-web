@@ -13,7 +13,7 @@ async function handler(req, res) {
   if (String(b.password || '').length < 8) return res.status(400).json({ error: 'Mật khẩu cần ít nhất 8 ký tự.' });
   if (await getUser(email)) return res.status(409).json({ error: 'Email này đã có tài khoản. Bạn đăng nhập nhé.' });
 
-  // mã giới thiệu: ưu tiên ô nhập, sau đó cookie 60 ngày (last-click)
+  // mã giới thiệu: ưu tiên ô nhập, sau đó cookie 30 ngày (last-click)
   const cookieRef = (String(req.headers.cookie || '').match(/(?:^|;\s*)tm_ref=([A-Za-z0-9]+)/) || [])[1];
   let refBy = String(b.ref || cookieRef || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12);
   if (refBy) {

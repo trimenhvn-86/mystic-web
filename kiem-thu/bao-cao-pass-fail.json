@@ -1,0 +1,1392 @@
+{
+ "taoLuc": "2026-12-13T14:34:46.718Z",
+ "iztro": "2.6.5",
+ "ruleset": {
+  "calendar": "VN_UTC7",
+  "ruleset_id": "TRIMENH-TUVI-VN",
+  "version": "1.0-draft",
+  "school": "Vietnamese-TamHop",
+  "year_boundary": "LUNAR_NEW_YEAR",
+  "ty_hour_policy": "CIVIL_DATE",
+  "leap_month_policy": "SAME_MONTH",
+  "leap_split_keep_day": true,
+  "age_policy": "LUNAR_NOMINAL_AGE",
+  "tu_hoa_table": "VN_V1",
+  "approval_status": "PENDING"
+ },
+ "tong": 101,
+ "A": {
+  "coChuan": 101,
+  "chuaCoChuan": 0,
+  "pass": 101,
+  "fail": 0,
+  "truongSai": {},
+  "chiTiet": [
+   {
+    "id": "KT-001",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-002",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-003",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-004",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-005",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-006",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-007",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-008",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-009",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-010",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-011",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-012",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-013",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-014",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-015",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-016",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-017",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-018",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-019",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-020",
+    "nhom": "thuong",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-021",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-022",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-023",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-024",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-025",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-026",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-027",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-028",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-029",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-030",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-031",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-032",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-033",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-034",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-035",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-036",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-037",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-038",
+    "nhom": "gio-ty-theo-phut",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-039",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-040",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-041",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-042",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-043",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-044",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-045",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-046",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-047",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-048",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-049",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-050",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-051",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-052",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-053",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-054",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-055",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-056",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-057",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-058",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-059",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-060",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-061",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-062",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-063",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-064",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-065",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-066",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-067",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-068",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-069",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-070",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-071",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-072",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-073",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-074",
+    "nhom": "thang-nhuan",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-075",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-076",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-077",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-078",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-079",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-080",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-081",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-082",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-083",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-084",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-085",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-086",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-087",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-088",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-089",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-090",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-091",
+    "nhom": "ranh-gioi-nam",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-092",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-093",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-094",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-095",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-096",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-097",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-098",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-099",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-100",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   },
+   {
+    "id": "KT-101",
+    "nhom": "vo-chinh-dieu",
+    "trangThai": "PASS",
+    "sai": []
+   }
+  ]
+ },
+ "B": {
+  "hoSoCoLoi": 0,
+  "chiTiet": [
+   {
+    "id": "KT-001",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-002",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-003",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-004",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-005",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-006",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-007",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-008",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-009",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-010",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-011",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-012",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-013",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-014",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-015",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-016",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-017",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-018",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-019",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-020",
+    "nhom": "thuong",
+    "fail": []
+   },
+   {
+    "id": "KT-021",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-022",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-023",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-024",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-025",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-026",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-027",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-028",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-029",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-030",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-031",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-032",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-033",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-034",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-035",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-036",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-037",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-038",
+    "nhom": "gio-ty-theo-phut",
+    "fail": []
+   },
+   {
+    "id": "KT-039",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-040",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-041",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-042",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-043",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-044",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-045",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-046",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-047",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-048",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-049",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-050",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-051",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-052",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-053",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-054",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-055",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-056",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-057",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-058",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-059",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-060",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-061",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-062",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-063",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-064",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-065",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-066",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-067",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-068",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-069",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-070",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-071",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-072",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": false,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-073",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-074",
+    "nhom": "thang-nhuan",
+    "fail": [],
+    "nhuan": {
+     "fixLeapKhacNhau": true,
+     "failBienThe": []
+    }
+   },
+   {
+    "id": "KT-075",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-076",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-077",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-078",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-079",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-080",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-081",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-082",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-083",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-084",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-085",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-086",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-087",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-088",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-089",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-090",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-091",
+    "nhom": "ranh-gioi-nam",
+    "fail": []
+   },
+   {
+    "id": "KT-092",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-093",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-094",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-095",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-096",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-097",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-098",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-099",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-100",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   },
+   {
+    "id": "KT-101",
+    "nhom": "vo-chinh-dieu",
+    "fail": []
+   }
+  ],
+  "lichAmLechVoiLunarJsCuaSite": [],
+  "hoSoKhacLichTrungQuoc": [
+   {
+    "id": "KT-009",
+    "duongLich": "11/9/1978",
+    "vn": {
+     "day": 10,
+     "month": 8,
+     "leap": false,
+     "year": 1978
+    },
+    "trungQuoc": {
+     "day": 9,
+     "month": 8,
+     "leap": false,
+     "year": 1978
+    }
+   },
+   {
+    "id": "KT-039",
+    "duongLich": "24/8/1987",
+    "vn": {
+     "day": 1,
+     "month": 7,
+     "leap": true,
+     "year": 1987
+    },
+    "trungQuoc": {
+     "day": 1,
+     "month": 7,
+     "leap": false,
+     "year": 1987
+    }
+   },
+   {
+    "id": "KT-040",
+    "duongLich": "7/9/1987",
+    "vn": {
+     "day": 15,
+     "month": 7,
+     "leap": true,
+     "year": 1987
+    },
+    "trungQuoc": {
+     "day": 15,
+     "month": 7,
+     "leap": false,
+     "year": 1987
+    }
+   },
+   {
+    "id": "KT-041",
+    "duongLich": "8/9/1987",
+    "vn": {
+     "day": 16,
+     "month": 7,
+     "leap": true,
+     "year": 1987
+    },
+    "trungQuoc": {
+     "day": 16,
+     "month": 7,
+     "leap": false,
+     "year": 1987
+    }
+   },
+   {
+    "id": "KT-042",
+    "duongLich": "22/9/1987",
+    "vn": {
+     "day": 30,
+     "month": 7,
+     "leap": true,
+     "year": 1987
+    },
+    "trungQuoc": {
+     "day": 30,
+     "month": 7,
+     "leap": false,
+     "year": 1987
+    }
+   },
+   {
+    "id": "KT-078",
+    "duongLich": "27/1/1998",
+    "vn": {
+     "day": 30,
+     "month": 12,
+     "leap": false,
+     "year": 1997
+    },
+    "trungQuoc": {
+     "day": 29,
+     "month": 12,
+     "leap": false,
+     "year": 1997
+    }
+   }
+  ]
+ },
+ "C": {
+  "pass": 150,
+  "fail": 0,
+  "khongTimDuocMau": 0,
+  "chiTiet": []
+ }
+}

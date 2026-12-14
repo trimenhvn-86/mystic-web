@@ -1,0 +1,1444 @@
+{
+ "taoLuc": "2026-12-13T14:34:24.862Z",
+ "iztro": "2.6.5",
+ "ruleset": {
+  "calendar": "VN_UTC7",
+  "ruleset_id": "TRIMENH-TUVI-VN",
+  "version": "1.0-draft",
+  "school": "Vietnamese-TamHop",
+  "year_boundary": "LUNAR_NEW_YEAR",
+  "ty_hour_policy": "CIVIL_DATE",
+  "leap_month_policy": "SAME_MONTH",
+  "leap_split_keep_day": true,
+  "age_policy": "LUNAR_NOMINAL_AGE",
+  "tu_hoa_table": "VN_V1",
+  "approval_status": "PENDING"
+ },
+ "thangNhuan": [
+  "1987: nhuận tháng 7, 30 ngày",
+  "1990: nhuận tháng 5, 29 ngày",
+  "1993: nhuận tháng 3, 29 ngày",
+  "2001: nhuận tháng 4, 29 ngày",
+  "2004: nhuận tháng 2, 29 ngày",
+  "2017: nhuận tháng 6, 30 ngày",
+  "2020: nhuận tháng 4, 29 ngày",
+  "2023: nhuận tháng 2, 29 ngày",
+  "2025: nhuận tháng 6, 29 ngày"
+ ],
+ "cases": [
+  {
+   "id": "KT-001",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-001",
+    "gender": "nam",
+    "minute": 11,
+    "yyyy": 1991,
+    "mm": 8,
+    "dd": 28,
+    "hour": 4
+   }
+  },
+  {
+   "id": "KT-002",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-002",
+    "gender": "nu",
+    "minute": 44,
+    "yyyy": 1998,
+    "mm": 6,
+    "dd": 27,
+    "hour": 5
+   }
+  },
+  {
+   "id": "KT-003",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-003",
+    "gender": "nam",
+    "minute": 29,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 7,
+    "hour": 11
+   }
+  },
+  {
+   "id": "KT-004",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-004",
+    "gender": "nu",
+    "minute": 51,
+    "yyyy": 1979,
+    "mm": 10,
+    "dd": 2,
+    "hour": 16
+   }
+  },
+  {
+   "id": "KT-005",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-005",
+    "gender": "nam",
+    "minute": 14,
+    "yyyy": 1979,
+    "mm": 6,
+    "dd": 21,
+    "hour": 2
+   }
+  },
+  {
+   "id": "KT-006",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-006",
+    "gender": "nu",
+    "minute": 4,
+    "yyyy": 2000,
+    "mm": 11,
+    "dd": 5,
+    "hour": 6
+   }
+  },
+  {
+   "id": "KT-007",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-007",
+    "gender": "nam",
+    "minute": 49,
+    "yyyy": 1986,
+    "mm": 3,
+    "dd": 15,
+    "hour": 2
+   }
+  },
+  {
+   "id": "KT-008",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-008",
+    "gender": "nu",
+    "minute": 4,
+    "yyyy": 1994,
+    "mm": 9,
+    "dd": 24,
+    "hour": 17
+   }
+  },
+  {
+   "id": "KT-009",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-009",
+    "gender": "nam",
+    "minute": 1,
+    "yyyy": 1978,
+    "mm": 9,
+    "dd": 11,
+    "hour": 19
+   }
+  },
+  {
+   "id": "KT-010",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-010",
+    "gender": "nu",
+    "minute": 4,
+    "yyyy": 1982,
+    "mm": 5,
+    "dd": 7,
+    "hour": 8
+   }
+  },
+  {
+   "id": "KT-011",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-011",
+    "gender": "nam",
+    "minute": 2,
+    "yyyy": 1995,
+    "mm": 1,
+    "dd": 1,
+    "hour": 19
+   }
+  },
+  {
+   "id": "KT-012",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-012",
+    "gender": "nu",
+    "minute": 24,
+    "yyyy": 1981,
+    "mm": 5,
+    "dd": 20,
+    "hour": 14
+   }
+  },
+  {
+   "id": "KT-013",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-013",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 2003,
+    "mm": 5,
+    "dd": 11,
+    "hour": 17
+   }
+  },
+  {
+   "id": "KT-014",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-014",
+    "gender": "nu",
+    "minute": 52,
+    "yyyy": 2005,
+    "mm": 11,
+    "dd": 23,
+    "hour": 19
+   }
+  },
+  {
+   "id": "KT-015",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-015",
+    "gender": "nam",
+    "minute": 22,
+    "yyyy": 1977,
+    "mm": 2,
+    "dd": 9,
+    "hour": 13
+   }
+  },
+  {
+   "id": "KT-016",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-016",
+    "gender": "nu",
+    "minute": 12,
+    "yyyy": 1999,
+    "mm": 11,
+    "dd": 15,
+    "hour": 13
+   }
+  },
+  {
+   "id": "KT-017",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-017",
+    "gender": "nam",
+    "minute": 49,
+    "yyyy": 1986,
+    "mm": 9,
+    "dd": 8,
+    "hour": 21
+   }
+  },
+  {
+   "id": "KT-018",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-018",
+    "gender": "nu",
+    "minute": 53,
+    "yyyy": 1992,
+    "mm": 4,
+    "dd": 26,
+    "hour": 3
+   }
+  },
+  {
+   "id": "KT-019",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-019",
+    "gender": "nam",
+    "minute": 45,
+    "yyyy": 1984,
+    "mm": 5,
+    "dd": 1,
+    "hour": 18
+   }
+  },
+  {
+   "id": "KT-020",
+   "group": "thuong",
+   "note": "",
+   "input": {
+    "name": "KT-020",
+    "gender": "nu",
+    "minute": 44,
+    "yyyy": 1993,
+    "mm": 10,
+    "dd": 13,
+    "hour": 16
+   }
+  },
+  {
+   "id": "KT-021",
+   "group": "gio-ty-theo-phut",
+   "note": "22:59 dự kiến giờ Hợi (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-021",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 22
+   }
+  },
+  {
+   "id": "KT-022",
+   "group": "gio-ty-theo-phut",
+   "note": "23:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-022",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-023",
+   "group": "gio-ty-theo-phut",
+   "note": "23:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-023",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-024",
+   "group": "gio-ty-theo-phut",
+   "note": "0:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-024",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-025",
+   "group": "gio-ty-theo-phut",
+   "note": "0:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-025",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-026",
+   "group": "gio-ty-theo-phut",
+   "note": "1:00 dự kiến giờ Sửu (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-026",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 5,
+    "dd": 15,
+    "hour": 1
+   }
+  },
+  {
+   "id": "KT-027",
+   "group": "gio-ty-theo-phut",
+   "note": "22:59 dự kiến giờ Hợi (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-027",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 22
+   }
+  },
+  {
+   "id": "KT-028",
+   "group": "gio-ty-theo-phut",
+   "note": "23:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-028",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-029",
+   "group": "gio-ty-theo-phut",
+   "note": "23:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-029",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-030",
+   "group": "gio-ty-theo-phut",
+   "note": "0:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-030",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-031",
+   "group": "gio-ty-theo-phut",
+   "note": "0:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-031",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-032",
+   "group": "gio-ty-theo-phut",
+   "note": "1:00 dự kiến giờ Sửu (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-032",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1985,
+    "mm": 8,
+    "dd": 3,
+    "hour": 1
+   }
+  },
+  {
+   "id": "KT-033",
+   "group": "gio-ty-theo-phut",
+   "note": "22:59 dự kiến giờ Hợi (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-033",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 22
+   }
+  },
+  {
+   "id": "KT-034",
+   "group": "gio-ty-theo-phut",
+   "note": "23:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-034",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-035",
+   "group": "gio-ty-theo-phut",
+   "note": "23:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-035",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-036",
+   "group": "gio-ty-theo-phut",
+   "note": "0:00 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-036",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-037",
+   "group": "gio-ty-theo-phut",
+   "note": "0:59 dự kiến giờ Tý (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-037",
+    "gender": "nam",
+    "minute": 59,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 0
+   }
+  },
+  {
+   "id": "KT-038",
+   "group": "gio-ty-theo-phut",
+   "note": "1:00 dự kiến giờ Sửu (ngày dân sự không đổi)",
+   "input": {
+    "name": "KT-038",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 12,
+    "dd": 20,
+    "hour": 1
+   }
+  },
+  {
+   "id": "KT-039",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 7 năm 1987, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-039",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1987,
+    "mm": 8,
+    "dd": 24,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-040",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 7 năm 1987, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-040",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1987,
+    "mm": 9,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-041",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 7 năm 1987, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-041",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1987,
+    "mm": 9,
+    "dd": 8,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-042",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 7 năm 1987, ngày cuối (30) âm lịch",
+   "input": {
+    "name": "KT-042",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1987,
+    "mm": 9,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-043",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 5 năm 1990, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-043",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 6,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-044",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 5 năm 1990, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-044",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 7,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-045",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 5 năm 1990, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-045",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 7,
+    "dd": 8,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-046",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 5 năm 1990, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-046",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 7,
+    "dd": 21,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-047",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 3 năm 1993, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-047",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1993,
+    "mm": 4,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-048",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 3 năm 1993, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-048",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1993,
+    "mm": 5,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-049",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 3 năm 1993, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-049",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1993,
+    "mm": 5,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-050",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 3 năm 1993, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-050",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1993,
+    "mm": 5,
+    "dd": 20,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-051",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2001, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-051",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2001,
+    "mm": 5,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-052",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2001, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-052",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2001,
+    "mm": 6,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-053",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2001, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-053",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2001,
+    "mm": 6,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-054",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2001, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-054",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2001,
+    "mm": 6,
+    "dd": 20,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-055",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2004, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-055",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 3,
+    "dd": 21,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-056",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2004, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-056",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 4,
+    "dd": 4,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-057",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2004, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-057",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 4,
+    "dd": 5,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-058",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2004, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-058",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 4,
+    "dd": 18,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-059",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2017, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-059",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2017,
+    "mm": 7,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-060",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2017, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-060",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2017,
+    "mm": 8,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-061",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2017, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-061",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2017,
+    "mm": 8,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-062",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2017, ngày cuối (30) âm lịch",
+   "input": {
+    "name": "KT-062",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2017,
+    "mm": 8,
+    "dd": 21,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-063",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2020, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-063",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2020,
+    "mm": 5,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-064",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2020, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-064",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2020,
+    "mm": 6,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-065",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2020, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-065",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2020,
+    "mm": 6,
+    "dd": 7,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-066",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 4 năm 2020, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-066",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2020,
+    "mm": 6,
+    "dd": 20,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-067",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2023, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-067",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 3,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-068",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2023, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-068",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 4,
+    "dd": 5,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-069",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2023, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-069",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 4,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-070",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 2 năm 2023, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-070",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 4,
+    "dd": 19,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-071",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2025, ngày 1 âm lịch",
+   "input": {
+    "name": "KT-071",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2025,
+    "mm": 7,
+    "dd": 25,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-072",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2025, ngày 15 âm lịch",
+   "input": {
+    "name": "KT-072",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2025,
+    "mm": 8,
+    "dd": 8,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-073",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2025, ngày 16 âm lịch",
+   "input": {
+    "name": "KT-073",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2025,
+    "mm": 8,
+    "dd": 9,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-074",
+   "group": "thang-nhuan",
+   "note": "Nhuận tháng 6 năm 2025, ngày cuối (29) âm lịch",
+   "input": {
+    "name": "KT-074",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2025,
+    "mm": 8,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-075",
+   "group": "ranh-gioi-nam",
+   "note": "trước Tết 1 ngày (mùng 1 Tết 1990 = 27/1/1990)",
+   "input": {
+    "name": "KT-075",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 1,
+    "dd": 26,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-076",
+   "group": "ranh-gioi-nam",
+   "note": "đúng mùng 1 Tết (mùng 1 Tết 1990 = 27/1/1990)",
+   "input": {
+    "name": "KT-076",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 1,
+    "dd": 27,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-077",
+   "group": "ranh-gioi-nam",
+   "note": "sau Tết 1 ngày (mùng 1 Tết 1990 = 27/1/1990)",
+   "input": {
+    "name": "KT-077",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1990,
+    "mm": 1,
+    "dd": 28,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-078",
+   "group": "ranh-gioi-nam",
+   "note": "trước Tết 1 ngày (mùng 1 Tết 1998 = 28/1/1998)",
+   "input": {
+    "name": "KT-078",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1998,
+    "mm": 1,
+    "dd": 27,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-079",
+   "group": "ranh-gioi-nam",
+   "note": "đúng mùng 1 Tết (mùng 1 Tết 1998 = 28/1/1998)",
+   "input": {
+    "name": "KT-079",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1998,
+    "mm": 1,
+    "dd": 28,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-080",
+   "group": "ranh-gioi-nam",
+   "note": "sau Tết 1 ngày (mùng 1 Tết 1998 = 28/1/1998)",
+   "input": {
+    "name": "KT-080",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1998,
+    "mm": 1,
+    "dd": 29,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-081",
+   "group": "ranh-gioi-nam",
+   "note": "trước Tết 1 ngày (mùng 1 Tết 2000 = 5/2/2000)",
+   "input": {
+    "name": "KT-081",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 2,
+    "dd": 4,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-082",
+   "group": "ranh-gioi-nam",
+   "note": "đúng mùng 1 Tết (mùng 1 Tết 2000 = 5/2/2000)",
+   "input": {
+    "name": "KT-082",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 2,
+    "dd": 5,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-083",
+   "group": "ranh-gioi-nam",
+   "note": "sau Tết 1 ngày (mùng 1 Tết 2000 = 5/2/2000)",
+   "input": {
+    "name": "KT-083",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2000,
+    "mm": 2,
+    "dd": 6,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-084",
+   "group": "ranh-gioi-nam",
+   "note": "trước Tết 1 ngày (mùng 1 Tết 2004 = 22/1/2004)",
+   "input": {
+    "name": "KT-084",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 1,
+    "dd": 21,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-085",
+   "group": "ranh-gioi-nam",
+   "note": "đúng mùng 1 Tết (mùng 1 Tết 2004 = 22/1/2004)",
+   "input": {
+    "name": "KT-085",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 1,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-086",
+   "group": "ranh-gioi-nam",
+   "note": "sau Tết 1 ngày (mùng 1 Tết 2004 = 22/1/2004)",
+   "input": {
+    "name": "KT-086",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2004,
+    "mm": 1,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-087",
+   "group": "ranh-gioi-nam",
+   "note": "trước Tết 1 ngày (mùng 1 Tết 2023 = 22/1/2023)",
+   "input": {
+    "name": "KT-087",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 1,
+    "dd": 21,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-088",
+   "group": "ranh-gioi-nam",
+   "note": "đúng mùng 1 Tết (mùng 1 Tết 2023 = 22/1/2023)",
+   "input": {
+    "name": "KT-088",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 1,
+    "dd": 22,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-089",
+   "group": "ranh-gioi-nam",
+   "note": "sau Tết 1 ngày (mùng 1 Tết 2023 = 22/1/2023)",
+   "input": {
+    "name": "KT-089",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 1,
+    "dd": 23,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-090",
+   "group": "ranh-gioi-nam",
+   "note": "23:30 đêm trước mùng 1 Tết 1990: theo quy ước ngày dân sự vẫn là năm cũ",
+   "input": {
+    "name": "KT-090",
+    "gender": "nu",
+    "minute": 30,
+    "yyyy": 1990,
+    "mm": 1,
+    "dd": 26,
+    "hour": 23
+   }
+  },
+  {
+   "id": "KT-091",
+   "group": "ranh-gioi-nam",
+   "note": "Sau Tết 2023 nhưng trước Lập Xuân: Tử Vi lấy năm theo mùng 1 Tết (Quý Mão)",
+   "input": {
+    "name": "KT-091",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 2023,
+    "mm": 1,
+    "dd": 30,
+    "hour": 10
+   }
+  },
+  {
+   "id": "KT-092",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-092",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 2,
+    "dd": 3,
+    "hour": 8
+   }
+  },
+  {
+   "id": "KT-093",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-093",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 2,
+    "dd": 9,
+    "hour": 14
+   }
+  },
+  {
+   "id": "KT-094",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-094",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 2,
+    "dd": 15,
+    "hour": 14
+   }
+  },
+  {
+   "id": "KT-095",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-095",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 5,
+    "dd": 21,
+    "hour": 20
+   }
+  },
+  {
+   "id": "KT-096",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-096",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 5,
+    "dd": 27,
+    "hour": 20
+   }
+  },
+  {
+   "id": "KT-097",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-097",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 8,
+    "dd": 9,
+    "hour": 20
+   }
+  },
+  {
+   "id": "KT-098",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-098",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 8,
+    "dd": 15,
+    "hour": 2
+   }
+  },
+  {
+   "id": "KT-099",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-099",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 8,
+    "dd": 21,
+    "hour": 14
+   }
+  },
+  {
+   "id": "KT-100",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-100",
+    "gender": "nu",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 11,
+    "dd": 3,
+    "hour": 2
+   }
+  },
+  {
+   "id": "KT-101",
+   "group": "vo-chinh-dieu",
+   "note": "",
+   "input": {
+    "name": "KT-101",
+    "gender": "nam",
+    "minute": 0,
+    "yyyy": 1976,
+    "mm": 11,
+    "dd": 9,
+    "hour": 2
+   }
+  }
+ ]
+}

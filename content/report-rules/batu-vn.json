@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "id": "TRIMENH-BATU-VN",
+  "version": "1.0-draft",
+  "status": "DRAFT",
+  "ghiChu": "Bản nháp do Trí Mệnh biên soạn, CHƯA được chuyên gia duyệt. Dụng thần và hỷ thần chưa có quy tắc duyệt nên báo cáo KHÔNG xác định.",
+  "nguon": "Trí Mệnh biên soạn"
+ },
+ "thapThan": {
+  "Tỷ Kiên": "Tỷ Kiên: tự lập, coi trọng sự bình đẳng, thích tự quyết.",
+  "Kiếp Tài": "Kiếp Tài: mạnh dạn, thích chia sẻ; dễ hao tán nếu thiếu kế hoạch.",
+  "Thực Thần": "Thực Thần: ôn hòa, sáng tạo, biết hưởng thụ.",
+  "Thương Quan": "Thương Quan: thông minh, thẳng thắn, thích phá cách.",
+  "Thiên Tài": "Thiên Tài: tháo vát, linh hoạt trong chuyện tiền bạc và giao thiệp.",
+  "Chính Tài": "Chính Tài: thực tế, kiếm và giữ tiền ổn định, đáng tin.",
+  "Thất Sát": "Thất Sát: chịu áp lực tốt, quyết liệt, thích thử thách.",
+  "Chính Quan": "Chính Quan: kỷ luật, trách nhiệm, coi trọng danh dự và quy củ.",
+  "Thiên Ấn": "Thiên Ấn: học theo cách riêng, trực giác tốt, hay suy tư.",
+  "Chính Ấn": "Chính Ấn: ham học, được che chở, coi trọng đạo lý."
+ },
+ "quyTac": {
+  "tru-gio": "Trụ giờ cho thông tin về hậu vận và phần kín đáo của tính cách. Khi không biết giờ sinh, báo cáo chỉ có ba trụ và ghi rõ giới hạn này.",
+  "dung-than": "Dụng thần và hỷ thần chưa có quy tắc đã duyệt trong hệ thống nên báo cáo không xác định; chỉ nêu ngũ hành thiếu hoặc nhiều để tham khảo.",
+  "dai-van": "Đại vận Bát Tự là các giai đoạn 10 năm, đổi theo can chi; mỗi giai đoạn mang màu sắc của can chi đó.",
+  "luu-nien": "Lưu niên là can chi của từng năm; chỉ nêu xu hướng chung để tham khảo."
+ }
+}

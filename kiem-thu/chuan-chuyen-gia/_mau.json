@@ -1,0 +1,16 @@
+{
+  "id": "KT-001",
+  "nguoiXacNhan": "Họ tên chuyên gia",
+  "ngayXacNhan": "2026-12-20",
+  "nguon": "Ghi rõ lá số được lập bằng cách nào (tay / phần mềm nào, phiên bản nào / sách nào). KHÔNG dùng kết quả của trimenh.com làm nguồn.",
+  "amLich": { "ngay": 1, "thang": 1, "nhuan": false, "nam": 1990 },
+  "canChiNam": "Canh Ngọ",
+  "cuc": "Kim Tứ Cục",
+  "menhChi": "Mão",
+  "thanChi": "Sửu",
+  "thanCung": "Phu Thê",
+  "chinhTinh": { "Tý": [], "Sửu": [], "Dần": [], "Mão": [], "Thìn": [], "Tỵ": [], "Ngọ": [], "Mùi": [], "Thân": [], "Dậu": [], "Tuất": [], "Hợi": [] },
+  "tuHoaNamSinh": { "Lộc": "", "Quyền": "", "Khoa": "", "Kỵ": "" },
+  "tuan": [], "triet": [],
+  "ghiChu": ""
+}

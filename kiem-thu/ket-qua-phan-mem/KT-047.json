@@ -1,0 +1,1848 @@
+{
+ "id": "KT-047",
+ "group": "thang-nhuan",
+ "note": "Nhuận tháng 3 năm 1993, ngày 1 âm lịch",
+ "input": {
+  "name": "KT-047",
+  "gender": "nam",
+  "minute": 0,
+  "yyyy": 1993,
+  "mm": 4,
+  "dd": 22,
+  "hour": 10
+ },
+ "ketQua": {
+  "meta": {
+   "iztro": "2.6.5",
+   "ruleset": {
+    "calendar": "VN_UTC7",
+    "ruleset_id": "TRIMENH-TUVI-VN",
+    "version": "1.0-draft",
+    "school": "Vietnamese-TamHop",
+    "year_boundary": "LUNAR_NEW_YEAR",
+    "ty_hour_policy": "CIVIL_DATE",
+    "leap_month_policy": "SAME_MONTH",
+    "leap_split_keep_day": true,
+    "age_policy": "LUNAR_NOMINAL_AGE",
+    "tu_hoa_table": "VN_V1",
+    "approval_status": "PENDING"
+   },
+   "config": {
+    "fixLeap": false,
+    "thangNhuanChinhSach": "SAME_MONTH",
+    "giuNguyenNgayKhiTach": true,
+    "locale": "vi-VN",
+    "gioIndexDungDeTinh": 5
+   }
+  },
+  "input": {
+   "name": "KT-047",
+   "gender": "nam",
+   "minute": 0,
+   "yyyy": 1993,
+   "mm": 4,
+   "dd": 22,
+   "hour": 10
+  },
+  "lunar": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993,
+   "raw": "Âm lịch Việt Nam ngày 1 tháng nhuận 3 năm 1993",
+   "nguon": "lib/lunar.js (múi giờ 7)"
+  },
+  "thangSinhGoc": {
+   "thang": 3,
+   "nhuan": true
+  },
+  "thangDungDeAnSao": 3,
+  "lichIztroMacDinhTrungQuoc": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993
+  },
+  "khacLichTrungQuoc": false,
+  "canChiNam": "Quý Dậu",
+  "canChiNgay": "Quý Dậu",
+  "gioSinh": "Giờ tỵ",
+  "cuc": "Thủy Nhị Cục",
+  "menhChu": "Cự Môn",
+  "thanChu": "Thiên Đồng",
+  "menhChi": "Hợi",
+  "thanChi": "Dậu",
+  "thanCung": "Phu Thê",
+  "palaces": [
+   {
+    "name": "Điền Trạch",
+    "canChi": "Giáp Dần",
+    "chi": "Dần",
+    "isBody": false,
+    "major": [],
+    "minor": [],
+    "adjective": [
+     "Thiên Vu",
+     "Nguyệt Đức"
+    ],
+    "decadal": [
+     92,
+     101
+    ],
+    "ages": [
+     8,
+     20,
+     32,
+     44,
+     56,
+     68,
+     80,
+     92,
+     104,
+     116
+    ]
+   },
+   {
+    "name": "Quan Lộc",
+    "canChi": "Ất Mão",
+    "chi": "Mão",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Phủ",
+      "sang": "Đắc",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Thiên Khôi",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Linh Tinh",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Diêu",
+     "Thiên Hư"
+    ],
+    "decadal": [
+     82,
+     91
+    ],
+    "ages": [
+     9,
+     21,
+     33,
+     45,
+     57,
+     69,
+     81,
+     93,
+     105,
+     117
+    ]
+   },
+   {
+    "name": "Nô Bộc",
+    "canChi": "Bính Thìn",
+    "chi": "Thìn",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thái Âm",
+      "sang": "Hãm",
+      "hoaIztro": "Khoa"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Địa Kiếp",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Ân Quang",
+     "Thiên Nguyệt",
+     "Thiên Thương"
+    ],
+    "decadal": [
+     72,
+     81
+    ],
+    "ages": [
+     10,
+     22,
+     34,
+     46,
+     58,
+     70,
+     82,
+     94,
+     106,
+     118
+    ]
+   },
+   {
+    "name": "Thiên Di",
+    "canChi": "Đinh Tỵ",
+    "chi": "Tỵ",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Liêm Trinh",
+      "sang": "Hãm",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Tham Lang",
+      "sang": "Hãm",
+      "hoaIztro": "Kỵ"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Văn Xương",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thiên Việt",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Phúc",
+     "Phá Toái"
+    ],
+    "decadal": [
+     62,
+     71
+    ],
+    "ages": [
+     11,
+     23,
+     35,
+     47,
+     59,
+     71,
+     83,
+     95,
+     107,
+     119
+    ]
+   },
+   {
+    "name": "Tật Ách",
+    "canChi": "Mậu Ngọ",
+    "chi": "Ngọ",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Cự Môn",
+      "sang": "Vượng",
+      "hoaIztro": "Quyền"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Tả Phù",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Địa Không",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Hồng Loan",
+     "Hàm Trì",
+     "Tam Thai",
+     "Thiên Thọ",
+     "Thiên Quan",
+     "Thiên Đức",
+     "Thiên Sứ"
+    ],
+    "decadal": [
+     52,
+     61
+    ],
+    "ages": [
+     12,
+     24,
+     36,
+     48,
+     60,
+     72,
+     84,
+     96,
+     108,
+     120
+    ]
+   },
+   {
+    "name": "Tài Bạch",
+    "canChi": "Kỷ Mùi",
+    "chi": "Mùi",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Tướng",
+      "sang": "Đắc",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [],
+    "adjective": [
+     "Phong Cáo",
+     "Quả Tú"
+    ],
+    "decadal": [
+     42,
+     51
+    ],
+    "ages": [
+     1,
+     13,
+     25,
+     37,
+     49,
+     61,
+     73,
+     85,
+     97,
+     109
+    ]
+   },
+   {
+    "name": "Tử Nữ",
+    "canChi": "Canh Thân",
+    "chi": "Thân",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Đồng",
+      "sang": "Vượng",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thiên Lương",
+      "sang": "Hãm",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Hữu Bật",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Hỏa Tinh",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Bát Tọa",
+     "Thiên Quý",
+     "Thiên Tài"
+    ],
+    "decadal": [
+     32,
+     41
+    ],
+    "ages": [
+     2,
+     14,
+     26,
+     38,
+     50,
+     62,
+     74,
+     86,
+     98,
+     110
+    ]
+   },
+   {
+    "name": "Phu Thê",
+    "canChi": "Tân Dậu",
+    "chi": "Dậu",
+    "isBody": true,
+    "major": [
+     {
+      "ten": "Vũ Khúc",
+      "sang": "Lợi",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thất Sát",
+      "sang": "Vượng",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Văn Khúc",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Khốc"
+    ],
+    "decadal": [
+     22,
+     31
+    ],
+    "ages": [
+     3,
+     15,
+     27,
+     39,
+     51,
+     63,
+     75,
+     87,
+     99,
+     111
+    ]
+   },
+   {
+    "name": "Huynh Đệ",
+    "canChi": "Nhâm Tuất",
+    "chi": "Tuất",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thái Dương",
+      "sang": "Bất",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [],
+    "adjective": [
+     "Giải Thần",
+     "Thiên Không",
+     "Âm Sát"
+    ],
+    "decadal": [
+     12,
+     21
+    ],
+    "ages": [
+     4,
+     16,
+     28,
+     40,
+     52,
+     64,
+     76,
+     88,
+     100,
+     112
+    ]
+   },
+   {
+    "name": "Mệnh",
+    "canChi": "Quý Hợi",
+    "chi": "Hợi",
+    "isBody": false,
+    "major": [],
+    "minor": [
+     {
+      "ten": "Thiên Mã",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Đà La",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Đài Phụ",
+     "Thiên Trù",
+     "Tuần Không",
+     "Cô Thần",
+     "Phi Liêm",
+     "Thiên Hình"
+    ],
+    "decadal": [
+     2,
+     11
+    ],
+    "ages": [
+     5,
+     17,
+     29,
+     41,
+     53,
+     65,
+     77,
+     89,
+     101,
+     113
+    ]
+   },
+   {
+    "name": "Phụ Mẫu",
+    "canChi": "Giáp Tý",
+    "chi": "Tý",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Cơ",
+      "sang": "Miếu",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Lộc Tồn",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Hỷ",
+     "Triệt Lộ"
+    ],
+    "decadal": [
+     112,
+     121
+    ],
+    "ages": [
+     6,
+     18,
+     30,
+     42,
+     54,
+     66,
+     78,
+     90,
+     102,
+     114
+    ]
+   },
+   {
+    "name": "Phúc Đức",
+    "canChi": "Ất Sửu",
+    "chi": "Sửu",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Tử Vi",
+      "sang": "Miếu",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Phá Quân",
+      "sang": "Vượng",
+      "hoaIztro": "Lộc"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Kình Dương",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Long Trì",
+     "Phụng Các",
+     "Hoa Cái",
+     "Không Vong",
+     "Niên Giải"
+    ],
+    "decadal": [
+     102,
+     111
+    ],
+    "ages": [
+     7,
+     19,
+     31,
+     43,
+     55,
+     67,
+     79,
+     91,
+     103,
+     115
+    ]
+   }
+  ],
+  "tuHoaNamSinh": [
+   {
+    "loai": "Lộc",
+    "sao": "Phá Quân",
+    "cung": "Phúc Đức"
+   },
+   {
+    "loai": "Quyền",
+    "sao": "Cự Môn",
+    "cung": "Tật Ách"
+   },
+   {
+    "loai": "Khoa",
+    "sao": "Thái Âm",
+    "cung": "Nô Bộc"
+   },
+   {
+    "loai": "Kỵ",
+    "sao": "Tham Lang",
+    "cung": "Thiên Di"
+   }
+  ],
+  "tuanTriet": {
+   "iztro": {
+    "tuan": [
+     "Hợi"
+    ],
+    "triet": [
+     "Tý"
+    ]
+   },
+   "quyUocVN": {
+    "tuan": [
+     "Tuất",
+     "Hợi"
+    ],
+    "triet": [
+     "Tý",
+     "Sửu"
+    ]
+   },
+   "doiTuongAnNgu": {
+    "tuan": {
+     "kieu": "an-ngu-hai-cung-lien-ke",
+     "cung": [
+      "Tuất",
+      "Hợi"
+     ]
+    },
+    "triet": {
+     "kieu": "an-ngu-hai-cung-lien-ke",
+     "cung": [
+      "Tý",
+      "Sửu"
+     ]
+    }
+   }
+  },
+  "daiVan": [
+   {
+    "tuoi": [
+     2,
+     11
+    ],
+    "cung": "Mệnh",
+    "canChi": "Quý Hợi"
+   },
+   {
+    "tuoi": [
+     12,
+     21
+    ],
+    "cung": "Huynh Đệ",
+    "canChi": "Nhâm Tuất"
+   },
+   {
+    "tuoi": [
+     22,
+     31
+    ],
+    "cung": "Phu Thê",
+    "canChi": "Tân Dậu"
+   },
+   {
+    "tuoi": [
+     32,
+     41
+    ],
+    "cung": "Tử Nữ",
+    "canChi": "Canh Thân"
+   },
+   {
+    "tuoi": [
+     42,
+     51
+    ],
+    "cung": "Tài Bạch",
+    "canChi": "Kỷ Mùi"
+   },
+   {
+    "tuoi": [
+     52,
+     61
+    ],
+    "cung": "Tật Ách",
+    "canChi": "Mậu Ngọ"
+   },
+   {
+    "tuoi": [
+     62,
+     71
+    ],
+    "cung": "Thiên Di",
+    "canChi": "Đinh Tỵ"
+   },
+   {
+    "tuoi": [
+     72,
+     81
+    ],
+    "cung": "Nô Bộc",
+    "canChi": "Bính Thìn"
+   },
+   {
+    "tuoi": [
+     82,
+     91
+    ],
+    "cung": "Quan Lộc",
+    "canChi": "Ất Mão"
+   },
+   {
+    "tuoi": [
+     92,
+     101
+    ],
+    "cung": "Điền Trạch",
+    "canChi": "Giáp Dần"
+   },
+   {
+    "tuoi": [
+     102,
+     111
+    ],
+    "cung": "Phúc Đức",
+    "canChi": "Ất Sửu"
+   },
+   {
+    "tuoi": [
+     112,
+     121
+    ],
+    "cung": "Phụ Mẫu",
+    "canChi": "Giáp Tý"
+   }
+  ],
+  "luuNien": [
+   {
+    "nam": 2025,
+    "canChi": "Ất Tỵ",
+    "menhLuuTaiCung": "Thiên Di",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Lương"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Tử Vi"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Thái Âm"
+     }
+    ],
+    "tuoiMu": 33
+   },
+   {
+    "nam": 2026,
+    "canChi": "Bính Ngọ",
+    "menhLuuTaiCung": "Tật Ách",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thiên Đồng"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Văn Xương"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Liêm Trinh"
+     }
+    ],
+    "tuoiMu": 34
+   },
+   {
+    "nam": 2027,
+    "canChi": "Đinh Mùi",
+    "menhLuuTaiCung": "Tài Bạch",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thái Âm"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Đồng"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Cự Môn"
+     }
+    ],
+    "tuoiMu": 35
+   },
+   {
+    "nam": 2028,
+    "canChi": "Mậu Thân",
+    "menhLuuTaiCung": "Tử Nữ",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Tham Lang"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thái Âm"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Hữu Bật"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Thiên Cơ"
+     }
+    ],
+    "tuoiMu": 36
+   }
+  ]
+ },
+ "bienThe_fixLeap_true": {
+  "meta": {
+   "iztro": "2.6.5",
+   "ruleset": {
+    "calendar": "VN_UTC7",
+    "ruleset_id": "TRIMENH-TUVI-VN",
+    "version": "1.0-draft",
+    "school": "Vietnamese-TamHop",
+    "year_boundary": "LUNAR_NEW_YEAR",
+    "ty_hour_policy": "CIVIL_DATE",
+    "leap_month_policy": "SPLIT_AT_15",
+    "leap_split_keep_day": true,
+    "age_policy": "LUNAR_NOMINAL_AGE",
+    "tu_hoa_table": "VN_V1",
+    "approval_status": "PENDING"
+   },
+   "config": {
+    "fixLeap": true,
+    "thangNhuanChinhSach": "SPLIT_AT_15",
+    "giuNguyenNgayKhiTach": true,
+    "locale": "vi-VN",
+    "gioIndexDungDeTinh": 5
+   }
+  },
+  "input": {
+   "name": "KT-047",
+   "gender": "nam",
+   "minute": 0,
+   "yyyy": 1993,
+   "mm": 4,
+   "dd": 22,
+   "hour": 10
+  },
+  "lunar": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993,
+   "raw": "Âm lịch Việt Nam ngày 1 tháng nhuận 3 năm 1993",
+   "nguon": "lib/lunar.js (múi giờ 7)"
+  },
+  "thangSinhGoc": {
+   "thang": 3,
+   "nhuan": true
+  },
+  "thangDungDeAnSao": 3,
+  "lichIztroMacDinhTrungQuoc": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993
+  },
+  "khacLichTrungQuoc": false,
+  "canChiNam": "Quý Dậu",
+  "canChiNgay": "Quý Dậu",
+  "gioSinh": "Giờ tỵ",
+  "cuc": "Thủy Nhị Cục",
+  "menhChu": "Cự Môn",
+  "thanChu": "Thiên Đồng",
+  "menhChi": "Hợi",
+  "thanChi": "Dậu",
+  "thanCung": "Phu Thê",
+  "palaces": [
+   {
+    "name": "Điền Trạch",
+    "canChi": "Giáp Dần",
+    "chi": "Dần",
+    "isBody": false,
+    "major": [],
+    "minor": [],
+    "adjective": [
+     "Thiên Vu",
+     "Nguyệt Đức"
+    ],
+    "decadal": [
+     92,
+     101
+    ],
+    "ages": [
+     8,
+     20,
+     32,
+     44,
+     56,
+     68,
+     80,
+     92,
+     104,
+     116
+    ]
+   },
+   {
+    "name": "Quan Lộc",
+    "canChi": "Ất Mão",
+    "chi": "Mão",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Phủ",
+      "sang": "Đắc",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Thiên Khôi",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Linh Tinh",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Diêu",
+     "Thiên Hư"
+    ],
+    "decadal": [
+     82,
+     91
+    ],
+    "ages": [
+     9,
+     21,
+     33,
+     45,
+     57,
+     69,
+     81,
+     93,
+     105,
+     117
+    ]
+   },
+   {
+    "name": "Nô Bộc",
+    "canChi": "Bính Thìn",
+    "chi": "Thìn",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thái Âm",
+      "sang": "Hãm",
+      "hoaIztro": "Khoa"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Địa Kiếp",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Ân Quang",
+     "Thiên Nguyệt",
+     "Thiên Thương"
+    ],
+    "decadal": [
+     72,
+     81
+    ],
+    "ages": [
+     10,
+     22,
+     34,
+     46,
+     58,
+     70,
+     82,
+     94,
+     106,
+     118
+    ]
+   },
+   {
+    "name": "Thiên Di",
+    "canChi": "Đinh Tỵ",
+    "chi": "Tỵ",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Liêm Trinh",
+      "sang": "Hãm",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Tham Lang",
+      "sang": "Hãm",
+      "hoaIztro": "Kỵ"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Văn Xương",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thiên Việt",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Phúc",
+     "Phá Toái"
+    ],
+    "decadal": [
+     62,
+     71
+    ],
+    "ages": [
+     11,
+     23,
+     35,
+     47,
+     59,
+     71,
+     83,
+     95,
+     107,
+     119
+    ]
+   },
+   {
+    "name": "Tật Ách",
+    "canChi": "Mậu Ngọ",
+    "chi": "Ngọ",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Cự Môn",
+      "sang": "Vượng",
+      "hoaIztro": "Quyền"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Tả Phù",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Địa Không",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Hồng Loan",
+     "Hàm Trì",
+     "Tam Thai",
+     "Thiên Thọ",
+     "Thiên Quan",
+     "Thiên Đức",
+     "Thiên Sứ"
+    ],
+    "decadal": [
+     52,
+     61
+    ],
+    "ages": [
+     12,
+     24,
+     36,
+     48,
+     60,
+     72,
+     84,
+     96,
+     108,
+     120
+    ]
+   },
+   {
+    "name": "Tài Bạch",
+    "canChi": "Kỷ Mùi",
+    "chi": "Mùi",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Tướng",
+      "sang": "Đắc",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [],
+    "adjective": [
+     "Phong Cáo",
+     "Quả Tú"
+    ],
+    "decadal": [
+     42,
+     51
+    ],
+    "ages": [
+     1,
+     13,
+     25,
+     37,
+     49,
+     61,
+     73,
+     85,
+     97,
+     109
+    ]
+   },
+   {
+    "name": "Tử Nữ",
+    "canChi": "Canh Thân",
+    "chi": "Thân",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Đồng",
+      "sang": "Vượng",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thiên Lương",
+      "sang": "Hãm",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Hữu Bật",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Hỏa Tinh",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Bát Tọa",
+     "Thiên Quý",
+     "Thiên Tài"
+    ],
+    "decadal": [
+     32,
+     41
+    ],
+    "ages": [
+     2,
+     14,
+     26,
+     38,
+     50,
+     62,
+     74,
+     86,
+     98,
+     110
+    ]
+   },
+   {
+    "name": "Phu Thê",
+    "canChi": "Tân Dậu",
+    "chi": "Dậu",
+    "isBody": true,
+    "major": [
+     {
+      "ten": "Vũ Khúc",
+      "sang": "Lợi",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Thất Sát",
+      "sang": "Vượng",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Văn Khúc",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Khốc"
+    ],
+    "decadal": [
+     22,
+     31
+    ],
+    "ages": [
+     3,
+     15,
+     27,
+     39,
+     51,
+     63,
+     75,
+     87,
+     99,
+     111
+    ]
+   },
+   {
+    "name": "Huynh Đệ",
+    "canChi": "Nhâm Tuất",
+    "chi": "Tuất",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thái Dương",
+      "sang": "Bất",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [],
+    "adjective": [
+     "Giải Thần",
+     "Thiên Không",
+     "Âm Sát"
+    ],
+    "decadal": [
+     12,
+     21
+    ],
+    "ages": [
+     4,
+     16,
+     28,
+     40,
+     52,
+     64,
+     76,
+     88,
+     100,
+     112
+    ]
+   },
+   {
+    "name": "Mệnh",
+    "canChi": "Quý Hợi",
+    "chi": "Hợi",
+    "isBody": false,
+    "major": [],
+    "minor": [
+     {
+      "ten": "Thiên Mã",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Đà La",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Đài Phụ",
+     "Thiên Trù",
+     "Tuần Không",
+     "Cô Thần",
+     "Phi Liêm",
+     "Thiên Hình"
+    ],
+    "decadal": [
+     2,
+     11
+    ],
+    "ages": [
+     5,
+     17,
+     29,
+     41,
+     53,
+     65,
+     77,
+     89,
+     101,
+     113
+    ]
+   },
+   {
+    "name": "Phụ Mẫu",
+    "canChi": "Giáp Tý",
+    "chi": "Tý",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Thiên Cơ",
+      "sang": "Miếu",
+      "hoaIztro": null
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Lộc Tồn",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Thiên Hỷ",
+     "Triệt Lộ"
+    ],
+    "decadal": [
+     112,
+     121
+    ],
+    "ages": [
+     6,
+     18,
+     30,
+     42,
+     54,
+     66,
+     78,
+     90,
+     102,
+     114
+    ]
+   },
+   {
+    "name": "Phúc Đức",
+    "canChi": "Ất Sửu",
+    "chi": "Sửu",
+    "isBody": false,
+    "major": [
+     {
+      "ten": "Tử Vi",
+      "sang": "Miếu",
+      "hoaIztro": null
+     },
+     {
+      "ten": "Phá Quân",
+      "sang": "Vượng",
+      "hoaIztro": "Lộc"
+     }
+    ],
+    "minor": [
+     {
+      "ten": "Kình Dương",
+      "hoaIztro": null
+     }
+    ],
+    "adjective": [
+     "Long Trì",
+     "Phụng Các",
+     "Hoa Cái",
+     "Không Vong",
+     "Niên Giải"
+    ],
+    "decadal": [
+     102,
+     111
+    ],
+    "ages": [
+     7,
+     19,
+     31,
+     43,
+     55,
+     67,
+     79,
+     91,
+     103,
+     115
+    ]
+   }
+  ],
+  "tuHoaNamSinh": [
+   {
+    "loai": "Lộc",
+    "sao": "Phá Quân",
+    "cung": "Phúc Đức"
+   },
+   {
+    "loai": "Quyền",
+    "sao": "Cự Môn",
+    "cung": "Tật Ách"
+   },
+   {
+    "loai": "Khoa",
+    "sao": "Thái Âm",
+    "cung": "Nô Bộc"
+   },
+   {
+    "loai": "Kỵ",
+    "sao": "Tham Lang",
+    "cung": "Thiên Di"
+   }
+  ],
+  "tuanTriet": {
+   "iztro": {
+    "tuan": [
+     "Hợi"
+    ],
+    "triet": [
+     "Tý"
+    ]
+   },
+   "quyUocVN": {
+    "tuan": [
+     "Tuất",
+     "Hợi"
+    ],
+    "triet": [
+     "Tý",
+     "Sửu"
+    ]
+   },
+   "doiTuongAnNgu": {
+    "tuan": {
+     "kieu": "an-ngu-hai-cung-lien-ke",
+     "cung": [
+      "Tuất",
+      "Hợi"
+     ]
+    },
+    "triet": {
+     "kieu": "an-ngu-hai-cung-lien-ke",
+     "cung": [
+      "Tý",
+      "Sửu"
+     ]
+    }
+   }
+  },
+  "daiVan": [
+   {
+    "tuoi": [
+     2,
+     11
+    ],
+    "cung": "Mệnh",
+    "canChi": "Quý Hợi"
+   },
+   {
+    "tuoi": [
+     12,
+     21
+    ],
+    "cung": "Huynh Đệ",
+    "canChi": "Nhâm Tuất"
+   },
+   {
+    "tuoi": [
+     22,
+     31
+    ],
+    "cung": "Phu Thê",
+    "canChi": "Tân Dậu"
+   },
+   {
+    "tuoi": [
+     32,
+     41
+    ],
+    "cung": "Tử Nữ",
+    "canChi": "Canh Thân"
+   },
+   {
+    "tuoi": [
+     42,
+     51
+    ],
+    "cung": "Tài Bạch",
+    "canChi": "Kỷ Mùi"
+   },
+   {
+    "tuoi": [
+     52,
+     61
+    ],
+    "cung": "Tật Ách",
+    "canChi": "Mậu Ngọ"
+   },
+   {
+    "tuoi": [
+     62,
+     71
+    ],
+    "cung": "Thiên Di",
+    "canChi": "Đinh Tỵ"
+   },
+   {
+    "tuoi": [
+     72,
+     81
+    ],
+    "cung": "Nô Bộc",
+    "canChi": "Bính Thìn"
+   },
+   {
+    "tuoi": [
+     82,
+     91
+    ],
+    "cung": "Quan Lộc",
+    "canChi": "Ất Mão"
+   },
+   {
+    "tuoi": [
+     92,
+     101
+    ],
+    "cung": "Điền Trạch",
+    "canChi": "Giáp Dần"
+   },
+   {
+    "tuoi": [
+     102,
+     111
+    ],
+    "cung": "Phúc Đức",
+    "canChi": "Ất Sửu"
+   },
+   {
+    "tuoi": [
+     112,
+     121
+    ],
+    "cung": "Phụ Mẫu",
+    "canChi": "Giáp Tý"
+   }
+  ],
+  "luuNien": [
+   {
+    "nam": 2025,
+    "canChi": "Ất Tỵ",
+    "menhLuuTaiCung": "Thiên Di",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Lương"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Tử Vi"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Thái Âm"
+     }
+    ],
+    "tuoiMu": 33
+   },
+   {
+    "nam": 2026,
+    "canChi": "Bính Ngọ",
+    "menhLuuTaiCung": "Tật Ách",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thiên Đồng"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Văn Xương"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Liêm Trinh"
+     }
+    ],
+    "tuoiMu": 34
+   },
+   {
+    "nam": 2027,
+    "canChi": "Đinh Mùi",
+    "menhLuuTaiCung": "Tài Bạch",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Thái Âm"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thiên Đồng"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Thiên Cơ"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Cự Môn"
+     }
+    ],
+    "tuoiMu": 35
+   },
+   {
+    "nam": 2028,
+    "canChi": "Mậu Thân",
+    "menhLuuTaiCung": "Tử Nữ",
+    "tuHoaLuu": [
+     {
+      "loai": "Lộc",
+      "sao": "Tham Lang"
+     },
+     {
+      "loai": "Quyền",
+      "sao": "Thái Âm"
+     },
+     {
+      "loai": "Khoa",
+      "sao": "Hữu Bật"
+     },
+     {
+      "loai": "Kỵ",
+      "sao": "Thiên Cơ"
+     }
+    ],
+    "tuoiMu": 36
+   }
+  ],
+  "tuKiemTra": [
+   {
+    "truong": "chinhTinh.Tử Vi",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Cơ",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thái Dương",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Vũ Khúc",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Đồng",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Liêm Trinh",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Phủ",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thái Âm",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Tham Lang",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Cự Môn",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Tướng",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Lương",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thất Sát",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Phá Quân",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "anMenh",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "anThan",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "locTon",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "kinhDuong",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "daLa",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "thienMa",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "thanCuHopLe",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "tuHoaNamSinh",
+    "trangThai": "PASS"
+   }
+  ]
+ },
+ "fixLeapKhacNhau": false,
+ "doiChieuLich": {
+  "dungDeLapLaSo_lichVN": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993
+  },
+  "lib_lunar_js_cuaSite": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993
+  },
+  "iztroMacDinh_lichTrungQuoc": {
+   "day": 1,
+   "month": 3,
+   "leap": true,
+   "year": 1993
+  },
+  "khop": true,
+  "khacLichTrungQuoc": false
+ },
+ "tuKiemTra": {
+  "luuY": "Phần mềm tự đối chiếu với công thức dự thảo. KHÔNG phải căn cứ nghiệm thu; chuẩn nghiệm thu nằm ở kiem-thu/chuan-chuyen-gia/",
+  "ketQua": [
+   {
+    "truong": "chinhTinh.Tử Vi",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Cơ",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thái Dương",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Vũ Khúc",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Đồng",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Liêm Trinh",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Phủ",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thái Âm",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Tham Lang",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Cự Môn",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Tướng",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thiên Lương",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Thất Sát",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "chinhTinh.Phá Quân",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "anMenh",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "anThan",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "locTon",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "kinhDuong",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "daLa",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "thienMa",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "thanCuHopLe",
+    "trangThai": "PASS"
+   },
+   {
+    "truong": "tuHoaNamSinh",
+    "trangThai": "PASS"
+   }
+  ]
+ }
+}

@@ -209,7 +209,7 @@ export default function Admin() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-6">
           <h1 className="text-2xl font-bold">Quản trị TriMenh</h1>
-          {st.loggedIn && <button onClick={logout} className={btn2}>Đăng xuất</button>}
+          {st.loggedIn && <div className="flex gap-2"><a href="/admin/bao-cao" className={btn2}>Báo cáo chuyên sâu</a><button onClick={logout} className={btn2}>Đăng xuất</button></div>}
         </div>
 
         {!st.loggedIn && (

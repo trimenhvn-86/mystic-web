@@ -6,10 +6,10 @@ import { useRouter } from 'next/router';
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-  // Lưu mã giới thiệu đại lý 60 ngày (người bấm liên kết sau cùng được tính)
+  // Lưu mã giới thiệu đại lý 30 ngày (người bấm liên kết sau cùng được tính)
   useEffect(() => {
     const ref = router.query && router.query.ref;
-    if (typeof ref === 'string' && /^[A-Za-z0-9]{4,12}$/.test(ref)) document.cookie = `tm_ref=${ref.toUpperCase()}; Path=/; Max-Age=${60 * 86400}; SameSite=Lax`;
+    if (typeof ref === 'string' && /^[A-Za-z0-9]{4,12}$/.test(ref)) document.cookie = `tm_ref=${ref.toUpperCase()}; Path=/; Max-Age=${30 * 86400}; SameSite=Lax`;
   }, [router.query]);
   let canonicalPath = router.asPath.split('?')[0].split('#')[0];
   // Trang chủ: lúc build Next.js thấy đường dẫn là "/index" => phải ép về "/"

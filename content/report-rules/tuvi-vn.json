@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "id": "TRIMENH-TUVI-VN",
+  "version": "1.0-draft",
+  "status": "DRAFT",
+  "ghiChu": "Bản nháp do Trí Mệnh biên soạn, CHƯA được chuyên gia duyệt. Mỗi ý là một rule có mã. Chuyên gia sửa trực tiếp nội dung, giữ nguyên mã.",
+  "nguon": "Trí Mệnh biên soạn, tham khảo cách diễn đạt phổ biến của Tử Vi Đẩu Số Việt Nam"
+ },
+ "cung": {
+  "Mệnh": "Cung Mệnh nói về bản chất, cách bạn nhìn đời và cách bạn thể hiện mình với người khác.",
+  "Phụ Mẫu": "Cung Phụ Mẫu nói về quan hệ với cha mẹ, người lớn tuổi và những người che chở, hướng dẫn mình.",
+  "Phúc Đức": "Cung Phúc Đức nói về đời sống tinh thần, nếp nghĩ, cách bạn tìm sự thư thái và nền nếp của dòng họ.",
+  "Điền Trạch": "Cung Điền Trạch nói về nhà cửa, nơi ở, tài sản gắn với đất đai và cảm giác ổn định.",
+  "Quan Lộc": "Cung Quan Lộc nói về công việc, sự nghiệp, cách bạn làm việc và vị trí bạn muốn đạt tới.",
+  "Nô Bộc": "Cung Nô Bộc nói về bạn bè, đồng nghiệp, người cộng tác và những người dưới quyền.",
+  "Thiên Di": "Cung Thiên Di nói về môi trường bên ngoài, việc đi lại và cách người khác nhìn nhận bạn khi bạn ra ngoài xã hội.",
+  "Tật Ách": "Cung Tật Ách theo truyền thống nói về thể chất và những điều dễ gây mệt mỏi. Trong báo cáo này chỉ dùng để gợi ý nếp sinh hoạt, không phải nhận định về sức khỏe hay bệnh tật.",
+  "Tài Bạch": "Cung Tài Bạch nói về cách bạn kiếm tiền, giữ tiền và tiêu tiền.",
+  "Tử Nữ": "Cung Tử Nữ nói về con cái, học trò, người bạn dìu dắt và khả năng sáng tạo.",
+  "Phu Thê": "Cung Phu Thê nói về hôn nhân, tình cảm đôi lứa và kiểu người bạn dễ hợp.",
+  "Huynh Đệ": "Cung Huynh Đệ nói về anh chị em, bạn thân và sự hỗ trợ ngang hàng."
+ },
+ "saoSang": {
+  "Miếu": "Sao ở vị trí rất thuận (miếu), đặc tính của sao dễ thể hiện rõ và phát huy.",
+  "Vượng": "Sao ở vị trí thuận (vượng), đặc tính của sao thể hiện khá rõ.",
+  "Đắc": "Sao ở vị trí tương đối thuận (đắc), phát huy được nếu có sự chuẩn bị.",
+  "Bình": "Sao ở vị trí trung bình (bình), kết quả phụ thuộc nhiều vào các sao đi cùng.",
+  "Hãm": "Sao ở vị trí kém thuận (hãm), đặc tính của sao khó phát huy hơn, cần bù bằng nỗ lực và sự chuẩn bị."
+ },
+ "phuTinh": {
+  "Tả Phù": "Tả Phù: tượng trưng cho người giúp đỡ, sự hỗ trợ ngang hàng.",
+  "Hữu Bật": "Hữu Bật: tượng trưng cho người giúp đỡ, sự nâng đỡ kín đáo.",
+  "Văn Xương": "Văn Xương: thiên về học hành, chữ nghĩa, sự chỉn chu.",
+  "Văn Khúc": "Văn Khúc: thiên về năng khiếu, nghệ thuật, khả năng diễn đạt.",
+  "Thiên Khôi": "Thiên Khôi: tượng trưng cho quý nhân, cơ hội được người có kinh nghiệm nâng đỡ.",
+  "Thiên Việt": "Thiên Việt: tượng trưng cho quý nhân, sự giúp đỡ vào lúc cần.",
+  "Lộc Tồn": "Lộc Tồn: thiên về sự ổn định, biết giữ gìn của cải, đôi khi quá thận trọng.",
+  "Thiên Mã": "Thiên Mã: thiên về di chuyển, thay đổi, tính năng động.",
+  "Kình Dương": "Kình Dương: thiên về sự mạnh mẽ, quyết liệt; cần kiểm soát sự nóng vội.",
+  "Đà La": "Đà La: thiên về kiên trì, bền bỉ nhưng dễ chần chừ hoặc vướng mắc.",
+  "Hỏa Tinh": "Hỏa Tinh: thiên về sự nhanh, nóng, dễ bốc đồng; cần giữ bình tĩnh.",
+  "Linh Tinh": "Linh Tinh: thiên về sự nhạy bén, nóng nảy thoáng qua; cần tránh quyết định vội.",
+  "Địa Không": "Địa Không: thiên về cách nghĩ khác người, nhiều biến động; nên thực tế hóa ý tưởng.",
+  "Địa Kiếp": "Địa Kiếp: thiên về thay đổi bất ngờ, cần chuẩn bị phương án dự phòng."
+ },
+ "tuHoa": {
+  "Lộc": "Hóa Lộc: thuận lợi, cơ hội, sức hút.",
+  "Quyền": "Hóa Quyền: chủ động, nắm quyền, quyết đoán.",
+  "Khoa": "Hóa Khoa: danh tiếng, học vấn, sự hanh thông nhẹ nhàng.",
+  "Kỵ": "Hóa Kỵ: điều dễ vướng bận hoặc lo nghĩ; nên cẩn trọng và chuẩn bị."
+ },
+ "cuc": {
+  "Thủy Nhị Cục": "Thủy Nhị Cục: đại vận đầu tiên bắt đầu từ 2 tuổi.",
+  "Mộc Tam Cục": "Mộc Tam Cục: đại vận đầu tiên bắt đầu từ 3 tuổi.",
+  "Kim Tứ Cục": "Kim Tứ Cục: đại vận đầu tiên bắt đầu từ 4 tuổi.",
+  "Thổ Ngũ Cục": "Thổ Ngũ Cục: đại vận đầu tiên bắt đầu từ 5 tuổi.",
+  "Hỏa Lục Cục": "Hỏa Lục Cục: đại vận đầu tiên bắt đầu từ 6 tuổi."
+ },
+ "quyTac": {
+  "vo-chinh-dieu": "Cung không có chính tinh gọi là vô chính diệu. Khi đó xem thêm cung đối diện, các cung tam hợp và phụ tinh; không coi chính tinh đối cung là chính tinh của cung này.",
+  "dai-van": "Đại vận là giai đoạn 10 năm; mỗi đại vận đặt tại một cung và nhận màu sắc từ cung đó cùng các sao trong cung.",
+  "luu-nien": "Lưu niên cho thấy năm đang xét rơi vào cung nào và Tứ Hóa của năm đó; chỉ là xu hướng tham khảo trong năm."
+ }
+}

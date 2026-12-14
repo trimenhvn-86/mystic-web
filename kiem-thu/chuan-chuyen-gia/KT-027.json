@@ -1,0 +1,70 @@
+{
+ "id": "KT-027",
+ "nguoiXacNhan": "",
+ "ngayXacNhan": "",
+ "nguon": "AI tính độc lập: Swiss Ephemeris/Moshier + TRIMENH-TUVI-VN v1.0 dự thảo",
+ "amLich": {
+  "ngay": 17,
+  "thang": 6,
+  "nhuan": false,
+  "nam": 1985
+ },
+ "canChiNam": "Ất Sửu",
+ "cuc": "Thủy Nhị Cục",
+ "menhChi": "Thân",
+ "thanChi": "Ngọ",
+ "thanCung": "Phu Thê",
+ "chinhTinh": {
+  "Tý": [
+   "Thiên Lương"
+  ],
+  "Sửu": [
+   "Liêm Trinh",
+   "Thất Sát"
+  ],
+  "Dần": [],
+  "Mão": [],
+  "Thìn": [
+   "Thiên Đồng"
+  ],
+  "Tỵ": [
+   "Vũ Khúc",
+   "Phá Quân"
+  ],
+  "Ngọ": [
+   "Thái Dương"
+  ],
+  "Mùi": [
+   "Thiên Phủ"
+  ],
+  "Thân": [
+   "Thiên Cơ",
+   "Thái Âm"
+  ],
+  "Dậu": [
+   "Tử Vi",
+   "Tham Lang"
+  ],
+  "Tuất": [
+   "Cự Môn"
+  ],
+  "Hợi": [
+   "Thiên Tướng"
+  ]
+ },
+ "tuHoaNamSinh": {
+  "Lộc": "Thiên Cơ",
+  "Quyền": "Thiên Lương",
+  "Khoa": "Tử Vi",
+  "Kỵ": "Thái Âm"
+ },
+ "tuan": [
+  "Tuất",
+  "Hợi"
+ ],
+ "triet": [
+  "Ngọ",
+  "Mùi"
+ ],
+ "ghiChu": "Dự thảo; chưa chuyên gia duyệt. Giờ Tý theo ngày dân sự."
+}

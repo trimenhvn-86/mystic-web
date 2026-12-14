@@ -1,0 +1,70 @@
+{
+ "id": "KT-064",
+ "nguoiXacNhan": "",
+ "ngayXacNhan": "",
+ "nguon": "AI tính độc lập: Swiss Ephemeris/Moshier + TRIMENH-TUVI-VN v1.0 dự thảo",
+ "amLich": {
+  "ngay": 15,
+  "thang": 4,
+  "nhuan": true,
+  "nam": 2020
+ },
+ "canChiNam": "Canh Tý",
+ "cuc": "Hỏa Lục Cục",
+ "menhChi": "Tý",
+ "thanChi": "Tuất",
+ "thanCung": "Phu Thê",
+ "chinhTinh": {
+  "Tý": [
+   "Thiên Cơ"
+  ],
+  "Sửu": [
+   "Tử Vi",
+   "Phá Quân"
+  ],
+  "Dần": [],
+  "Mão": [
+   "Thiên Phủ"
+  ],
+  "Thìn": [
+   "Thái Âm"
+  ],
+  "Tỵ": [
+   "Liêm Trinh",
+   "Tham Lang"
+  ],
+  "Ngọ": [
+   "Cự Môn"
+  ],
+  "Mùi": [
+   "Thiên Tướng"
+  ],
+  "Thân": [
+   "Thiên Đồng",
+   "Thiên Lương"
+  ],
+  "Dậu": [
+   "Vũ Khúc",
+   "Thất Sát"
+  ],
+  "Tuất": [
+   "Thái Dương"
+  ],
+  "Hợi": []
+ },
+ "tuHoaNamSinh": {
+  "Lộc": "Thái Dương",
+  "Quyền": "Vũ Khúc",
+  "Khoa": "Thái Âm",
+  "Kỵ": "Thiên Đồng"
+ },
+ "tuan": [
+  "Thìn",
+  "Tỵ"
+ ],
+ "triet": [
+  "Ngọ",
+  "Mùi"
+ ],
+ "ghiChu": "Dự thảo; chưa chuyên gia duyệt. Giờ Tý theo ngày dân sự. Tháng nhuận 4 (dài 29 ngày); an theo tháng 4, kể cả ngày 16 trở đi."
+}

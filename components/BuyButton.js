@@ -12,7 +12,8 @@ export default function BuyButton({ item, me, label = 'Mua gói này', cls = 'bt
   const [busy, setBusy] = useState(false);
 
   if (me === undefined) return <button className={`${cls} px-5 py-3 w-full opacity-60`} disabled>Đang tải…</button>;
-  if (!me.salesOpen) return <button className="btn-line px-5 py-3 w-full opacity-70 cursor-not-allowed" disabled>Sắp mở bán</button>;
+  const testBuy = !!(me.user && me.reportTester && /_PRO$/.test(item));
+  if (!me.salesOpen && !testBuy) return <button className="btn-line px-5 py-3 w-full opacity-70 cursor-not-allowed" disabled>Sắp mở bán</button>;
   if (!me.user) return <Link href={`/dang-ky-tai-khoan?next=${encodeURIComponent(router.asPath)}`} className={`${cls} px-5 py-3 w-full text-center inline-block`}>Đăng ký để mua</Link>;
 
   async function buy() {
@@ -25,6 +26,7 @@ export default function BuyButton({ item, me, label = 'Mua gói này', cls = 'bt
   if (order) {
     return (
       <div className="mystic-card p-4 text-sm text-left" role="status">
+        {order.test && <p className="text-xs font-semibold text-lich mb-1">ĐƠN THỬ: không cần chuyển khoản, nhờ admin xác nhận đã thanh toán.</p>}
         <p className="font-semibold text-parchment mb-2">Đơn {order.id}: {fmtVnd(order.amount)}</p>
         {bank && bank.account ? (
           <ul className="space-y-1 text-moon">

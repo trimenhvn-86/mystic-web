@@ -1,0 +1,70 @@
+{
+ "id": "KT-053",
+ "nguoiXacNhan": "",
+ "ngayXacNhan": "",
+ "nguon": "AI tính độc lập: Swiss Ephemeris/Moshier + TRIMENH-TUVI-VN v1.0 dự thảo",
+ "amLich": {
+  "ngay": 16,
+  "thang": 4,
+  "nhuan": true,
+  "nam": 2001
+ },
+ "canChiNam": "Tân Tỵ",
+ "cuc": "Thổ Ngũ Cục",
+ "menhChi": "Tý",
+ "thanChi": "Tuất",
+ "thanCung": "Phu Thê",
+ "chinhTinh": {
+  "Tý": [
+   "Thiên Lương"
+  ],
+  "Sửu": [
+   "Liêm Trinh",
+   "Thất Sát"
+  ],
+  "Dần": [],
+  "Mão": [],
+  "Thìn": [
+   "Thiên Đồng"
+  ],
+  "Tỵ": [
+   "Vũ Khúc",
+   "Phá Quân"
+  ],
+  "Ngọ": [
+   "Thái Dương"
+  ],
+  "Mùi": [
+   "Thiên Phủ"
+  ],
+  "Thân": [
+   "Thiên Cơ",
+   "Thái Âm"
+  ],
+  "Dậu": [
+   "Tử Vi",
+   "Tham Lang"
+  ],
+  "Tuất": [
+   "Cự Môn"
+  ],
+  "Hợi": [
+   "Thiên Tướng"
+  ]
+ },
+ "tuHoaNamSinh": {
+  "Lộc": "Cự Môn",
+  "Quyền": "Thái Dương",
+  "Khoa": "Văn Khúc",
+  "Kỵ": "Văn Xương"
+ },
+ "tuan": [
+  "Thân",
+  "Dậu"
+ ],
+ "triet": [
+  "Thìn",
+  "Tỵ"
+ ],
+ "ghiChu": "Dự thảo; chưa chuyên gia duyệt. Giờ Tý theo ngày dân sự. Tháng nhuận 4 (dài 29 ngày); an theo tháng 4, kể cả ngày 16 trở đi."
+}

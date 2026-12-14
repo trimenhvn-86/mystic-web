@@ -8,7 +8,7 @@ import Footer from '../components/Footer';
 import Breadcrumb from '../components/Breadcrumb';
 import BuyButton from '../components/BuyButton';
 import useMe from '../components/useMe';
-import { AGENT, PACK20, RENEW_RATE, RENEW_MONTHS, REFUND_DAYS, MIN_PAYOUT, REF_DAYS, fmtVnd } from '../lib/plans';
+import { AGENT, PACK20, REPORT_SKUS, REPORT_TIERS, REPORT_RATE_BASE, RENEW_RATE, RENEW_MONTHS, REFUND_DAYS, MIN_PAYOUT, REF_DAYS, fmtVnd } from '../lib/plans';
 
 export default function DaiLy() {
   const [me, reload] = useMe();
@@ -56,6 +56,18 @@ export default function DaiLy() {
           <h2 className="font-display font-bold text-parchment mb-1">{PACK20.name}</h2>
           <p className="text-moon mb-1">{fmtVnd(PACK20.price)} cho {PACK20.credits} lượt xuất báo cáo, tức {fmtVnd(PACK20.price / PACK20.credits)} mỗi lượt. Phù hợp khi bạn tặng báo cáo cho khách. Lượt này cộng thêm vào hạn mức tháng và không mất khi hết tháng.</p>
           <div className="max-w-xs mt-4">{isAgent ? <BuyButton item="pack20" me={me} label="Mua gói 20 lượt" cls="btn-line" /> : <p className="text-sm text-moon">Đăng ký cộng tác viên trước để mua gói này.</p>}</div>
+        </section>
+
+        <section className="mt-10 mystic-card p-6">
+          <h2 className="font-display font-bold text-parchment mb-1">Hoa hồng báo cáo chuyên sâu (sắp áp dụng)</h2>
+          <p className="text-moon mb-4">Khi báo cáo chuyên sâu mở bán, đại lý nhận {Math.round(REPORT_RATE_BASE * 100)}% trên giá bán mỗi đơn, cộng thưởng theo doanh thu thực thu trong tháng. Mức cụ thể có thể điều chỉnh trước khi áp dụng.</p>
+          <div className="overflow-x-auto mb-4"><table className="w-full text-sm min-w-[420px]"><thead><tr className="text-left text-parchment border-b border-ink-line"><th className="py-2 pr-3">Báo cáo</th><th className="py-2 pr-3">Giá bán</th><th className="py-2">Hoa hồng cơ bản</th></tr></thead><tbody className="text-moon">
+            {Object.values(REPORT_SKUS).map((r) => <tr key={r.id} className="border-b border-ink-line"><td className="py-2 pr-3">{r.name}</td><td className="py-2 pr-3">{fmtVnd(r.price)}</td><td className="py-2">{fmtVnd(r.commission)}</td></tr>)}
+          </tbody></table></div>
+          <div className="overflow-x-auto"><table className="w-full text-sm min-w-[420px]"><thead><tr className="text-left text-parchment border-b border-ink-line"><th className="py-2 pr-3">Doanh thu cá nhân trong tháng</th><th className="py-2 pr-3">Thưởng thêm</th><th className="py-2">Tổng hoa hồng</th></tr></thead><tbody className="text-moon">
+            {REPORT_TIERS.map((t) => <tr key={t.label} className="border-b border-ink-line"><td className="py-2 pr-3">{t.label}</td><td className="py-2 pr-3">{Math.round(t.bonus * 100)}%</td><td className="py-2">{Math.round((REPORT_RATE_BASE + t.bonus) * 100)}%</td></tr>)}
+          </tbody></table></div>
+          <p className="text-xs text-moon mt-3">Tính trên doanh thu thực thu sau hoàn tiền và giảm giá. Hoa hồng gói Plus và Gia đình ở mục dưới vẫn giữ nguyên.</p>
         </section>
 
         <section className="mt-10">

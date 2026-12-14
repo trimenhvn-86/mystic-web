@@ -6,7 +6,7 @@ import Footer from '../components/Footer';
 import Breadcrumb from '../components/Breadcrumb';
 import BuyButton from '../components/BuyButton';
 import useMe from '../components/useMe';
-import { PLANS, fmtVnd } from '../lib/plans';
+import { PLANS, REPORT_SKUS, REPORT_SALES_ENABLED, fmtVnd } from '../lib/plans';
 
 const CARDS = [
   { ...PLANS.free, item: null },
@@ -29,6 +29,27 @@ export default function Goi() {
         <h1 className="font-display font-bold text-parchment mt-4 mb-2">Các gói sử dụng</h1>
         <p className="text-moon max-w-2xl mb-8">Tra cứu ngày tốt, lịch âm và giờ hoàng đạo luôn miễn phí. Gói trả phí thêm chọn ngày theo tuổi đầy đủ, báo cáo lá số, chỗ lưu hồ sơ cả nhà và email nhắc ngày tốt hằng tháng.</p>
 
+        <section className="mb-12" aria-labelledby="h-bao-cao">
+          <h2 id="h-bao-cao" className="font-display font-bold text-parchment mb-1">Báo cáo chuyên sâu</h2>
+          <p className="text-moon max-w-2xl mb-5">Mua lẻ từng báo cáo, không cần đăng ký gói. Báo cáo lập theo lá số của bạn, luận giải bằng tiếng Việt và xuất PDF. Gói Miễn phí và Plus vẫn dùng độc lập, quyền lợi của bạn không đổi.</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {Object.values(REPORT_SKUS).map((r) => (
+              <article key={r.id} className="mystic-card p-5 flex flex-col">
+                <h3 className="font-display font-bold text-parchment text-base">{r.name}</h3>
+                <p className="mt-2 mb-1"><span className="text-2xl font-bold text-parchment">{fmtVnd(r.price)}</span></p>
+                <p className="text-xs text-moon mb-3">Khoảng {r.pages}</p>
+                <ul className="space-y-1.5 text-sm text-moon flex-1 mb-4">
+                  {r.perks.map((t) => <li key={t} className="flex gap-2"><Check size={14} className="text-jade mt-1 flex-shrink-0" aria-hidden="true" />{t}</li>)}
+                </ul>
+                {REPORT_SALES_ENABLED || (me && me.reportTester) ? <BuyButton item={r.id} me={me} cls="btn-line" label={REPORT_SALES_ENABLED ? 'Mua báo cáo' : 'Mua thử (tài khoản thử)'} /> : <p className="text-center text-sm font-semibold text-moon py-2 rounded-lg bg-[#F0FAF3]">Sắp mở bán</p>}
+              </article>
+            ))}
+          </div>
+          <p className="text-xs text-moon mt-3">Nội dung là luận giải truyền thống mang tính tham khảo, không phải dự báo khoa học và không cam kết kết quả về sức khỏe, tài chính hay nghề nghiệp.</p>
+        </section>
+
+        <h2 className="font-display font-bold text-parchment mb-1">Gói tiện ích hằng ngày</h2>
+        <p className="text-moon max-w-2xl mb-5">Gói Plus và Gia đình dành cho tra cứu thường xuyên: lưu hồ sơ cả nhà, chọn ngày theo tuổi, báo cáo lá số ngắn và email nhắc ngày tốt. Báo cáo chuyên sâu ở trên dài 30 đến 120 trang và bán riêng, không nằm trong các gói này.</p>
         <div className="grid md:grid-cols-3 gap-5">
           {CARDS.map((p) => (
             <section key={p.id} className={`mystic-card p-6 flex flex-col ${p.hot ? 'ring-2 ring-lich' : ''}`} aria-labelledby={`g-${p.id}`}>

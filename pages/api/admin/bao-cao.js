@@ -4,6 +4,9 @@ import { getReport, listReports, deleteReport } from '../../../lib/report/store'
 import { PRODUCT_CODES, getProducts } from '../../../lib/report/products';
 import { sign, SITE } from '../../../lib/emailToken';
 import { saveReport } from '../../../lib/report/store';
+import { buildVisuals } from '../../../lib/report/visuals';
+import { sendReportReady } from '../../../lib/report/notify';
+import { queueDel } from '../../../lib/report/store';
 import { providerName, costConfigured } from '../../../lib/report/provider';
 
 export const config = { maxDuration: 60 };
@@ -14,7 +17,7 @@ export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   try {
     if (req.method === 'GET') {
-      if (req.query.id) { const r = await getReport(String(req.query.id)); return r ? res.status(200).json({ report: r }) : res.status(404).json({ error: 'Không thấy báo cáo.' }); }
+      if (req.query.id) { const r = await getReport(String(req.query.id)); return r ? res.status(200).json({ report: { ...r, visuals: r.visuals || await buildVisuals(r.product, r.profile) } }) : res.status(404).json({ error: 'Không thấy báo cáo.' }); }
       return res.status(200).json({ reports: (await listReports()).map(brief), products: await getProducts(), provider: providerName(), costConfigured: costConfigured() });
     }
     if (req.method !== 'POST') return res.status(405).end();
@@ -33,7 +36,9 @@ export default async function handler(req, res) {
       const unscored = r.chapters.filter((c) => !c.review).length;
       if (unscored && !b.force) return res.status(400).json({ error: `Còn ${unscored} chương chưa được chuyên gia chấm. Chấm xong hoặc chọn phát hành bất chấp.`, code: 'unscored' });
       r.released = !!(b.release !== false); r.releasedAt = new Date().toISOString(); await saveReport(r);
-      return res.status(200).json({ report: r, link: `${SITE()}/bao-cao-cua-toi/${r.id}?k=${sign(`report:${r.id}`)}` });
+      await queueDel(r.id);
+      const emailed = r.released && r.email ? await sendReportReady(r) : false;
+      return res.status(200).json({ emailed, report: r, link: `${SITE()}/bao-cao-cua-toi/${r.id}?k=${sign(`report:${r.id}`)}` });
     }
     if (b.action === 'delete') { await deleteReport(String(b.id)); return res.status(200).json({ ok: true }); }
     return res.status(400).json({ error: 'Hành động không đúng.' });

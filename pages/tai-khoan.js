@@ -126,7 +126,7 @@ function Orders() {
       {data.orders.length === 0 ? <p className="text-sm text-moon">Chưa có đơn nào. <Link href="/goi" className="text-lich underline">Xem các gói</Link></p> : (
         <table className="w-full text-sm"><thead><tr className="text-left border-b border-ink-line text-parchment"><th className="py-2 pr-3">Mã</th><th className="pr-3">Gói</th><th className="pr-3">Số tiền</th><th>Tình trạng</th></tr></thead>
           <tbody>{data.orders.map((o) => (
-            <tr key={o.id} className="border-b border-ink-line text-moon"><td className="py-2 pr-3 font-mono">{o.id}</td><td className="pr-3">{o.name}</td><td className="pr-3">{fmtVnd(o.amount)}</td><td>{label[o.status]}{o.status === 'pending' && data.bank.account ? ` (ghi nội dung ${o.id})` : ''}</td></tr>
+            <tr key={o.id} className="border-b border-ink-line text-moon"><td className="py-2 pr-3 font-mono">{o.id}</td><td className="pr-3">{o.name}</td><td className="pr-3">{fmtVnd(o.amount)}</td><td>{label[o.status]}{o.status === 'pending' && data.bank.account ? ` (ghi nội dung ${o.id})` : ''}{o.reportUrl ? <> · <a href={o.reportUrl} className="text-lich underline">Xem báo cáo</a></> : null}</td></tr>
           ))}</tbody></table>
       )}
     </section>

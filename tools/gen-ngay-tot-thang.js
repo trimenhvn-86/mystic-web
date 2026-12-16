@@ -28,16 +28,16 @@ ${d.tietKhiTrongThang && d.tietKhiTrongThang.length ? `<h2>Tiết khí trong th�
 <h2>Chọn ngày sao cho nhẹ nhàng?</h2>
 <p>Nói thật, ngày đẹp chỉ là một phần. Đánh giá Hoàng đạo và Hắc đạo là đánh giá chung, chưa tách riêng từng công việc. Hãy chọn ngày thuận tiện cho cả nhà hoặc cả nhóm trước, rồi đối chiếu thêm tuổi và giờ tốt cho yên tâm. Xem chi tiết từng ngày tại <a href="/xem-ngay-tot">Xem ngày tốt</a>, giờ tốt tại <a href="/gio-hoang-dao">Giờ Hoàng đạo</a>, hoặc ngày cho việc cụ thể: <a href="/xem-ngay/khai-truong">khai trương</a>, <a href="/xem-ngay/cuoi-hoi">cưới hỏi</a>.</p>
 <h2>Câu hỏi thường gặp</h2>
-<h3>Ngày Hoàng đạo có phải ngày tốt cho mọi việc?</h3><p>Không hẳn. Đây là đánh giá chung; mỗi việc còn cần xét tuổi gia chủ và giờ.</p>
-<h3>Nếu chỉ rảnh vào ngày Hắc đạo thì sao?</h3><p>Nhiều người chọn giờ Hoàng đạo trong ngày để bắt đầu việc quan trọng.</p>`;
+<h3>Ngày Hoàng đạo có phải ngày tốt cho mọi việc?</h3><p>Chưa chắc. Đây là đánh giá chung cho mọi việc, nên mỗi việc còn cần xét thêm tuổi gia chủ và giờ.</p>
+<h3>Nếu chỉ rảnh vào ngày Hắc đạo thì sao?</h3><p>Nhiều người vẫn chọn giờ Hoàng đạo trong ngày đó để bắt đầu việc quan trọng.</p>`;
 
 // Cùng quy tắc đặt tên với cron bai-viet-thang để không bị trùng bài (cron chạy sau sẽ ghi đè đúng bài này)
 const slug = `lich-ngay-tot-thang-${mm}-${yyyy}`;
 const doc = {
-  title: `Lịch Ngày Tốt Tháng ${mm}/${yyyy}`,
+  title: `Lịch ngày tốt tháng ${mm}/${yyyy}: có ${d.tongSoNgayHoangDao} ngày Hoàng đạo`,
   slug, hub: 'lich-ngay-tot',
   excerpt: `Tháng ${mm}/${yyyy} có ${d.tongSoNgayHoangDao} ngày Hoàng đạo. Xem những ngày đẹp nhất, giờ Hoàng đạo và ngày xuất hành Khổng Minh.`,
-  seoTitle: `Ngày Tốt Tháng ${mm}/${yyyy}: Ngày Hoàng Đạo Đẹp Nhất`.slice(0, 60),
+  seoTitle: `Ngày tốt tháng ${mm}/${yyyy}: ngày Hoàng đạo nào đẹp nhất?`,
   seoDescription: `Lịch ngày tốt tháng ${mm}/${yyyy}: ${d.tongSoNgayHoangDao} ngày Hoàng đạo, ngày đẹp nhất để khai trương, cưới hỏi, giờ Hoàng đạo và ngày xuất hành.`.slice(0, 155),
   publishedAt: new Date().toISOString(),
   htmlContent: html

@@ -14,6 +14,7 @@
  *   GITHUB_TOKEN         - token GitHub quyền Contents: Read and write cho repo (xem lib/githubPublish.js)
  */
 import { buildTuViThangData, buildLichThangData, buildLaBaiThangData } from '../../../lib/monthlyContentData';
+import { QUY_TAC_VIET } from '../../../lib/quyTacViet';
 import { getVietnamNow } from '../../../lib/vnDate';
 import { publishContentFile } from '../../../lib/githubPublish';
 
@@ -58,9 +59,9 @@ GIỌNG VĂN GẦN GŨI, CÓ TÍNH NGƯỜI: viết như một người bạn hi
 QUAN TRỌNG NHẤT: Toàn bộ số liệu, xếp hạng, mô tả vận trình từng con giáp PHẢI lấy đúng từ dữ liệu JSON cung cấp - KHÔNG tự bịa thêm hay đổi thứ tự xếp hạng.
 CẤU TRÚC: (1) Mở bài nêu ngay 1-2 con giáp may mắn nhất + điểm nổi bật tháng. (2) Tổng quan vận trình tháng. (3) Top con giáp may mắn nhất (hạng 1-4). (4) Con giáp cần thận trọng (hạng 9-12), giọng nhẹ nhàng kèm hướng khắc phục. (5) Ngày tốt nên lưu ý (2-3 ngày từ "ngayTotNhat"). (6) Câu hỏi thường gặp (3 câu, dùng h3). (7) Dẫn link tới "urlChiTiet" tự nhiên trong câu văn.
 GIỌNG VĂN: câu đầu "giật" chú ý, đa dạng độ dài câu, HTML sạch (chỉ h2 h3 p ul li strong, KHÔNG Markdown), kết bài nhắc ngắn mang tính tham khảo. Độ dài 1500-2000 từ. Chỉ trả về HTML thuần bắt đầu bằng h2, không lời dẫn.`,
-    buildUser: (data) => `Viết bài "Vận May 12 Con Giáp Tháng ${data.mm}/${data.yyyy}: Con giáp nào may mắn nhất?" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
+    buildUser: (data) => `Viết bài có tiêu đề "Vận may 12 con giáp tháng ${data.mm}/${data.yyyy}: con giáp nào may nhất?" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
     hub: 'tu-vi',
-    titlePrefix: `Vận May 12 Con Giáp Tháng`
+    titlePrefix: `Vận may 12 con giáp tháng`, slugPrefix: `Vận May 12 Con Giáp Tháng`
   },
   lich: {
     system: `Bạn là biên tập viên chuyên mục Lịch Vạn Niên của TriMenh.com, viết theo phong cách báo chí đời sống Việt Nam - thực tế, dễ áp dụng, không mê tín hóa quá mức.
@@ -69,9 +70,9 @@ QUAN TRỌNG NHẤT: Số liệu (ngày tốt, giờ Hoàng đạo, ngày Khổn
 TRUNG THỰC VỀ GIỚI HẠN: dữ liệu có trường "luuY" nói rõ hệ thống đánh giá ngày tốt theo Hoàng đạo/Hắc đạo CHUNG cho mọi việc, CHƯA phân biệt riêng từng việc. Viết đúng theo hướng "ngày Hoàng đạo, thường được xem là thuận lợi cho các việc như..." - KHÔNG viết như thể có bảng tính riêng cho từng việc.
 CẤU TRÚC: (1) Mở bài nêu tổng số ngày Hoàng đạo + 1-2 ngày đẹp nhất. (2) Tổng quan lịch tháng. (3) Những ngày đẹp nhất để làm việc lớn (6 ngày từ "ngayDepNhatThang" kèm giờ Hoàng đạo). (4) Ngày Khổng Minh đáng chú ý. (5) Tiết khí trong tháng (nếu có). (6) Câu hỏi thường gặp (3 câu, h3). (7) Dẫn link tới "urlChiTiet".
 HTML sạch (h2 h3 p ul li strong, KHÔNG Markdown). Độ dài 1200-1800 từ. Chỉ trả về HTML thuần bắt đầu bằng h2.`,
-    buildUser: (data) => `Viết bài "Lịch Ngày Tốt Tháng ${data.mm}/${data.yyyy}: Ngày Nào Đẹp Nhất Để Làm Việc Lớn?" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
+    buildUser: (data) => `Viết bài có tiêu đề "Lịch ngày tốt tháng ${data.mm}/${data.yyyy}: ngày nào đẹp nhất?" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
     hub: 'lich-ngay-tot',
-    titlePrefix: `Lịch Ngày Tốt Tháng`
+    titlePrefix: `Lịch ngày tốt tháng`, slugPrefix: `Lịch Ngày Tốt Tháng`
   },
   tarot: {
     system: `Bạn là biên tập viên Tarot của TriMenh.com. Mỗi tháng, hệ thống chọn 1 lá bài đại diện năng lượng chung cả tháng (thuật toán xác định, giống nhau cho mọi người xem).
@@ -79,9 +80,9 @@ GIỌNG VĂN GẦN GŨI, CÓ TÍNH NGƯỜI: viết như một người bạn hi
 QUAN TRỌNG: Tên lá, xuôi/ngược, ý nghĩa PHẢI lấy đúng theo JSON - không tự đổi hay bịa thêm ý nghĩa ngoài dữ liệu.
 CẤU TRÚC: (1) Mở bài giới thiệu lá bài + ấn tượng đầu. (2) Ý nghĩa tổng quan (dựa "yNghiaTongQuan", "tuKhoa"). (3) Ảnh hưởng tình yêu/công việc/tài chính - được phép suy luận hợp lý từ ý nghĩa tổng quan. (4) Lời khuyên hành động trong tháng. (5) Câu hỏi thường gặp (3 câu, h3). (6) Dẫn link tới "urlChiTiet".
 Giọng huyền bí nhưng gần gũi. HTML sạch (h2 h3 p ul li strong, KHÔNG Markdown). Kết bài nhắc ngắn: mang tính chiêm nghiệm. Độ dài 1000-1500 từ. Chỉ trả về HTML thuần bắt đầu bằng h2.`,
-    buildUser: (data) => `Viết bài "Lá Bài Tarot Của Tháng ${data.mm}/${data.yyyy}: ${data.tenLa}" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
+    buildUser: (data) => `Viết bài có tiêu đề "Lá bài Tarot của tháng ${data.mm}/${data.yyyy}: ${data.tenLa}" dựa đúng theo dữ liệu sau:\n\n${JSON.stringify(data)}`,
     hub: 'tarot',
-    titlePrefix: `Lá Bài Tarot Của Tháng`
+    titlePrefix: `Lá bài Tarot của tháng`, slugPrefix: `Lá Bài Tarot Của Tháng`
   }
 };
 
@@ -108,19 +109,19 @@ export default async function handler(req, res) {
     try {
       const data = dataBuilders[key];
       const prompt = PROMPTS[key];
-      const htmlContent = await callClaude(prompt.system, prompt.buildUser(data));
+      const htmlContent = await callClaude(`${prompt.system}\n\n${QUY_TAC_VIET}`, prompt.buildUser(data));
 
-      const title = key === 'tarot'
-        ? `${prompt.titlePrefix} ${mm}/${yyyy}: ${data.tenLa}`
-        : `${prompt.titlePrefix} ${mm}/${yyyy}`;
-      const slug = slugify(title.replace(/[:?]/g, ''));
+      const hau = key === 'tarot' ? `${mm}/${yyyy}: ${data.tenLa}` : `${mm}/${yyyy}`;
+      // Tiêu đề viết như người; slug vẫn dựng từ cách đặt tên cũ để không bị trùng bài đã đăng.
+      const title = `${prompt.titlePrefix} ${hau}`;
+      const slug = slugify(`${prompt.slugPrefix} ${hau}`.replace(/[:?]/g, ''));
 
       const doc = {
         title,
         excerpt: htmlContent.replace(/<[^>]+>/g, '').slice(0, 155),
         htmlContent,
         hub: prompt.hub,
-        seoTitle: title.slice(0, 60),
+        seoTitle: title.length > 60 ? title.slice(0, 57).replace(/\s+\S*$/, '') + '...' : title,
         seoDescription: htmlContent.replace(/<[^>]+>/g, '').slice(0, 155),
         publishedAt: new Date().toISOString()
       };
